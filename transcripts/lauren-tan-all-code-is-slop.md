@@ -6,6 +6,10 @@
 - 论点：元问题是在产能暴涨时维持甚至提高质量；靠的不是「软件工厂」，而是投资 agent 环境、建立可验证的信任
 **END_SECTION_NOTE**
 
+![赞助商页：AWS、Devin、Databricks、Exa 与 Factory、Sonar（可直接跳过）。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide01.webp)
+
+![标题页：「所有代码都是垃圾（除了我写的）」，署名 poteto（aka Lauren Tan），Grok Bot @ SpaceXSI。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide02.webp)
+
 **[00:01 – 00:28]**
 **EN:** [music] All right. Um, so again, I'm my name is Poteto. Uh, I work on Grok Bot at SpaceXSI. And can I ask you a quick show of hands? How many of you have ever looked at code that somebody else wrote and you thought that's all slop?
 **中文：** 好，那我再自我介绍一下：我叫 Poteto，在 SpaceXSI 的 Grok Bot 团队工作。先请大家举个手——有多少人曾经看别人写的代码，心里想「这不全是垃圾（slop）吗」？
@@ -14,9 +18,13 @@
 **EN:** Well, I have too. But today, I'm going to convince you that you can turn that slop into gold.
 **中文：** 我也一样。但今天我想说服大家：这些垃圾是可以变成金子的。
 
+![个人 PR 曲线：3 月 68 个 → 10 月 3,127 个，八个月合计 10,732 个；7→8 月从 1,113 翻倍到 2,401。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide03.webp)
+
 **[00:42 – 00:52]**
 **EN:** Uh, and so I did something crazy last month and I shipped 3,000 pull requests to production. Now, before agents, we never really cared about volume. uh except for the outliers.
 **中文：** 上个月我干了件挺疯的事——往生产环境推了 3,000 个 PR。在有 agent 之前，我们其实不太在意「量」，只有极少数例外。
+
+![「质量与数量」：人人都能成为编码机器，新的元问题是「快而不牺牲质量」。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide04.webp)
 
 **[00:52 – 01:11]**
 **EN:** And at my previous company, we call these people coding machines. People like Bret Taylor, who famously rewrote all of Google Maps uh in a weekend, just an insanely productive engineer. Uh and well, with agents, anyone can now be a coding machine. And my thesis is that the job of a software engineer, the meta
@@ -25,6 +33,10 @@
 **[01:13 – 01:20]**
 **EN:** of being a software engineer is figuring out how to maintain or even improve the quality of your code while massively increasing your productivity.
 **中文：** ……这份工作的元问题，是在大幅提升产能的同时，如何维持、甚至提高代码质量。
+
+![信任 vs agent 数量：头几个 agent 信任陡升，到数百上千个时趋平——她就是在这条曲线的「frontier」上工作。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide05.webp)
+
+![低信任循环（agent 写、人查、问题回给 agent，多数人卡在这）对比高信任循环（agent 自己写、自己查）。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide06.webp)
 
 **[01:20 – 01:39]**
 **EN:** To get there, some people like to call this a software factory. Uh, but I like to keep it simple and I think of it as all about trust. not blind trust, but investing in your agents environment so you can trust that your agents are going to do the right thing. Now, it takes quite a lot of
@@ -42,7 +54,7 @@
 - 原则：能用代码表达的约束就不要写成文字，可复现性更高、也更值得信任
 **END_SECTION_NOTE**
 
-![【2:07】Poteto 倒金字塔，标题是「怎样才能更信任我的 agent」：代码库与静态分析占据最宽、最便宜的两层，越往塔尖（人工评审）成本越高。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide07.webp)
+![Poteto 倒金字塔全图：codebase / static analysis / verification / prose / human review，成本向下递增。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide07.webp)
 
 **[01:59 – 02:22]**
 **EN:** So this inverse pyramid is how I think about where to spend time on your agents environment. The first two layers are deterministic. So using your code itself. So things like good API design architecture refactoring or using lint rules, type systems, compilers or you know different kinds of testing. And you can use both
@@ -51,6 +63,8 @@
 **[02:25 – 02:41]**
 **EN:** of these layers together to constrain what agents can do and force them to do the right thing by default. Verification, both runtime and formal, are great tools to layer on to find bugs and check properties and the invariance in your system that you want to hold true and also help you check whether or
 **中文：** 这两层结合起来，可以约束 agent 能做什么，让「做对的事」成为默认结果。再往下是验证——运行时验证与形式化验证——用来找 bug、检查你希望始终成立的性质与不变量，也能帮你确认……
+
+![金字塔中层特写：verification（formal, runtime）夹在静态分析与文字层之间。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide08.webp)
 
 **[02:44 – 02:52]**
 **EN:** not the agent understood your goals and your intent. And then finally, you want to layer with a little bit of prose. So things like rules, skills, agents.md, things that
@@ -63,6 +77,8 @@
 - 2024 年一次评 3 个 PR，现在像 300 个；每个工程师背后是几百上千个 agent
 - 代码库与护栏是混凝土基础；workaround、反模式会被下一个 agent 当既定模式照抄——像花园里的杂草
 **END_SECTION_NOTE**
+
+![「代码就是记忆」：代码库是 agent 最大的输入之一，所以每次纠正都要变成可重跑的检查。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide09.webp)
 
 **[02:56 – 03:15]**
 **EN:** require judgment. But let's start with your codebase. Agents generate their outputs based on their inputs. And so the the quality of the input really matters. And it just so happens that your codebase is one of the largest inputs. So whenever you're correcting your agent, think about how you can make that a deterministic check
@@ -84,6 +100,8 @@
 **EN:** And in this analogy, your codebase, the constraints that you impose, the guardrails that you put up are the concrete foundations that the new code that your agents write grow around just like uh the building in this picture.
 **中文：** 在这个类比里，你的代码库、你施加的约束、你竖起的护栏，就是那些混凝土基础——agent 写的新代码会绕着它们生长，就像图里这栋楼。
 
+![「每一次复制都让下一次复制更可能」：一个 workaround 长成一片，被当成既定模式。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide10.webp)
+
 **[04:15 – 04:29]**
 **EN:** And so in many ways, the job of being a software engineer is kind of becoming like gardening because code is the biggest input for agents. It means that any workarounds, um, anti-patterns, deprecated code, tech debt,
 **中文：** 所以在很多方面，软件工程师的工作正在变成「园艺」——因为代码是 agent 最大的输入。这意味着任何 workaround、反模式、废弃代码、技术债……
@@ -91,6 +109,8 @@
 **[04:33 – 04:47]**
 **EN:** it's now likely to be just copied by the next agent since it looks like the established pattern in your codebase. And uh, it's like you have some weeds or pests growing in your garden and then they spread everywhere before you know it.
 **中文：** ……现在都很可能被下一个 agent 原样照抄，因为在它看来那就是你代码库里的既定模式。就像花园里长出的杂草和害虫，一转眼就蔓延到到处都是。
+
+![「是的，你有时还是该读代码」——因为留下来的代码就是下一个 agent 的范本。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide11.webp)
 
 **[04:47 – 04:58]**
 **EN:** So you want to make your codebase as pristine as possible so that agents are always copying the good stuff. All right, let's look at some real examples.
@@ -108,6 +128,8 @@
 **EN:** Uh so Dune is a client framework that we created for Grok Bot to implement this idea for organic architecture. It's not really that interesting technically. Uh you can kind of think of Dune as um kind of like Next.js for Electron apps. But the interesting part of Dune is that it has a lot of constraints and lint rules that we've
 **中文：** Dune 是我们为 Grok Bot 自研的客户端框架，用来落实「有机架构」这个想法。它技术上其实没什么稀奇的——你可以把 Dune 理解成 Electron 应用界的 Next.js。但它有意思的地方在于，它内置了大量约束和 lint 规则，我们把……
 
+![「细腻判断往往通向垃圾——那就把 API 设计好」：useEffect 就是反面教材。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide12.webp)
+
 **[05:20 – 05:39]**
 **EN:** encoded uh a lot of the lessons that we've learned building desktop applications. And one such lesson is that anything that requires nuance to use well often leads to slop. Uh you know your classic example is uh you know useEffect in React, right? It has its use cases uh but it's often misused. You know some
 **中文：** ……构建桌面应用时学到的教训都编码进去了。其中一条是：任何「要用得好就需要细腻判断」的东西，往往都会生产垃圾。经典例子就是 React 的 useEffect。它确实有适用场景，但经常被误用。
@@ -124,9 +146,13 @@
 **EN:** Uh so one anti-pattern that we saw with Cursor which is an electron app is that agents would often import main thread code into the renderer thread which would cause long tasks and jank.
 **中文：** 我们在 Cursor（同样是个 Electron 应用）上看到的一个反模式是：agent 经常把主线程的代码 import 进渲染线程，导致长任务和卡顿。
 
+![「目录结构也是一种上下文」：electron-renderer 与 electron-main 连类型都不许互引，公共类型走 shared/。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide13.webp)
+
 **[06:24 – 06:47]**
 **EN:** So in uh Grok Bot and in Dune we've made this very very conventional. Uh we have these two top level directories literally called electron renderer and electron main and imports between them are forbidden or banned by our dependency graph analyzer and some lint rules. And again you know these are simple lint rules to set up but it means
 **中文：** 所以在 Grok Bot 和 Dune 里，我们把这个约定做得非常显眼：有两个顶层目录，字面就叫 electron-renderer 和 electron-main，两者之间的 import 被依赖图分析器和几条 lint 规则禁止。这些都是很简单的 lint 规则，但它意味着……
+
+![「阻止 agent 写没人要的 markdown」：人问「依据呢」，机器人答「我编的」。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide14.webp)
 
 **[06:49 – 07:09]**
 **EN:** one less thing that we need to review and think about uh you know during code review. And then one more surprising thing that I've seen is agents using markdown. So things like documentation, uh, code comments, rules or skills, and they use this as a place to write down their justifications for not doing the right
@@ -144,6 +170,8 @@
 **EN:** thing, or I don't know if you've ever seen this, but they'll over rotate on some small correction that you made, and they treat it like a hard rule that can never be broken ever again.
 **中文：** 或者不知道你们见没见过这种：你给了一个小修正，它就直接过度反应，把你那句话当成永远不可打破的铁律。
 
+![「快捷修复有害」时间线：9/9 一个 setTimeout 补闪烁 → 10/3 被复制进共享模块 → 10/17 已经有 183 个定时器。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide15.webp)
+
 **[07:19 – 07:38]**
 **EN:** And here's another example from Cursor. So agents really loved using imperative timers. So things like setTimeout, requestAnimationFrame, requestIdleCallback. And they were using these as quick fixes because they were really patching over an architecture clash between uh VS Code's imperative style
 **中文：** 再看 Cursor 的另一个例子。agent 特别爱用命令式定时器——setTimeout、requestAnimationFrame、requestIdleCallback——把它们当快速补丁，因为它其实是在糊一个架构冲突：VS Code 的命令式风格……
@@ -151,6 +179,8 @@
 **[07:41 – 07:59]**
 **EN:** and React's declarative style. So our choice of architecture actually made both the client and the agent performance much worse. And if you've ever done any performance work in JavaScript, you'll know that when you have tons of timers being rapidly created and destroyed causes a lot of uh major garbage collection, which causes a
 **中文：** ……和 React 的声明式风格之间的冲突。结果我们的架构选择，反而让客户端和 agent 的性能都变得更差。如果你做过 JavaScript 性能优化就知道，大量定时器被快速创建、销毁，会引发频繁的 major GC，
+
+![「注释是负债」：7 月 31 日 65,824 条注释，讲时只剩 1,227 条。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide16.webp)
 
 **[08:01 – 08:18]**
 **EN:** lot of lag and jank. Uh but the worst part is that agents wrote a lot of code comments like you can see in red here explaining why this quick fix was justified and before you know it, we had timers spreading everywhere and the you know the performance of the app really suffered.
@@ -172,6 +202,8 @@
 **EN:** And so our general principle is that every time we correct our agents, it turns into one of these deterministic checks or we think about how to categorically eliminate that problem in the code through better API design, through better architecture. And if you do this enough times, you'll find that you have just less things to look out
 **中文：** 我们的一般原则是：每一次纠正 agent，都要把它转化成某种确定性检查；或者去想怎么通过更好的 API 设计、更好的架构，在代码层面彻底消除这个问题。这样做足够多次之后，你会发现要盯着的东西越来越少。
 
+![「每当你纠正 agent」：lint 规则从 7 月的 7 条爬到 11 月的 167 条——每条纠错都变成一条规则或一次根因消除。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide17.webp)
+
 **[09:29 – 09:38]**
 **EN:** for in code review. And at some point you realize there's nothing left to review and you can just let agents merge their most of their own pull requests.
 **中文：** 到某个时刻你会意识到：已经没什么可评审的了，你可以让 agent 自己合并它的大部分 PR。
@@ -188,8 +220,6 @@
 **EN:** All right. Uh moving on. Verification is also a really big part of how we make our agents more autonomous and also increase our confidence and trust in their work. And our code review process has now really shrunk into looking at verification artifacts instead. So things like videos, screenshots, diagrams, formal verification.
 **中文：** 接着往下。验证也是让 agent 更自主、同时让我们更信任它们工作的重要一环。现在我们的代码评审，其实已经收缩成「看验证产物」——视频、截图、图、形式化验证结果。
 
-![【10:36】运行时验证 = 功能地图（有哪些功能 / 用户怎么到达 / 什么能证明它可用）+ 可复用的 CLI 驱动真实应用，让 agent 能自己检查自己的产出。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide18.webp)
-
 **[09:58 – 10:17]**
 **EN:** Um, and the most basic example of this is runtime verification. Uh, which is just a fancy way of saying giving your agent a way to run the code for itself and use debugging tools that you know, human developers use as well, like the Chrome DevTools protocol. Um, in our runtime verification skills, we have
 **中文：** 最基本的例子是运行时验证——说白了就是给 agent 一条路，让它能自己把代码跑起来，并用人类开发者也在用的调试工具，比如 Chrome DevTools Protocol。在我们的运行时验证 skills 里，有一个东西叫……
@@ -198,9 +228,13 @@
 **EN:** this thing that we call a feature map. And that's basically kind of like a site map of all of the features that are available in your application from the user's point of view. And so with this, agents don't need to guess when you say, you know, the thingy in the left sidebar. It gives you some shared
 **中文：** ……feature map（功能地图）。它大概相当于一张站在用户视角的站点地图，列出应用里所有功能。有了它，当你说「左边栏那个东西」时，agent 不用猜。它给了双方一套共享的……
 
+![运行时验证 = 功能地图 + CLI：`app aria-click --accessible-name "Settings"` / `app snapshot` / `app screenshot proof.png`。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide18.webp)
+
 **[10:35 – 10:46]**
 **EN:** vocabulary. And we also make use of custom CLIs inside these skills so that uh agents can reuse the CLI and the driver every time which cuts down on token usage and is also testable.
 **中文：** ……词汇表。我们还会在 skills 里内置自定义 CLI，让 agent 每次都复用同一个 CLI 和 driver——既省 token，也可测试。
+
+![形式化验证：TLA+ 建状态机模型并检查规则成立；Lean 写代码证明并检查每一步逻辑。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide19.webp)
 
 **[10:46 – 11:06]**
 **EN:** Um and then recently we've also started looking at formal verification. Uh so we now use TLA+ to do some model checking of major user flows such as uh notifications across multiple devices and platforms. Uh we use Lean as well for proving certain algorithms. Uh for example, we have our own we wrote our
@@ -226,15 +260,21 @@
 - 验证还能回答「产品应该怎么工作」；statechart skill 把状态机按用户视角可视化，配合视频/截图评审
 **END_SECTION_NOTE**
 
+![Cindy Sridharan（5 月 15 日）：多个 AI 生成的 PR 带着隐蔽 bug 被合入，修它们多花了好几天和大量人工验证。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide20.webp)
+
 **[11:48 – 12:03]**
 **EN:** Okay. Okay, so zooming out, I saw this tweet from Cindy and six months ago she said that she was talking about not being able to trust her agents because of subtle bugs that were getting merged.
 **中文：** 好，往外拉一层。我看到 Cindy 的一条推文：六个月前她说，自己没法信任 agent，因为一些很隐蔽的 bug 被合进了主干。
 
-![【12:05】Cindy Sridharan（@copyconstruct）2026-11-05：每天 70% 的 token 花在验证补丁上，只有 20–30% 用于生成。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide21.webp)
+![Cindy 的 11 月 5 日复盘：六个月前缺的就是验证流程；如今 70% 的 token 花在验证补丁，仅 20–30% 用于生成。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide21.webp)
+
+![她的测试矩阵（重绘版）：上线前 20 项、部署、发布、发布后各阶段分别该跑什么。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide22.webp)
 
 **[12:03 – 12:20]**
 **EN:** And really what was missing for her in being able to trust her agents was the verification process. And now 6 months later, she says that 70% of her daily tokens go into verification. And I'd say that that tracks with what I see as well, that most of my token usage goes to verification.
 **中文：** 她当时缺的，正是验证流程。六个月后她说，现在每天 70% 的 token 都花在验证上。这跟我的观察一致——我大部分的 token 也花在验证上。
+
+![同一张矩阵的另一版：上线前/部署/发布/发布后四栏并列。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide23.webp)
 
 **[12:20 – 12:39]**
 **EN:** And if you really look closely at our process, none of these things here are new or novel techniques that we've never had before. These are just good software engineering tools, but ones that might have been prohibitively expensive to use before as they were hard to understand or write or maintain. But agents drastically cut
@@ -248,6 +288,8 @@
 **EN:** And then formal verification can also help you better reason about how your product should work and whether your agents really understand your intent and goals. Uh I made this new skill called statechart uh in my plug-in pstack uh which helps you visualize state machines from uh from the user's point of view.
 **中文：** 形式化验证还能帮你更好地推理「产品应该怎么工作」，以及 agent 是否真的理解你的意图和目标。我在自己的插件 pstack 里做了一个叫 statechart 的 skill，可以把状态机以用户视角可视化出来。
 
+![「ok so what」——从「怎么评审」转向「回报是什么」。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide24.webp)
+
 **[13:12 – 13:29]**
 **EN:** Uh, and I find this much easier to review alongside the videos and screenshots that we provide. Um, and so that's been great. Sorry for the flashbang. Uh, okay. Now, let's look at what the promised land looks like. What do you get in return for all of this, uh, you know, investment?
 **中文：** 配合我们提供的视频和截图一起看，评审起来轻松很多，效果很好。（抱歉刚才那下闪屏。）好，现在来看看「应许之地」长什么样——这些投入，回报是什么？
@@ -259,6 +301,8 @@
 - 回滚比例反而下降、稳定在 0.5% 左右（只计回滚，后续 PR 修掉的 bug 不计入）
 - 性能相比发布时全面提升：启动、输入、开新会话、切会话更快（仍是 Electron，自认有天花板）
 **END_SECTION_NOTE**
+
+![团队 PR 曲线：6 月 809 → 10 月 10,926，五个月合计 23,370；十月一个月占近一半。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide25.webp)
 
 **[13:29 – 13:50]**
 **EN:** So, on the Grok Bot team, our velocity is uh, taking off and rapidly increasing. And last month, our team shipped a ridiculous 11,000 pull requests to production, which is a wild number. And our pace of releasing the client has also increased. And we cut a new stable version about once a day.
