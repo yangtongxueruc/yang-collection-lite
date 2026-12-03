@@ -1,4 +1,3 @@
-
 ## 开场：为什么自动驾驶需要一双独立的眼睛
 
 **SECTION_NOTE**
@@ -17,7 +16,6 @@
 **[00:59 – 01:25]**
 **EN:** with it. So you need a two step process for autonomous driving. You need someone to approve the product and the development process and the company. But if it comes to public road, we have to check if it works there. Welcome to Autonomy Insiders. I'm your host Daniel and today we are tackling a topic that sits at the very core of whether
 **中文：** 与它。因此，自动驾驶需要一个两步流程。您需要有人批准产品、开发过程和公司。但如果是在公共道路上，我们就必须检查它是否能在那里工作。欢迎来到 Autonomy Insider。我是主持人丹尼尔，今天我们要讨论的主题是：
-
 
 ## 引言：认证、型式批准与 homologation
 
@@ -50,7 +48,6 @@
 **EN:** You worked in China and you led autonomous driving projects at one of the world's most recognized testing organizations. So what was the moment or the project that pulled you into autonomous driving and what keeps you in this field? Yes, mainly I started as a success and a workshop as a car mechanic and studied this. And then I changed automotive industry.
 **中文：** 您在中国工作，并在世界上最受认可的测试机构之一领导自动驾驶项目。那么是什么时刻或哪个项目让您进入了自动驾驶领域，是什么让您留在这个领域呢？是的，主要是我从一名成功的汽车修理工和一个车间开始，并研究了这一点。然后我改变了汽车行业。
 
-
 ## Dirk 的成长：从汽修工到 TÜV SÜD
 
 **SECTION_NOTE**
@@ -72,7 +69,6 @@
 **[04:33 – 04:49]**
 **EN:** So for listeners who may not be familiar with how a 160 year old testing organization decides to jump into autonomous driving. So what was the trigger there? Was there a specific moment where leadership said, OK, now we need a dedicated team for this topic? Yes, of course.
 **中文：** 对于那些可能不熟悉一个拥有 160 年历史的测试组织如何决定进军自动驾驶领域的听众来说。那么触发因素是什么？领导层是否在某个特定时刻说，好吧，现在我们需要一个专门的团队来处理这个主题？是的当然。
-
 
 ## 为何一家 160 年历史的检测机构投身自动驾驶
 
@@ -96,7 +92,6 @@
 **EN:** work and we try to shape it for the future. And that's super interesting. And maybe let's also define TÜV SÜD's role for our listeners who may not be that familiar with European automotive regulation. So when we say TÜV SÜD is a technical service, so what does that actually mean in practice? So what do you do that manufacturers cannot do themselves?
 **中文：** 工作，我们努力为未来塑造它。这非常有趣。也许我们还可以为不太熟悉欧洲汽车法规的听众定义 TÜV SÜD 的角色。那么，当我们说 TÜV SÜD 是一项技术服务时，那么这在实践中实际上意味着什么呢？那么，有哪些是厂家自己做不到的呢？
 
-
 ## 「技术服务机构」到底做什么
 
 **SECTION_NOTE**
@@ -114,7 +109,6 @@
 **[07:05 – 07:28]**
 **EN:** from across Europe, and you have assessed safety system for for companies like Aurora Gatik and others. So how big is the autonomous driving team at TÜV SÜD now? And how has the demand for your service also changed over the past? Maybe two or three years. So to counter the team in number, right now it's not long or possible.
 **中文：** 来自欧洲各地，您已经评估了 Aurora Gatik 等公司的安全系统。那么现在TÜV南德意志集团的自动驾驶团队有多大呢？过去对您的服务的需求有何变化？也许两三年。所以要在数量上对抗这支队伍，目前来说时间不长，也不可能。
-
 
 ## 团队规模与需求变化
 
@@ -146,7 +140,6 @@
 **EN:** And how also do these differ from the kind of self-certification that we see in the United States? So, yeah, a symbol that the world homologation cover the things, the process to getting a vehicle approved by an authority for an recognized market. And the homologation process is what I said at the beginning. Homologation means you'll be according to a regulatory framework.
 **中文：** 这些与我们在美国看到的自我认证有何不同？所以，是的，世界认证涵盖了所有事物的象征，即让车辆获得权威机构批准进入公认市场的过程。而认证过程就是我一开始说的。认证意味着您将遵守监管框架。
 
-
 ## Homologation、型式批准与美国的自我认证
 
 **SECTION_NOTE**
@@ -173,7 +166,6 @@
 **[11:01 – 11:19]**
 **EN:** for type approval versus level 4? Because I think Europe has two completely separate regulatory tracks for those differences, correct? It's a very good question, thanks for that. It's not totally different if we talk about level 2, level 3. There is a difference between level 2 and level 3.
 **中文：** 型式认证与 4 级认证相比？因为我认为欧洲针对这些差异有两个完全独立的监管轨道，对吗？这是一个非常好的问题，谢谢。如果我们谈论2级和3级，这并不是完全不同的。2级和3级之间是有区别的。
-
 
 ## L3 与 L4：两条独立的监管轨道
 
@@ -217,7 +209,6 @@
 **EN:** How does a UNECE regulation actually become then a binding law that affects what cars can do on the German Autobahn, for example? Yeah, so first of all, it's good to know when SAA regulations is not that they're sitting a court and design some regulatory frameworks. The sitting companies, vehicle manufacturers, supplier companies, engineers, experts for different topics.
 **中文：** 例如，联合国欧洲经济委员会的法规如何真正成为影响汽车在德国高速公路上行驶的具有约束力的法律？是的，所以首先，很高兴知道 SAA 法规何时不是他们在法庭上设计一些监管框架。坐在公司、车辆制造商、供应商公司、工程师、专家的不同主题。
 
-
 ## UNECE 法规如何成为有约束力的法律
 
 **SECTION_NOTE**
@@ -260,7 +251,6 @@
 **EN:** and what did you have to build from scratch because it had never been done before? So I have to correct you a little bit. The very, very first one of autonomous passes was made also from our team in Bad Birnbach. This was the year before we have Eva, but this was really the first first.
 **中文：** 你必须从头开始构建什么，因为以前从未做过？所以我必须纠正你一点。第一个自主传球也是由我们在巴特比恩巴赫的团队完成的。这是我们迎来伊娃的前一年，但这确实是第一次。
 
-
 ## 卡尔斯鲁厄的 EVA 班车项目（以及更早的 Bad Birnbach）
 
 **SECTION_NOTE**
@@ -287,7 +277,6 @@
 **[18:45 – 19:05]**
 **EN:** Long before we have in Germany the ABGBB paragraph 16, what we have right now. Now, it's a very clear process how to get a prototype. But in this way, there was not. And we find a way together with the authorities to make it safe. And what surprised you the most about what it takes to test such a vehicle without a steering wheel?
 **中文：** 早在德国就有 AGBBB 第 16 段之前，我们现在就有了。现在，如何获得原型的过程非常清晰。但这样一来，就没有了。我们与当局一起找到一种确保安全的方法。测试这种没有方向盘的车辆需要什么，最令您惊讶的是什么？
-
 
 ## 批准一辆没有方向盘的车
 
@@ -320,7 +309,6 @@
 **EN:** So can you explain us how does it work in practice? Yeah, first of all, it's it's not works in practice right now because there's no one drive at the moment in L4 and don't running the whole process. But the idea behind and I think this is very good idea is on one hand, we have that homologation. What I explaining first that someone check if you'll be according to the regulatory framework, if you have a safe development, if you have process, if you have a quality management
 **中文：** 那么您能向我们解释一下它在实践中是如何运作的吗？是的，首先，它现在在实践中不起作用，因为目前 L4 中没有人驱动器并且不运行整个过程。但背后的想法，我认为这是一个非常好的想法，一方面，我们有这种同源。我首先解释的是，有人检查你是否遵守监管框架，是否有安全的开发，是否有流程，是否有质量管理
 
-
 ## 欧盟两步审批流程（2022/1426）
 
 **SECTION_NOTE**
@@ -344,7 +332,6 @@
 **EN:** And the approval for the area is then always from the city you're driving in. For example, if you talk about like the countryside, a small town where you live in and then you want to have an autonomous shuttle there, would the small town the need to approve that or is it more like a higher level approval? I will say it's organized like the owner of the road. To name it simple, in this call here, it's the owner of the road.
 **中文：** 那么，该地区的批准总是来自您所在的城市。例如，如果您谈论的是您居住的乡村，一个小镇，然后您想在那里有一辆自动驾驶班车，那么小镇是否需要批准，或者更像是更高级别的批准？我会说它的组织方式就像道路的所有者一样。简单来说，在这个调用中，它是道路的所有者。
 
-
 ## 运营区域审批：道路的「所有者」
 
 **SECTION_NOTE**
@@ -366,7 +353,6 @@
 **[25:00 – 25:13]**
 **EN:** EU type of approval, as you already mentioned. The regulation exists. The technical services like TÜV SÜD already. So what is actually blocking it? What are the concrete hurdles that still need to be cleared? I will not say it's blocking it.
 **中文：** 正如您已经提到的，欧盟类型的批准。该规定是存在的。已经有类似TÜV SÜD 的技术服务了。那么到底是什么阻碍了它呢？还有哪些具体障碍需要清除？我不会说它阻碍了它。
-
 
 ## 零张 L4 批准：真正的瓶颈在哪
 
@@ -407,7 +393,6 @@
 **EN:** And in this partnership model, so who does come to you? Is it the virtual driver company for, is it the OEM? Is it both at the same time to homologate the whole product? So how is that dynamic working? Well, this is a really dynamic field and a very good question. And I think many people are out interesting who should go to the technical inspection
 **中文：** 在这种合作模式中，谁会来找你呢？是虚拟驱动公司还是 OEM？是否同时对整个产品进行认证？那么这种动态是如何运作的呢？嗯，这是一个非常充满活力的领域，也是一个非常好的问题。我认为很多人都对谁应该去技术检查感兴趣
 
-
 ## 垂直整合 vs 合作：谁来申请？
 
 **SECTION_NOTE**
@@ -446,7 +431,6 @@
 **EN:** And this helps these companies to figure out what is the best way, who should finally approve. Yeah, makes sense. And maybe a follow up question on that. So how long should a manufacturer then realistically expect this to take? So when he wants to start right now?
 **中文：** 这有助于这些公司弄清楚什么是最好的方式，谁应该最终批准。是的，有道理。也许还有一个后续问题。那么制造商实际预计这需要多长时间呢？那么他现在想什么时候开始呢？
 
-
 ## 审批实际要多久
 
 **SECTION_NOTE**
@@ -484,7 +468,6 @@
 **[32:35 – 32:48]**
 **EN:** So is this regulation designed for pilot project or is there a path to unlimited series approvals? It's opposite. It's really opposite. First of all, it's less. It's not 1,500.
 **中文：** 那么，该法规是为试点项目而设计的，还是有无限系列批准的途径？是相反的。确实是相反的。首先，它比较少。这不是1,500。
-
 
 ## 1400 辆小批量上限，为什么反而是利好
 
@@ -529,7 +512,6 @@
 **EN:** zero level four vehicles approved yet. But yet you were also telling a different story. So you were saying that the US and the Chinese companies are also now coming to TÜV SÜD because they want to adhere to this European standards. Can you explain us why?
 **中文：** 零四级车辆尚未批准。但你也讲述了一个不同的故事。所以你说美国和中国公司现在也来到TÜV南德意志集团，因为他们希望遵守这一欧洲标准。你能给我们解释一下原因吗？
 
-
 ## 为什么美国和中国企业来找 TÜV SÜD
 
 **SECTION_NOTE**
@@ -563,7 +545,6 @@
 **[36:38 – 36:57]**
 **EN:** but they still want someone like a four-eye principle to look after and say, yeah, how can we do that according to the framework? Exactly, and I'll give you one example more. I will say some of us always says, wow, autonomous driving, this is something like flying
 **中文：** 但他们仍然希望有人像四眼原则一样照顾并说，是的，我们如何根据框架做到这一点？确实如此，我再给你举一个例子。我想说，我们中的一些人总是说，哇，自动驾驶，这就像飞行一样
-
 
 ## Waymo、自我认证与「四眼原则」
 
@@ -611,7 +592,6 @@
 **EN:** to get really on the road quickly? Yeah, first of all, yes, it's true. There's coming more and more Asian companies to Europe, also S companies coming more and more. But if you ask me about the Asian and Chinese, named Pony from one example,
 **中文：** 真正快速上路吗？是的，首先，是的，这是真的。越来越多的亚洲公司来到欧洲，S 公司也越来越多。但如果你问我关于亚洲人和中国人的事，举个例子，名叫 Pony，
 
-
 ## 中国自动驾驶企业进入欧洲：L3 打法
 
 **SECTION_NOTE**
@@ -649,7 +629,6 @@
 **[41:32 – 41:43]**
 **EN:** with an end-to-end system, you cannot drive in Europe because you have to let the safety argumentation like you need it. So what is your take on that? Is that true? It's true.
 **中文：** 有了端到端系统，你就无法在欧洲开车，因为你必须让安全论证符合你的需要。那么你对此有何看法？这是真的吗？这是真的。
-
 
 ## 端到端 AI 能过欧洲认证吗？
 
@@ -700,7 +679,6 @@
 **[44:08 – 44:25]**
 **EN:** a global regulation for the automated triving systems designed for this level four and above. The formal vote is expected I think in June, 2026. So we're really close. So if adopted, this could become the first globally harmonized framework
 **中文：** 针对为四级及以上级别设计的自动行驶系统的全球法规。我认为正式投票预计在 2026 年 6 月进行。所以我们已经非常接近了。因此，如果被采用，这可能成为第一个全球统一的框架
-
 
 ## 联合国无人驾驶车辆全球新规
 
@@ -757,7 +735,6 @@
 **EN:** Are we talking like 2027, 2030, later? I know that you really raised this question. This was for me, sure. Because if I tell someone where I work, it's the beginning question. I'm very thankful that you asked me at least
 **中文：** 我们谈论的是 2027 年、2030 年或更晚的时间吗？我知道你确实提出了这个问题。当然，这是给我的。因为如果我告诉某人我在哪里工作，这就是开始的问题。我非常感谢你至少问过我
 
-
 ## 欧洲乘客何时能打到无人驾驶车？
 
 **SECTION_NOTE**
@@ -795,7 +772,6 @@
 **[48:54 – 49:05]**
 **EN:** for autonomous driving tomorrow, one policy, one regulation, one process, what would that be? That's really good questions. But if I look back to that, what we talked the last minutes,
 **中文：** 对于明天的自动驾驶，一项政策、一项法规、一项流程，那会是什么？这真是个好问题。但如果我回顾一下我们最后几分钟的谈话，
-
 
 ## Dirk 明天最想改的一件事
 

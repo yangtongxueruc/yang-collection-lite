@@ -1,4 +1,3 @@
-
 ## The trust problem the industry is underpricing
 
 **[00:00 – 00:32]**
@@ -8,7 +7,6 @@
 **[00:32 – 01:05]**
 **EN:** a lot of people are telling us they already trust that the service or the technology will be safe, but what they need is that if something goes wrong, they need to trust that there's going to be something that steps in like a process or a protocol that is going to support them. What really surprised us is that everybody expected a human to be in the loop, everybody. They said, I want a button, I want to press a button and I want to speak to a human.
 **中文：** 很多人告诉我们，他们已经相信服务或技术是安全的，但他们需要的是，如果出现问题，他们需要相信会有一些东西介入，比如支持他们的流程或协议。真正令我们惊讶的是，每个人都希望有人参与其中，每个人。他们说，我想要一个按钮，我想要按下一个按钮，我想要与人交谈。
-
 
 ## Intro: the passenger nobody puts on a keynote slide
 
@@ -28,7 +26,6 @@
 **EN:** So what does the vehicle actually owe a passenger that companies are not building today? So I think there is a lot of work building it, but perhaps the services aren't ready yet to provide a service that fits every passenger that, you know, they're working on an element of a service that pushes the technology and says the technology is safe and the technology works without necessarily underpinning that with messaging about the service itself and how it will work for you as an individual user.
 **中文：** 那么，汽车实际上欠乘客什么呢？而公司现在并没有建造它呢？因此，我认为构建它还有很多工作要做，但也许这些服务还没有准备好提供适合每位乘客的服务，你知道，他们正在研究推动技术的服务元素，并表示该技术是安全的，并且该技术的工作不一定通过有关服务本身的消息以及它将如何为个人用户提供服务来支持这一点。
 
-
 ## What a driverless vehicle actually owes its passengers
 
 **[02:42 – 03:00]**
@@ -39,7 +36,6 @@
 **EN:** to adapt in order to use the service or to use not to use it at all. And most coverage of this industry is about the triving itself and your work is basically about everything else inside a cabin. So why is the in-cabin human experience the risk operators are least prepared for? So again, it's not necessarily not trying to prepare for it, but a lot of work is being done in this space.
 **中文：** 进行调整以使用该服务或根本不使用该服务。这个行业的大部分报道都是关于旅行本身，而你的工作基本上是关于机舱内的其他一切。那么，为什么机舱内的人类体验是操作员最不准备应对的风险呢？再说一遍，它不一定是没有尝试为此做好准备，但在这个领域正在做很多工作。
 
-
 ## Why the in-cabin experience is the risk operators are least ready for
 
 **[03:22 – 03:50]**
@@ -49,7 +45,6 @@
 **[03:50 – 04:14]**
 **EN:** So what are we really asking people to trust? And at which exact moments does this trust also gets tested? Yeah, it's a really good question because, you know, trust is going to be key. And I mean, trust has so many different layers. So I mean, people trust brands, they trust, you know, the government, they trust that the regulatory process is going to be thorough and rigorous.
 **中文：** 那么我们真正要求人们信任的是什么呢？这种信任又在哪些具体时刻受到考验？是的，这是一个非常好的问题，因为，你知道，信任将是关键。我的意思是，信任有很多不同的层次。所以我的意思是，人们信任品牌，他们信任政府，他们相信监管过程将是彻底和严格的。
-
 
 ## Unpacking trust: the layers, and over-trust / complacency
 
@@ -68,7 +63,6 @@
 **[05:13 – 05:38]**
 **EN:** and other people mean you're going to have to trust them as well. And that's really about travelling and sharing the vehicle with other people. So there's lots of layers to what we mean about trust in these types of new services. Also in general, the product travel is transportation evolves over time. So the first 10,000 rides and the first 10 million rides are basically different products to a passenger.
 **中文：** 而其他人意味着你也必须信任他们。这实际上是关于旅行和与其他人共享车辆。因此，我们对这些类型的新服务的信任有很多层面的含义。一般来说，产品旅行是随着时间的推移而演变的运输。因此，前 10,000 次乘车和前 1000 万次乘车对于乘客来说基本上是不同的产品。
-
 
 ## Why the first 10,000 rides and the first 10 million are different products
 
@@ -92,7 +86,6 @@
 **EN:** The point is that we don't have to have experience of self-driving cars to pretty much lose people before they've even stepped inside one. Absolutely makes sense. And maybe let's stay also a bit on the first years of deployment and probably the first riders will also be more like novelty seekers, tech enthusiasts, because this is a new technology.
 **中文：** 关键是，我们不必拥有自动驾驶汽车的经验，在人们进入自动驾驶汽车之前就已经失去了很多人。绝对有道理。也许让我们也谈谈部署的第一年，也许第一批乘客也将更像是新奇的追求者、技术爱好者，因为这是一项新技术。
 
-
 ## The trap of designing for novelty-seekers and early adopters
 
 **[07:44 – 08:17]**
@@ -110,7 +103,6 @@
 **[09:15 – 09:40]**
 **EN:** It needs to be part of the design and it needs to be co-designed as well. So that means including those types of users from both sides of the outlier and also the default user so that you design a service that works for everyone. I say quite often in my research, if it doesn't work for everyone, it doesn't work. And looking at the assumptions operators make and what is, in your opinion, the most common wrong assumption operators make when they think about
 **中文：** 它需要成为设计的一部分，也需要共同设计。因此，这意味着包括来自异常值两侧的这些类型的用户以及默认用户，以便您设计出适合所有人的服务。我在研究中经常说，如果它不适用于每个人，那么它就不起作用。看看运营商所做的假设，以及您认为运营商在思考时最常见的错误假设是什么
-
 
 ## The most common wrong assumption about first-time riders
 
@@ -142,7 +134,6 @@
 **EN:** that's the point at which everyone's going to realise they're in a self-driving taxi and there's no driver, and then what happens next. And as you mentioned also, the human driver did a lot of other work, maybe call it emotional or social work, not just the steering of the car itself.
 **中文：** 到那时，每个人都会意识到自己坐在一辆自动驾驶出租车上，而且没有司机，然后接下来会发生什么。正如您也提到的，人类驾驶员做了很多其他工作，也许可以称之为情感或社会工作，而不仅仅是汽车本身的转向。
 
-
 ## The hidden emotional and social work the driver used to do
 
 **[12:02 – 12:28]**
@@ -164,7 +155,6 @@
 **[13:30 – 13:47]**
 **EN:** that feels like you're gaining something, opportunity or some other way of having a service. But it's certainly not just one job or one role, it's many. You also did the simulator work. You mentioned you can also give some more context what you actually did there.
 **中文：** 感觉就像你正在获得某种东西、机会或其他获得服务的方式。但这肯定不仅仅是一项工作或一个角色，而是很多。你还做了模拟器的工作。您提到您还可以提供更多背景信息您实际上在那里做了什么。
-
 
 ## Simulator study: Level 3, user in charge, and taking back control
 
@@ -276,7 +266,6 @@
 **EN:** Maybe also coming back to your bus use case. So shared autonomous vehicles also put stranger than in a moving box with no authority figure, more or less. So the driver was also kind
 **中文：** 也许还会回到您的巴士用例。因此，共享自动驾驶汽车或多或少也比放在没有权威人物的移动盒子里更奇怪。所以司机也很友善
 
-
 ## Shared rides: social norms when the referee disappears
 
 **[19:54 – 20:03]**
@@ -330,7 +319,6 @@
 **[21:46 – 21:57]**
 **EN:** that's based on that co-creation and they're giving excellent ideas that's not about the technology. It's about service. And maybe also this vacuum of authority maybe is
 **中文：** 这是基于共同创造，他们提供了与技术无关的优秀想法。这是关于服务的。也许这种权力真空也可能是
-
 
 ## The 91-person VR emergency study - and what surprised her most
 
@@ -394,7 +382,6 @@
 **EN:** where they just want to talk to another person. And you also deliberately included children, I think age eight to 17. And what did these kids do that adults did not do? And also what does that force designers
 **中文：** 他们只想与另一个人交谈。你们还故意把儿童包括在内，我想是八岁到十七岁的孩子。这些孩子做了哪些成年人没有做的事情？这又是什么迫使设计师
 
-
 ## Designing for children (ages 8-17) and cognitive impairment
 
 **[24:57 – 25:13]**
@@ -432,7 +419,6 @@
 **[26:41 – 26:52]**
 **EN:** are factored into every type of safety case. And in an emergency, when there is no driver, who is actually in charge? And how also does the vehicle have to establish the authority
 **中文：** 被纳入每种类型的安全案例中。而在紧急情况下，当没有司机时，谁才是真正的负责人？车辆还必须如何建立权限
-
 
 ## Who is in charge in an emergency with no driver?
 
@@ -472,7 +458,6 @@
 **EN:** some people wanted to lock themselves in. It was really different depending on the protective characteristics of the users. And from that what we had now talked about, I feel like there is some kind of tension. So if you have too little intervention,
 **中文：** 有些人想把自己锁在里面。根据用户的防护特性，这确实是不同的。从我们现在谈论的内容来看，我觉得存在某种紧张。所以如果你的干预太少
 
-
 ## The tension between too little and too much intervention
 
 **[28:49 – 29:02]**
@@ -498,7 +483,6 @@
 **[30:01 – 30:14]**
 **EN:** would have been able to kind of orchestrate that tension to it being a personalized service, but they were willing to kind of share that information in order to get it. And as you mentioned, your study also went out to recruit people
 **中文：** 原本可以将这种紧张感安排在个性化服务中，但他们愿意分享这些信息以获得信息。而且正如你提到的，你的研究也出去招人了
-
 
 ## The commercial case for inclusive design from day one
 
@@ -526,7 +510,6 @@
 **EN:** And you also mentioned that accessibility changes if your interface is then an AI you need to talk to. So what does then accessibility really means in this kind of era where the interface is an AI? So it's got to be multimodal. It's got to be an interface that is, as I say, intuitive.
 **中文：** 您还提到，如果您的界面是您需要与之交谈的人工智能，那么可访问性就会发生变化。那么，在这个界面是人工智能的时代，可访问性到底意味着什么呢？所以它必须是多式联运的。正如我所说，它必须是一个直观的界面。
 
-
 ## What accessibility means when the interface is an AI
 
 **[31:59 – 32:16]**
@@ -548,7 +531,6 @@
 **[32:57 – 33:12]**
 **EN:** So there's no point putting in to practice design features that we know don't work for some users. And we should be definitely trying to focus on those ones to improve. And do you see maybe also a real risk that this inclusive AV design
 **中文：** 因此，我们知道对某些用户不起作用的设计功能是没有意义的。我们绝对应该努力集中精力改进这些方面。您是否也看到了这种包容性 AV 设计的真正风险？
-
 
 ## Genuine inclusive design vs. compliance theater
 
@@ -592,7 +574,6 @@
 **EN:** you find another way to service that particular user group. And do you think there is one specific group of people which the current injuries most blind to right now? Yeah, I think the idea of QR codes, I think a lot of people assume
 **中文：** 您找到另一种方式来服务该特定用户组。您认为目前的伤害对某一特定人群最为盲目吗？是的，我认为 QR 码的想法，我想很多人都认为
 
-
 ## The user group the industry is most blind to
 
 **[35:50 – 36:09]**
@@ -602,7 +583,6 @@
 **[36:09 – 36:26]**
 **EN:** And if it was emergency information on a barcode, like a QR code, then that's going to be even worse. And we already touched on a topic which I want to go a little bit deeper into. And this is the part of remote operators. So before we talked to passengers well,
 **中文：** 如果是条形码（例如二维码）上的紧急信息，那么情况会更糟。我们已经触及了一个我想更深入探讨的话题。这是远程操作员的部分。所以在我们和乘客好好交谈之前，
-
 
 ## The human in the loop: what the public misunderstands about remote operators
 
@@ -621,7 +601,6 @@
 **[37:14 – 37:31]**
 **EN:** And edge cases are still going to occur. And it's the soft skills that a human can bring. The remote assistant is actually a trust mode. Yeah. And when you think about the remote operator services, there's also oftentimes that one supervisor
 **中文：** 而且边缘情况仍然会发生。这是人类可以带来的软技能。远程助手实际上是一种信任模式。是的。当您想到远程操作员服务时，通常还会有一位主管
-
 
 ## Operator-to-vehicle ratios and where situational awareness breaks down
 
@@ -657,7 +636,6 @@
 **EN:** how we can protect and how we can actually standardize the way in which remote assistants are receiving information. And the sooner we do that work, the more human factors work into the interfaces and shift work and workload and so on, the better.
 **中文：** 我们如何保护以及如何真正标准化远程助理接收信息的方式。我们越早做这项工作，界面、轮班工作和工作量等方面的人为因素就越多，效果就越好。
 
-
 ## Is Europe's caution a disadvantage - or an advantage?
 
 **[39:43 – 39:59]**
@@ -688,7 +666,6 @@
 **EN:** And so in order to build a system that works and works for everybody, taking this slightly cautious approach, in my opinion, is the right one. And you build an anthropometric exactly to advice across government, academia and industry.
 **中文：** 因此，为了建立一个适用于每个人的系统，在我看来，采取这种稍微谨慎的方法是正确的。您可以根据政府、学术界和工业界的建议构建人体测量学。
 
-
 ## Anthrometric: when human factors work arrives too late
 
 **[41:46 – 42:02]**
@@ -706,7 +683,6 @@
 **[42:33 – 42:49]**
 **EN:** that is a mistake. Human factors is kind of the commercial glue that is going to make the business case and bring the users in. One last question to round it up. From everything you have described now,
 **中文：** 这是一个错误。人为因素是一种商业粘合剂，它将形成商业案例并吸引用户。最后一个问题是要总结的。从你现在所描述的一切来看，
-
 
 ## Who should take this most seriously, and the next frontier: women's safety
 
@@ -753,7 +729,6 @@
 **[45:27 – 45:40]**
 **EN:** is there, not just whether people are safe, they need to feel safe. That sounds super interesting, Claire, and I want to thank you for taking the time today and shed some light on a topic that is probably not on everyone's mind.
 **中文：** 是否存在，不仅仅是人们是否安全，他们需要感到安全。这听起来非常有趣，克莱尔，我要感谢你今天抽出时间来阐明一个可能不是每个人都在考虑的话题。
-
 
 ## Closing thoughts
 

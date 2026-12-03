@@ -2,7 +2,6 @@
 > 已按官方节目简介与上下文校正专名误听：James Bang → **James Peng（彭军）**、Jingxua → **Tsinghua**、Jianqing Liu / Tian Cheng Lo → **楼天城 Tiancheng Lou（CTO）**、Z4X → **丰田 bZ4X**、Vern(e) → **Verne**、boat → **Bolt**、the Atlantis → **Stellantis**、Zacreb → **Zagreb**、RGA → **RTA**、Mova Saleh → **Mowasalat**、railroad → **real road**、pony board → **Pony World**、unieconomics → **unit economics**、Robotech C13 → **robotaxi 约 1,200 万 / robotruck 约 1,300 万美元**。
 > 所有 `[mm:ss – mm:ss]` 均为音频真实时间戳。个别句子因识别歧义在译文中以括注标出，详见《总结分析》的「存疑与局限」。
 
-
 ## The founder story · 从 Google、百度到小马智行
 
 **[00:00 – 00:33]**
@@ -52,7 +51,6 @@
 **[04:18 – 04:34]**
 **EN:** And I think autonomous driving is certainly not an exception or could be actually an area that face more challenges. And maybe now let's look at Pony.ai and how Pony.ai actually makes money. Because when I look at your second quarter, for example, I see free businesses with almost equal size.
 **中文：** 而自动驾驶当然不例外，甚至可能是面临更多挑战的领域。现在也许该来看看小马智行到底怎么赚钱了。因为我看你们第二季度，是三条规模几乎相当的业务线……
-
 
 ## The business · 三条营收线、车队与谁拥有车
 
@@ -155,7 +153,6 @@
 **[14:18 – 14:39]**
 **EN:** And they can be different combinations. And it's also a good segue to get to my home continent. So Europe, Zagreb is where you made history this year. So in April, you launched Europe's first commercial robot taxi service in Zagreb with Vernon Uber with an operator on board. And in September, you started fully driverless rides with passengers on a 22 kilometer route
 **中文：** ……它们就可以有不同组合。——这也是个很好的过渡，回到我所在的大陆。欧洲，萨格勒布是你们今年创造历史的地方：四月你们与 Verne、Uber 在当地推出欧洲首个商业 robotaxi 服务，车上有操作员；九月你们开始全无人载客，跑一条 22 公里的路线……
-
 
 ## Europe · 萨格勒布、英国、德国、卢森堡与数据主权
 
@@ -267,7 +264,6 @@
 **EN:** It adds to the complexity of our system, but that has something that we need to do and we fully respect those. Sounds good. And I think now let's leave Europe and look at also your other regions and maybe starting with the Gulf because I think this is also in region where things move really fast right now.
 **中文：** 这会增加系统的复杂度，但这是我们必须做、也完全尊重的事。——明白。现在我想我们可以离开欧洲，看看其他地区，先从海湾开始，我觉得那是眼下推进特别快的区域……
 
-
 ## The Gulf · 迪拜与多哈
 
 **[25:12 – 25:35]**
@@ -285,7 +281,6 @@
 **[26:28 – 26:54]**
 **EN:** Doha is a similar thing. Doha has the initiative to support autonomous driving. Also, the local company Mova Saleh, the biggest taxi operator there, essentially turned their own fleet into autonomous. So it's a great partner to have, and they essentially helped us to enter that market. So I think the Gulf will remain to be one of the key areas we're working on.
 **中文：** 多哈情况类似，也有支持自动驾驶的倡议；当地最大的出租车运营商 Mowasalat 基本上是想把自己的车队改造成自动驾驶。这是个非常好的伙伴，可以说是他们帮我们进入了这个市场。所以我想海湾会一直是我们的重点区域之一。
-
 
 ## The numbers · 单位经济、远程协助与盈亏平衡车队
 
@@ -324,7 +319,6 @@
 **[30:18 – 30:39]**
 **EN:** that looks after 30 vehicles simultaneously. So that cost is also counted in the unique economics as well. Maybe now let's zoom out from Pony. I for the last part of this conversation and talk a bit about the industry, because I think also a lot of listeners are investors and other strategy people and your CTO, Tian Cheng
 **中文：** ……一名远程操作员同时照看 30 辆车。所以这笔成本也计入了单位经济。——也许最后这部分我们把镜头从 Pony 拉远一点，聊聊行业，因为很多听众是投资人和战略岗。你们的 CTO 楼天城说……
-
 
 ## The industry · Pony World、商品化之问与 2027
 
@@ -391,4 +385,3 @@
 **[37:02 – 37:10]**
 **EN:** very soon and we are really working on that very hard to hit that goal. Yeah, really looking forward to that. Thank you.
 **中文：** ……我们真的在非常努力地朝这个目标推进。——是的，非常期待。谢谢。
-

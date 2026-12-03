@@ -1,9 +1,6 @@
+![【0:00】ICML 会议主持页](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/1wGWzNOcWAySCuZi.webp)
 
-**SLIDE** slides/1wGWzNOcWAySCuZi.webp || 【0:00】ICML conference card || 【0:00】ICML 会议主持页
-
-
-**SLIDE** slides/2ZlGAQV3BS5jIYBx.webp || 【8:34】Scaling Deep Learning In Financial Markets — Iain Dunning, Head of AI, Hudson River Trading (title slide) || 【8:34】Scaling Deep Learning In Financial Markets — Iain Dunning，Head of AI，Hudson River Trading（标题页）
-
+![【8:34】Scaling Deep Learning In Financial Markets — Iain Dunning，Head of AI，Hudson River Trading（标题页）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/2ZlGAQV3BS5jIYBx.webp)
 
 ## 开场 · Hudson River Trading 与 HAIL
 
@@ -29,11 +26,9 @@
 **EN:** either after the talk or at our booth. But please keep those questions in mind for the end. So what is Hudson River Trading? Well, my answer to this question is varied over the years, but in the year of 2026, obviously the answer is a neo lab.
 **中文：** 无论是在演讲之后还是在我们的展位上。但最后请记住这些问题。那么什么是哈德逊河交易？好吧，多年来我对这个问题的答案各不相同，但在 2026 年，答案显然是 Neo 实验室。
 
+![【9:16】什么是 Hudson River Trading? 全球范围内全天候运营的真正 AI 交易公司；覆盖股票/期货/期权/加密等广泛产品；2002 年成立，1150+ 员工，占全球交易量 10-20%，覆盖 200+ 市场](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/WbcHbq8gdPS7LiUm.webp)
 
-**SLIDE** slides/WbcHbq8gdPS7LiUm.webp || 【9:16】What is Hudson River Trading? — A true AI trading firm; around the world, around the clock; broadly equities/futures/options/crypto... 2002 founded, 1150+ people, 10-20% of global volume, 200+ markets || 【9:16】什么是 Hudson River Trading? 全球范围内全天候运营的真正 AI 交易公司；覆盖股票/期货/期权/加密等广泛产品；2002 年成立，1150+ 员工，占全球交易量 10-20%，覆盖 200+ 市场
-
-
-**SLIDE** slides/hN6Eo0uDbDIVEO1H.webp || 【9:18】What is Hudson River Trading? (same stats) || 【9:18】什么是 Hudson River Trading（同样的关键数字）
+![【9:18】什么是 Hudson River Trading（同样的关键数字）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/hN6Eo0uDbDIVEO1H.webp)
 
 **[09:28 – 09:44]**
 **EN:** A neo lab that's focused on first applying AI to markets and then of course apply AI to everything else. But seriously, we are an AI trading firm. And what I mean by that is we use sort of principles of artificial intelligence. AI can be much smarter than us in the domain of trading.
@@ -51,11 +46,9 @@
 **EN:** especially people on the West Coast of America who are like, hmm, wouldn't it be interesting if someone applied AI to markets? And I say to them, wouldn't it be interesting indeed?
 **中文：** 尤其是美国西海岸的人们，他们会想，嗯，如果有人将人工智能应用于市场，那不是很有趣吗？我对他们说，这难道不是很有趣吗？
 
+![【10:24】什么是 HRT AI Labs (HAIL)? 研究员和工程师；构建面向市场的 foundation models；是交易系统的核心；不为研究而研究；基础研究是关键；十多年仍在推动前沿](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/Clnt2y5KUCMzrXiO.webp)
 
-**SLIDE** slides/Clnt2y5KUCMzrXiO.webp || 【10:24】What is HRT AI Labs (HAIL)? — Researchers and engineers; build foundation models for markets; core of our trading systems; not research-for-research-sake; basic research is essential; more than a decade, still pushing the frontier || 【10:24】什么是 HRT AI Labs (HAIL)? 研究员和工程师；构建面向市场的 foundation models；是交易系统的核心；不为研究而研究；基础研究是关键；十多年仍在推动前沿
-
-
-**SLIDE** slides/8OfJEgVqIQ0VsM67.webp || 【10:25】Same HAIL overview || 【10:25】HAIL 概览（同上）
+![【10:25】HAIL 概览（同上）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/8OfJEgVqIQ0VsM67.webp)
 
 **[10:25 – 10:41]**
 **EN:** So the team I run is called Hail HIT AI Labs. We're just a team of researchers and engineers and what I sort of describe ourselves as doing has also changed over the years, even if the work hasn't changed necessarily that much. And the way I like to frame it now
@@ -77,11 +70,9 @@
 **EN:** and I think that's a really exciting thing. And I wanna kind of give you an insight into what we're actually doing, but at a high level. I wanna kind of familiarize you guys with the idea of market data as a modality, just like other modalities, like languages, images,
 **中文：** 我认为这是一件非常令人兴奋的事情。我想让你们深入了解我们实际上在做什么，但是是在高层次上。我想让你们熟悉市场数据作为一种模式的概念，就像其他模式一样，比如语言、图像、
 
+![【11:28】今天讲什么 将市场与市场数据作为模态引入；构建 Large Market Models 的可行性（参考 LLM）；强调其中的独特挑战；…开始这场对话](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/Kz0JFrwbN0ANLS3p.webp)
 
-**SLIDE** slides/Kz0JFrwbN0ANLS3p.webp || 【11:28】Today's Talk — Introduce the idea of markets and market data as a modality; feasibility of building Large Market Models (c.f. LLMs); highlight some of the unique challenges; ...start the conversation! || 【11:28】今天讲什么 将市场与市场数据作为模态引入；构建 Large Market Models 的可行性（参考 LLM）；强调其中的独特挑战；…开始这场对话
-
-
-**SLIDE** slides/OwiVYYnh6JWLsIJx.webp || 【11:29】Today's Talk (same outline) || 【11:29】今天讲什么（同上提纲）
+![【11:29】今天讲什么（同上提纲）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/OwiVYYnh6JWLsIJx.webp)
 
 **[11:39 – 11:55]**
 **EN:** audio, video, I wanna kind of convince you that trading markets or an environment where sort of LLM-like ideas can be employed and highlight some of the unique challenges of doing so. And again, you know, just starting the conversation is so much I can say about this,
@@ -91,18 +82,13 @@
 **EN:** but I'm only gonna be talking for a mere 40 minutes or so. So, wow, my background image is gone. Markets and market data. So I sense a lot of misunderstanding sometimes when it comes to talking about what a market even is. There's a sort of notion that markets are zero sum,
 **中文：** 但我只会讲 40 分钟左右。所以，哇，我的背景图片不见了。市场和市场数据。因此，当谈到市场是什么时，我有时会感到很多误解。有一种观念认为市场是零和的
 
+![【11:58】Markets and Market Data（章节扉页）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/6aN3sj8w9HrP5Q0y.webp)
 
-**SLIDE** slides/6aN3sj8w9HrP5Q0y.webp || 【11:58】Markets and Market Data (section opener) || 【11:58】Markets and Market Data（章节扉页）
+![【11:59】Markets and Market Data（标题留白）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/qvDleov9Q764aOjZ.webp)
 
+![【12:02】什么是市场 把买卖双方撮合在一起。古代人们约定在同一时间地点交易。但可以做得更好… 表达更复杂观点？挂单（resting quotes）。跨时空？做市商。价格发现。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/vwMnQh1JiPZIY4z3.webp)
 
-**SLIDE** slides/qvDleov9Q764aOjZ.webp || 【11:59】Markets and Market Data (title only) || 【11:59】Markets and Market Data（标题留白）
-
-
-**SLIDE** slides/vwMnQh1JiPZIY4z3.webp || 【12:02】What is a Market? — Bring together seller and buyer. In 'ancient' times: everyone agrees to meet at one place and time to trade. But can do better… Express more complex views? Resting 'quotes'. Across time and space? Market makers. Price discovery. || 【12:02】什么是市场 把买卖双方撮合在一起。古代人们约定在同一时间地点交易。但可以做得更好… 表达更复杂观点？挂单（resting quotes）。跨时空？做市商。价格发现。
-
-
-**SLIDE** slides/ZsrgjOjGjZfhnMOa.webp || 【12:04】What is a Market? (same, with image of trading floor) || 【12:04】什么是市场（同上，配交易大厅图）
-
+![【12:04】什么是市场（同上，配交易大厅图）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/ZsrgjOjGjZfhnMOa.webp)
 
 ## Markets and Market Data
 
@@ -167,11 +153,9 @@
 **EN:** to facilitate price discovery. In the course of acting in markets, we kind of discover the fair price for things. You can use that to do various economically useful things like hedging and various, well, degenerate things as well.
 **中文：** 以促进价格发现。在市场运作的过程中，我们会发现事物的公平价格。你可以用它来做各种经济上有用的事情，比如对冲和各种退化的事情。
 
+![【15:06】限价订单簿 卖方：$110(10)/$105(5)/$104(100)/$102(20)；买方：$100(10)/$99(100)/$98(1)/$96(20)。价格≈中点；你加入的队列很关键。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/I6Z34Qt5DtbFL60h.webp)
 
-**SLIDE** slides/I6Z34Qt5DtbFL60h.webp || 【15:06】Limit Order Book — Sellers: $110(10)/$105(5)/$104(100)/$102(20). Buyers: $100(10)/$99(100)/$98(1)/$96(20). Price = midpoint; the queue you join matters. || 【15:06】限价订单簿 卖方：$110(10)/$105(5)/$104(100)/$102(20)；买方：$100(10)/$99(100)/$98(1)/$96(20)。价格≈中点；你加入的队列很关键。
-
-
-**SLIDE** slides/rzggiezRSH7IW9zD.webp || 【15:06】Limit Order Book (similar order book illustration) || 【15:06】限价订单簿（类似的订单簿示意图）
+![【15:06】限价订单簿（类似的订单簿示意图）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/rzggiezRSH7IW9zD.webp)
 
 **[15:06 – 15:21]**
 **EN:** So, all this market talk, what does it actually look like at a lower level? This is something that you normally see described, especially in sort of academic finance literatures, the limit order book. It's a very simple concept.
@@ -209,8 +193,7 @@
 **EN:** And why would you use handcrafted features when you could just use the real data? And so, I like to think of the real data, and I like to think of it at this level especially because it works with my little LLM analogy I'm trying to force on you,
 **中文：** 当您可以使用真实数据时，为什么还要使用手工制作的功能呢？所以，我喜欢思考真实的数据，我喜欢在这个层面上思考它，特别是因为它与我试图强加给你的法学硕士的小类比相符，
 
-
-**SLIDE** slides/gP3Zeqnjf2UMWT1D.webp || 【17:06】The real data: the stream of events — Multiagent environments, actions: BUY 20@$100, SELL 10@$102, SELL 20@$103; ADD = add an order (buy/sell, size, price); DELETE = resting order; CHANGE = resting order; TRADE against a resting order. Also auctions, funding rate, LULD. || 【17:06】真实数据：事件流 多智能体环境的动作：BUY 20@$100、SELL 10@$102、SELL 20@$103；ADD（挂单）、DELETE（撤单）、CHANGE（改单）、TRADE（成交）。还有集合竞价、资金费率、LULD 等。
+![【17:06】真实数据：事件流 多智能体环境的动作：BUY 20@$100、SELL 10@$102、SELL 20@$103；ADD（挂单）、DELETE（撤单）、CHANGE（改单）、TRADE（成交）。还有集合竞价、资金费率、LULD 等。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/gP3Zeqnjf2UMWT1D.webp)
 
 **[17:18 – 17:31]**
 **EN:** is to think about the stream of events. So, as I discussed earlier, markets are multi-Asian environments where everything on the feed of events is the action of an agent. We don't know much about these agents.
@@ -244,8 +227,7 @@
 **EN:** The feed broadcasts updates on something about the net position of the market and the difference from the underlier and so on and how much you have to pay for your margin. Some markets have limit up, limit down, which is basically saying that the market
 **中文：** 该提要广播有关市场净头寸、与底层市场的差异等以及您必须支付多少保证金的更新信息。有的市场涨停、跌停，基本上就是说市场
 
-
-**SLIDE** slides/IRJxKTwxWe83AVMe.webp || 【19:07】Same 'stream of events' overview || 【19:07】事件流概览（同上）
+![【19:07】事件流概览（同上）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/IRJxKTwxWe83AVMe.webp)
 
 **[19:14 – 19:27]**
 **EN:** doesn't let the price change too much within some time period. There's all sorts of rules about that, and the market will tell you about those price bands. All this rich information, and this is kind of the substance
@@ -255,11 +237,9 @@
 **EN:** for which we have to build our large market models. So I'm gonna keep torturing this analogy forever. So events as a language like modality. One thing that's interesting to think about is are market events more or less rich than words or tokens?
 **中文：** 为此我们必须建立我们的大市场模型。所以我会永远折磨这个类比。因此事件作为一种语言就像情态一样。值得思考的一件有趣的事情是，市场事件比文字或代币更丰富还是更不丰富？
 
+![【19:29】把事件当作类语言模态 市场事件：信息含量 vs LLM token？ 远远不止一个 token？ 每个事件是一个「verb + 多个属性」，如 Add Order: Buy Direction, $100.02, 50 Shares, GTC。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/lXhT0YQqAOuisOSj.webp)
 
-**SLIDE** slides/lXhT0YQqAOuisOSj.webp || 【19:29】Events as a language-like modality — Market event: information content vs LLM token? More than a token? Each event is a 'verb' with various properties; e.g. Add Order: Buy Direction, $100.02, 50 Shares, GTC. || 【19:29】把事件当作类语言模态 市场事件：信息含量 vs LLM token？ 远远不止一个 token？ 每个事件是一个「verb + 多个属性」，如 Add Order: Buy Direction, $100.02, 50 Shares, GTC。
-
-
-**SLIDE** slides/95XoT5AE2myGqutx.webp || 【19:30】Same 'language-like modality' diagram || 【19:30】类语言模态图（同上）
+![【19:30】类语言模态图（同上）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/95XoT5AE2myGqutx.webp)
 
 **[19:46 – 20:02]**
 **EN:** I'm just gonna use word and token kind of interchangeably. So a few, don't know what I'm talking about, but I'm sure you do. Here's the tokenization of this sentence. Market event information content versus LLM token. And generally each word and the punctuation here
@@ -289,11 +269,9 @@
 **EN:** I actually have five trillion tokens, and so I can train a Chinchilla optimal model of so on, so on, so on. On the other hand, I think my argument might suck, and this is why, and this is because many market events basically don't have much information content.
 **中文：** 我实际上有五万亿代币，所以我可以训练一个 Chinchilla 最优模型等等。另一方面，我认为我的论点可能很糟糕，这就是原因，这是因为很多市场事件基本上没有太多信息内容。
 
+![【21:19】还不及一个 token？ 许多事件信息含量为零（无信息优势的 traders、两边挂单）。要考虑的维度：时间（非泊松、position embeddings？）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/1d3ccqBDNBZiBWpv.webp)
 
-**SLIDE** slides/1d3ccqBDNBZiBWpv.webp || 【21:19】Less than a token? — Many events have ~zero information content (uniformed traders, no-signal two-sided quotes). Something to consider: time (non-poisson, position embeddings?) || 【21:19】还不及一个 token？ 许多事件信息含量为零（无信息优势的 traders、两边挂单）。要考虑的维度：时间（非泊松、position embeddings？）
-
-
-**SLIDE** slides/uHqgnx4e7A8ioP8q.webp || 【21:20】Less than a token? (same) || 【21:20】还不及一个 token？（同上）
+![【21:20】还不及一个 token？（同上）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/uHqgnx4e7A8ioP8q.webp)
 
 **[21:31 – 21:42]**
 **EN:** They have bytes of information, they express many different things, but do they have any kind of juice to them? In my previous example, every sort of word in that sentence had quite a lot of semantic meaning, apart from maybe the colon.
@@ -323,21 +301,17 @@
 **EN:** But something else I want to throw in there into your thought experiments about this topic is the role that time plays. So in this example, there's no explicit position embedding because that's not how we think about LLMs, right?
 **中文：** 但我想在你关于这个主题的思想实验中加入一些东西，那就是时间所扮演的角色。所以在这个例子中，没有明确的职位嵌入，因为这不是我们对法学硕士的看法，对吗？
 
+![【22:55】类语言模态回顾（同上）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/q5RdHNqkiFSSLFSr.webp)
 
-**SLIDE** slides/q5RdHNqkiFSSLFSr.webp || 【22:55】Same 'language-like modality' recap || 【22:55】类语言模态回顾（同上）
-
-
-**SLIDE** slides/AeUcUeCTzyqMDInL.webp || 【22:56】More than a token? — Each event: a 'verb' + various properties; Add Order: Buy Direction, $100.02, 50 Shares, GTC || 【22:56】超过一个 token？ 每个事件：一个「verb」+ 多个属性；举例 Add Order: Buy Direction, $100.02, 50 Shares, GTC
+![【22:56】超过一个 token？ 每个事件：一个「verb」+ 多个属性；举例 Add Order: Buy Direction, $100.02, 50 Shares, GTC](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/AeUcUeCTzyqMDInL.webp)
 
 **[23:01 – 23:16]**
 **EN:** We take the positional embedding as something that's sort of at this orthogonal access to the token embedding. You use ROPE or whatever, or NOPE, which I can't believe is a thing. So you do a positional embedding on the tokens.
 **中文：** 我们将位置嵌入视为对令牌嵌入的正交访问。你可以使用绳子或其他任何东西，或者不使用，我不敢相信这是一件事。因此，您对标记进行位置嵌入。
 
+![【23:13】不及一个 token / 考虑时间 / 非泊松 / 位置 embedding？](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/S0E0iDoYlhA3OjB9.webp)
 
-**SLIDE** slides/S0E0iDoYlhA3OjB9.webp || 【23:13】Less than a token / Consider time / Non-poisson / Position embeddings? || 【23:13】不及一个 token / 考虑时间 / 非泊松 / 位置 embedding？
-
-
-**SLIDE** slides/eorGHBhByiYAIYNR.webp || 【23:14】Same slide || 【23:14】同一页
+![【23:14】同一页](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/eorGHBhByiYAIYNR.webp)
 
 **[23:17 – 23:32]**
 **EN:** It works, I think, because there's no sort of sense of a cadence, it's just a incrementing index, position in document, and it's fine. You can do a lot of things with that. But in markets, there's this interesting element of time and timeliness.
@@ -351,11 +325,9 @@
 **EN:** like a positional embedding might, you might be missing something in how you represent the market data. And so if you think of time as actually being part of the event itself, it makes each individual event a far more rich concept.
 **中文：** 就像位置嵌入一样，您可能会在表示市场数据的方式中遗漏一些东西。因此，如果您认为时间实际上是事件本身的一部分，那么它会使每个单独的事件成为一个更加丰富的概念。
 
+![【23:56】具体化：市场数据 KRX 约 2500 家上市公司；可交易品种远多于此。6 月份股票 feed 日均约 3 亿事件（Samsung 005930、SK Hynix 000660 — 6 月 23 日当天各 400 万事件）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/KEmldqiZzluMqfkq.webp)
 
-**SLIDE** slides/KEmldqiZzluMqfkq.webp || 【23:56】Making it concrete: 시장 데이터 — ~2500 listed companies at KRX; many more tradable instruments. ~300M events/day on equities feed in June (Samsung 005930, SK Hynix 000660 — both hit 4M events on June 23rd) || 【23:56】具体化：市场数据 KRX 约 2500 家上市公司；可交易品种远多于此。6 月份股票 feed 日均约 3 亿事件（Samsung 005930、SK Hynix 000660 — 6 月 23 日当天各 400 万事件）
-
-
-**SLIDE** slides/aEXxZ1TdpPcFtTyS.webp || 【23:57】Same Korean market example || 【23:57】同一韩国市场例子
+![【23:57】同一韩国市场例子](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/aEXxZ1TdpPcFtTyS.webp)
 
 **[23:58 – 24:11]**
 **EN:** But anyway, we are in Korea, and so I thought I'd give some worked examples about Korean markets to kind of show you what I mean. So I learned that a lot of Korean words are romanized or inverse, what's inverse of romanization?
@@ -389,11 +361,9 @@
 **EN:** even if you don't buy my math about events to tokens. You've already got something very rich just there. If you're gonna have to design a system that can handle 4 million events in a day. So what are these events? Well, in the Korean feed,
 **中文：** 即使你不相信我关于事件到代币的数学。你已经拥有了非常丰富的东西。如果您需要设计一个可以在一天内处理 400 万个事件的系统。那么这些事件是什么？嗯，在韩国的饲料中，
 
+![【25:25】Book state update（多次 resting order 变化）+ 成交事件。每条事件约 10 字节信息；book:trade ≈ 7:1。突发性极强：例如 Samsung 单个 60 秒窗口内可出现 44,564 次事件](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/SLa71brd16oYy3IR.webp)
 
-**SLIDE** slides/SLa71brd16oYy3IR.webp || 【25:25】Book state update (multiple resting order changes); Trade events. ~10 bytes of info per event; ~7:1 ratio of book:trades. Bursty, e.g. Samsung hit 44,564 events in a single 60s window || 【25:25】Book state update（多次 resting order 变化）+ 成交事件。每条事件约 10 字节信息；book:trade ≈ 7:1。突发性极强：例如 Samsung 单个 60 秒窗口内可出现 44,564 次事件
-
-
-**SLIDE** slides/0YSxblpOLGqJ5kad.webp || 【25:26】Same book:trade ratio + burstiness || 【25:26】同一 book:trade 比 + 突发性
+![【25:26】同一 book:trade 比 + 突发性](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/0YSxblpOLGqJ5kad.webp)
 
 **[25:30 – 25:43]**
 **EN:** there's two main event types. There's a book state update, which is basically saying these autos in the book changed and that can be just like one book, one order change. It could be many in one update. You could just disaggregate it into the individual updates.
@@ -419,21 +389,17 @@
 **EN:** which we'll talk about more in a few minutes, it's interesting to think about what kind of model it could keep up with such a flux of events. Here's a beautiful Opus 4.8 visualization of a non-person nature of a market. I assume it's real, but AI, who can tell?
 **中文：** 我们将在几分钟内详细讨论这一点，思考什么样的模型可以跟上如此多的事件是很有趣的。这是一个美丽的 Opus 4.8 可视化，展示了市场的非人本质。我认为这是真的，但是人工智能，谁能说得出来呢？
 
+![【26:42】Poisson 模拟 vs 真实市场事件 时间轴（分钟）。重尾、突发的现实 vs 同样均值的 Poisson — 明显不是 Poisson；长尾决定基础设施和建模策略。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/8sfrq1GCZXX951fb.webp)
 
-**SLIDE** slides/8sfrq1GCZXX951fb.webp || 【26:42】Poisson simulation vs REAL market events — time-in-session (minutes). Heavy-tailed bursty reality vs mean-rate Poisson (clearly NOT Poisson; long tails drive infrastructure & modeling). || 【26:42】Poisson 模拟 vs 真实市场事件 时间轴（分钟）。重尾、突发的现实 vs 同样均值的 Poisson — 明显不是 Poisson；长尾决定基础设施和建模策略。
-
-
-**SLIDE** slides/pbY7jQcMqg910nTO.webp || 【26:43】Same Poisson vs reality chart || 【26:43】同上 Poisson vs 现实图
+![【26:43】同上 Poisson vs 现实图](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/pbY7jQcMqg910nTO.webp)
 
 **[26:52 – 27:09]**
 **EN:** It is real market data, at least at the source. Okay, so here is continuing this maybe tortured argument of comparing to LLM datasets. So back of the envelope math, bear with me. 300 million events per day, times roughly 250 trading days per year.
 **中文：** 这是真实的市场数据，至少在源头上是这样。好的，这里继续与 LLM 数据集进行比较的可能令人痛苦的争论。所以，请耐心等待。每天发生 3 亿个事件，相当于每年大约 250 个交易日。
 
+![【26:54】与 LLM 数据集对比 粗略估算：3 亿事件/日 × 250 个交易日/年 = 750 亿事件/年；十年历史 → 约 0.5 万亿事件数据集](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/UZNQ42BVlLHx9FKA.webp)
 
-**SLIDE** slides/UZNQ42BVlLHx9FKA.webp || 【26:54】Comparing to LLM Datasets — Back of the envelope: 300M events/day × 250 trading days/year = 75B events/year; decade history → roughly 0.5T event dataset || 【26:54】与 LLM 数据集对比 粗略估算：3 亿事件/日 × 250 个交易日/年 = 750 亿事件/年；十年历史 → 约 0.5 万亿事件数据集
-
-
-**SLIDE** slides/DrYp8WBYgS9JyTMA.webp || 【26:56】Same back-of-envelope || 【26:56】同上估算
+![【26:56】同上估算](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/DrYp8WBYgS9JyTMA.webp)
 
 **[27:09 – 27:22]**
 **EN:** It gives you 75 billion events per year. Don't check the math, I'm pretty sure it's right, but who knows? You know, roughly a decade of history, allowing for sort of growing activity over time, gives you roughly half a trillion market event datasets
@@ -443,11 +409,9 @@
 **EN:** without really breaking a sweat. That is a pretty decent amount of data for any sort of LLM type problem. If you think about GPT-3, and I had to go look this up because GPT-3 was a million years ago, and I'm getting very old, I've realized,
 **中文：** 不费吹灰之力。对于任何类型的 LLM 类型问题来说，这都是相当不错的数据量。如果你想到 GPT-3，我必须去查一下，因为 GPT-3 是一百万年前的事，而且我已经很老了，我意识到，
 
+![【27:30】LMM 对 LLM 数据集 GPT-3：约 500B 语料 [30B】；Llama-3：15T。KRX Equity Market Data 约 500B；再叠加期货、期权、其他交易所；再做「event per token」换算 → 全球市场！约 [Chinchilla】 10× 的事件量。启示：做大规模预训练语料的现实路径已具备。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/AEpK5iZqdsPjkJsZ.webp)
 
-**SLIDE** slides/AEpK5iZqdsPjkJsZ.webp || 【27:30】Comparing LMM to LLM datasets — GPT-3: ~500B corpus [30B]; Llama-3: 15T. KRX Equity Market Data: ~500B… then futures, options, other exchanges; then 'event per token' estimate → markets around the world! ~10× the events of [Chinchilla] reference. Implication: massive pretraining corpora are realistic. || 【27:30】LMM 对 LLM 数据集 GPT-3：约 500B 语料 [30B]；Llama-3：15T。KRX Equity Market Data 约 500B；再叠加期货、期权、其他交易所；再做「event per token」换算 → 全球市场！约 [Chinchilla] 10× 的事件量。启示：做大规模预训练语料的现实路径已具备。
-
-
-**SLIDE** slides/i8cjKkhKVtDMBTYV.webp || 【27:31】Same comparison || 【27:31】同一对比
+![【27:31】同一对比](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/i8cjKkhKVtDMBTYV.webp)
 
 **[27:37 – 27:57]**
 **EN:** but GPT-3 was trained on a mere 500 billion token corpus, actually only trained for the first 300 billion of that. LLM-3, not that long after, I guess, in the scheme of things, 15 trillion tokens. So my Korean equity market dataset, 500 billion market events, not tokens,
@@ -461,11 +425,9 @@
 **EN:** For example, Nvidia stock has roughly 10 times the event per day that Samsung does. You end up realizing you have quite a substantial dataset. Now a brief aside to go on a completely different tangent to kind of, don't worry, I'll come back, but let's talk about what I'm actually gonna do
 **中文：** 例如，Nvidia 股票每天发生的事件大约是三星的 10 倍。您最终意识到您拥有相当大的数据集。现在稍微说点题外话，谈谈完全不同的切线，别担心，我会回来的，但让我们谈谈我实际上要做什么
 
+![【28:23】插曲：基础交易策略 「Taking」= 流动性回收 / 价格发现（价格预测）。「Liquidity Addition」= 做市。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/lR4XQGwKR0gOQObd.webp)
 
-**SLIDE** slides/lR4XQGwKR0gOQObd.webp || 【28:23】Aside: Basic Trading Strategy? — 'Taking' = Liquidity Removal / Price Discovery (Price Prediction). 'Liquidity Addition' / Market Making. || 【28:23】插曲：基础交易策略 「Taking」= 流动性回收 / 价格发现（价格预测）。「Liquidity Addition」= 做市。
-
-
-**SLIDE** slides/M5SblmcQ5J7K33AX.webp || 【28:25】Same trading strategy taxonomy || 【28:25】同一交易策略分类
+![【28:25】同一交易策略分类](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/M5SblmcQ5J7K33AX.webp)
 
 **[28:33 – 28:44]**
 **EN:** with this stuff. So I've been talking a lot about large market models and yada, yada, yada, but what do we really do here at Hasan River Trading? Well, it's kind of complicated, but a very simple way to describe it is we figure out
@@ -487,11 +449,9 @@
 **EN:** We want to predict the future, not just kind of build a blob of neural networks about markets. And when I was a wee lad, I learned a little helpful heuristic for how to fit models, linear models, remember those?
 **中文：** 我们想要预测未来，而不仅仅是构建一堆关于市场的神经网络。当我还是个小孩子的时候，我学到了一些关于如何拟合模型、线性模型的有用启发式方法，还记得那些吗？
 
+![【29:30】老派 scaling 律 Number(parameters) ∝ Number(horizons)。1 分钟 horizon（HFT）；10^5 horizons/年（6.5 小时 × 252 日）；10^9 horizons/年（1 万只股票）。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/0xwqgZxsYHUKJipq.webp)
 
-**SLIDE** slides/0xwqgZxsYHUKJipq.webp || 【29:30】Old Fashioned Scaling Laws — Number(parameters) ∝ Number(horizons). 1 minute horizon (HFT); 10^5 horizons/year (6.5hr × 252d); 10^9 horizons/year (10k stocks). || 【29:30】老派 scaling 律 Number(parameters) ∝ Number(horizons)。1 分钟 horizon（HFT）；10^5 horizons/年（6.5 小时 × 252 日）；10^9 horizons/年（1 万只股票）。
-
-
-**SLIDE** slides/6V3wR6mY2r5xhwqp.webp || 【29:32】Same scaling law framework || 【29:32】同一 scaling 律框架
+![【29:32】同一 scaling 律框架](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/6V3wR6mY2r5xhwqp.webp)
 
 **[29:40 – 29:57]**
 **EN:** So the heuristic was as follows. If I'm trying to fit a linear regression model to a set of data, I should aspire to have 10 data points per parameter of my linear regression model. This sounds pretty, this sound actually quite quaint for a while because for a while people were doing
@@ -521,11 +481,9 @@
 **EN:** That might be a little bit tricky. So maybe I should instead fit a deep learning model to it. And so it's a completely different logic, but I say it because if you put this all together by my market events token analogy, it's very reasonable to think we might have 10
 **中文：** 这可能有点棘手。所以也许我应该为它安装一个深度学习模型。所以这是一个完全不同的逻辑，但我这么说是因为如果你通过我的市场事件代币类比将所有这些放在一起，那么认为我们可能有 10 个是非常合理的
 
+![【31:18】合在一起 「Scaling Law Math」：10–100T events 下，100B–1T 参数模型可行。「Prediction Horizon Math」：1T–10T horizons 下，100B–1T 参数模型可行。→ 进入 Modelling and Scaling 章节。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/OWHG1Nv6FEnHPYh3.webp)
 
-**SLIDE** slides/OWHG1Nv6FEnHPYh3.webp || 【31:18】Putting it together — 'Scaling Law Math': with 10–100T events, a 100B–1T parameter model is feasible. 'Prediction Horizon Math': with 1T–10T horizons, 100B–1T parameter models are feasible. → Modelling and Scaling. || 【31:18】合在一起 「Scaling Law Math」：10–100T events 下，100B–1T 参数模型可行。「Prediction Horizon Math」：1T–10T horizons 下，100B–1T 参数模型可行。→ 进入 Modelling and Scaling 章节。
-
-
-**SLIDE** slides/goIKWG2K4zNvjTYL.webp || 【31:19】Same 'putting it together' bullet || 【31:19】同一「合在一起」要点
+![【31:19】同一「合在一起」要点](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/goIKWG2K4zNvjTYL.webp)
 
 **[31:27 – 31:41]**
 **EN:** to a hundred trillion events in our data set. And so by standard sort of scaling law of math, it should stand to reason that every quant finance firm should be racing to build the ultimate one trillion parameter, large market model that will understand the markets.
@@ -539,12 +497,9 @@
 **EN:** Either way, you kind of get to the same conclusion. And if you've ever wanted a sort of causal explanation for why trading firms have so many GPUs, I would present this to you as math you can impress your friends with. So that was kind of my tortured analogy section.
 **中文：** 无论哪种方式，你都会得出相同的结论。如果您想要某种因果解释来解释为什么贸易公司拥有如此多的 GPU，我会将其作为数学呈现给您，您可以通过它给您的朋友留下深刻的印象。这就是我痛苦的类比部分。
 
+![【32:03】Modelling and Scaling（章节扉页）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/jddZP3QyO1p9gbQo.webp)
 
-**SLIDE** slides/jddZP3QyO1p9gbQo.webp || 【32:03】Modelling and Scaling (section opener) || 【32:03】Modelling and Scaling（章节扉页）
-
-
-**SLIDE** slides/uXS6bSEO13mc0Sew.webp || 【32:04】Modelling and Scaling (title only) || 【32:04】Modelling and Scaling（标题留白）
-
+![【32:04】Modelling and Scaling（标题留白）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/uXS6bSEO13mc0Sew.webp)
 
 ## Modelling and Scaling
 
@@ -562,11 +517,9 @@
 **EN:** And I wanna kind of turn more to some of the ways you think about actually solving this problem. This is the bit where I give you thought experiments and no intellectual property.
 **中文：** 我想更多地关注一些你考虑实际解决这个问题的方法。这就是我给你们进行思想实验但没有知识产权的地方。
 
+![【32:18】用预测来决定记忆 LLM/LMM 中，多少 context 才「够」？如果我们关心未来 T 秒… 过去就需要 2T 秒。→ 1,200 秒、1,200,000 事件。Memory 是沉重的。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/Sz68pbANpITgiu2c.webp)
 
-**SLIDE** slides/Sz68pbANpITgiu2c.webp || 【32:18】Prediction to Inform Memory — In LLM or LMM, how much context is 'enough'? If we care about T seconds in future… we need 2T seconds in past. → 1,200 seconds, 1,200,000 events. Memory is heavy. || 【32:18】用预测来决定记忆 LLM/LMM 中，多少 context 才「够」？如果我们关心未来 T 秒… 过去就需要 2T 秒。→ 1,200 秒、1,200,000 事件。Memory 是沉重的。
-
-
-**SLIDE** slides/0bKb6JeFhSbwxMVF.webp || 【32:19】Same prediction-to-inform-memory || 【32:19】同一「预测驱动记忆」
+![【32:19】同一「预测驱动记忆」](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/0bKb6JeFhSbwxMVF.webp)
 
 **[32:20 – 32:40]**
 **EN:** So here's something that I think is a little bit tantalizing to think about. In the LLM context, we have to think about context. So pre-training is often done on really short horizons. And then later on, you try and extend the context and kind of mid training or continued pre-training stages.
@@ -600,11 +553,9 @@
 **EN:** or maybe can be solved in some way, which obviously it can be solved, but if you think that's maybe not so daunting, it gets a little bit more tough when you think about a property that's I would argue pretty unique to this modality,
 **中文：** 或者也许可以通过某种方式解决，这显然是可以解决的，但如果你认为这可能不是那么令人畏惧，那么当你想到我认为这种模式非常独特的财产时，它会变得更加困难，
 
+![【34:24】横截面性 在 1,200 秒窗口内跨产品（KRX、NQ、ES、CL…）≈ 1,200,000 事件；600 秒窗口内跨产品的「more events」堆叠仍然可观。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/O3sGGUWSp5RAGZkb.webp)
 
-**SLIDE** slides/O3sGGUWSp5RAGZkb.webp || 【34:24】Cross-Sectionality — Cross products (KRX, NQ, ES, CL…) over a 1,200-second window ≈ 1,200,000 events; events stack up further across products over a 600-second window. || 【34:24】横截面性 在 1,200 秒窗口内跨产品（KRX、NQ、ES、CL…）≈ 1,200,000 事件；600 秒窗口内跨产品的「more events」堆叠仍然可观。
-
-
-**SLIDE** slides/wP3BzMFLEfOIrxs0.webp || 【34:25】Same cross-section diagram || 【34:25】同一横截面图
+![【34:25】同一横截面图](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/wP3BzMFLEfOIrxs0.webp)
 
 **[34:30 – 34:42]**
 **EN:** which is cross sectionality. This is this very intuitive idea that financial instruments don't stand alone. They interact with other related instruments at the very high level, just correlation. But we're not trying to do,
@@ -642,11 +593,9 @@
 **EN:** They're all co-oval things. You can't just kind of offline this. You have to grapple with it directly.
 **中文：** 它们都是共椭圆形的东西。你不能只是离线。你必须直接应对它。
 
+![【36:14】速度的作用 Intelligence 与 Response time 的 Pareto 曲线：nano / micro / milli / shrug。挂钟延迟决定可行的 intelligence 上界。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/R9vmmvbuc4C34NuM.webp)
 
-**SLIDE** slides/R9vmmvbuc4C34NuM.webp || 【36:14】Role of Speed — 'Pareto' curve of Intelligence vs Response time: nano / micro / milli / shrug. Wall-clock latency dictates the feasible intelligence envelope. || 【36:14】速度的作用 Intelligence 与 Response time 的 Pareto 曲线：nano / micro / milli / shrug。挂钟延迟决定可行的 intelligence 上界。
-
-
-**SLIDE** slides/VvNquG1Jt7WY429R.webp || 【36:16】Same Role of Speed Pareto || 【36:16】同一 Role of Speed Pareto
+![【36:16】同一 Role of Speed Pareto](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/VvNquG1Jt7WY429R.webp)
 
 **[36:17 – 36:32]**
 **EN:** Which brings me to a slide which maybe was presented by a different speaker at this conference earlier today, but the role of speed. So why is it a problem that we need so much context? Well, just because it's slow, right? If you had a magical model
@@ -692,11 +641,9 @@
 **EN:** It's not an exclusionary thing. You have to be a nanosecond reaction trader or not. It's actually, you can be at many points in a spectrum simultaneously. And indeed, the best firms are. So model design implications.
 **中文：** 这不是一个排他性的事情。无论你是否是一个纳秒反应交易者。事实上，你可以同时处于频谱中的许多点。事实上，最好的公司就是这样。因此模型设计的影响。
 
+![【38:38】对模型设计的启示 必须有足够大的 context… 但 downsample 会丢信息；attention 推断慢；recurrent 更差且训练慢 → 关键研究问题。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/DP49NYPeQG4lYYwK.webp)
 
-**SLIDE** slides/DP49NYPeQG4lYYwK.webp || 【38:38】Implications for Model Design — Must have large context… but Downsample drops info, Attention is slow to infer, Recurrent is worse & slow to train → Key research question. || 【38:38】对模型设计的启示 必须有足够大的 context… 但 downsample 会丢信息；attention 推断慢；recurrent 更差且训练慢 → 关键研究问题。
-
-
-**SLIDE** slides/LkGjs5ihpEZxdWR0.webp || 【38:39】Same model-design implications || 【38:39】同一模型设计启示
+![【38:39】同一模型设计启示](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/LkGjs5ihpEZxdWR0.webp)
 
 **[38:43 – 38:54]**
 **EN:** We need a really large context. We have a lot of things we want to remember. We could down sample or feature engineer. This kind of sucks because it goes against the deep learning spirit of take everything in. You drop information once you start
@@ -718,14 +665,11 @@
 **EN:** but they can in theory keep like a infinite context, I suppose, right? And the reality is HIT does this. I'm not gonna say. Anyway, but we do a lot of things and I want to kind of inspire you to serve
 **中文：** 但理论上它们可以保持无限的上下文，我想，对吧？事实上，HIT 就是这么做的。我不会说。不管怎样，但我们做了很多事情，我想激励你去服务
 
+![【39:44】模型结构图 跨品种的大 context；GPU 推理；+Add Order、+Markets、simplex、encoders；非线性特征变换；位置 self-attention；trade confidence 分类器 + trade price 回归头](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/z3hTazZOgAK0q7sq.webp)
 
-**SLIDE** slides/z3hTazZOgAK0q7sq.webp || 【39:44】Model architecture diagram — large context across symbols; GPU inference; +Add Order, +Markets, simplex, encoders; non-linear feature transforms; positional self-attention; trade confidence classifier + trade price regression heads. || 【39:44】模型结构图 跨品种的大 context；GPU 推理；+Add Order、+Markets、simplex、encoders；非线性特征变换；位置 self-attention；trade confidence 分类器 + trade price 回归头
+![【39:45】同一结构图](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/mRVV4UcMOE8foLAr.webp)
 
-
-**SLIDE** slides/mRVV4UcMOE8foLAr.webp || 【39:45】Same architecture diagram || 【39:45】同一结构图
-
-
-**SLIDE** slides/oDgofczBUcWWbeEf.webp || 【39:47】Parallels to LMM Land — Recurrent + Markets + simple features GPU inference (Pass bad) vs Large context + cross-position + cross symbol GPU inference (Marginally pass) — mixed quality review! || 【39:47】与 LMM 域的对照 Recurrent + Markets + 简单特征 GPU 推理（Pass 偏少） vs Large context + cross-position + cross-symbol GPU 推理（勉强 Pass）— quality review 表现参差。
+![【39:47】与 LMM 域的对照 Recurrent + Markets + 简单特征 GPU 推理（Pass 偏少） vs Large context + cross-position + cross-symbol GPU 推理（勉强 Pass）— quality review 表现参差。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/oDgofczBUcWWbeEf.webp)
 
 **[39:52 – 40:07]**
 **EN:** by again going back to the LLM analogy. So these are beautiful chat GPT 5.5 pro image-generated models, hand lovingly prompted by myself. And these are, this is the Alpha, right? This is sort of the insights from LLM land
@@ -743,21 +687,17 @@
 **EN:** is they have small draft models that run ahead and generate tokens as fast as they can. And then a big chunky LLM comes and verifies the response, speculative decoding. I think this is very analogous to this, right? You come up with a reasonable response as fast as you can
 **中文：** 他们有小型草稿模型，可以提前运行并尽可能快地生成代币。然后一个大块的法学硕士来验证响应，推测解码。我觉得这和这个很相似，对吧？你尽快给出合理的回应
 
+![【40:46】Role of Speed Pareto（复用）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/eCjAAXBGGMNw8CzR.webp)
 
-**SLIDE** slides/eCjAAXBGGMNw8CzR.webp || 【40:46】Role of Speed Pareto (reused) || 【40:46】Role of Speed Pareto（复用）
-
-
-**SLIDE** slides/rY8mqTV3HCdUnlsZ.webp || 【40:47】Role of Speed Pareto (reused) || 【40:47】Role of Speed Pareto（复用）
+![【40:47】Role of Speed Pareto（复用）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/rY8mqTV3HCdUnlsZ.webp)
 
 **[40:51 – 41:05]**
 **EN:** and then you do something that comes back behind and it says something smarter. This is not gonna work literally for markets, but I think it just sort of shows my argument nicely. On the right, I have Slop. This is Slop, honestly guys.
 **中文：** 然后你做了一些后面的事情，它会说一些更聪明的事情。从字面上看，这对市场不起作用，但我认为这很好地表达了我的论点。右边是我的 Slop。老实说，这是Slop。
 
+![【40:58】与 LMM 域的对照 面向市场的 GPU 架构（右） vs LLM GPU 架构（左）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/1Rit91iekDuhlvWP.webp)
 
-**SLIDE** slides/1Rit91iekDuhlvWP.webp || 【40:58】Parallels to LMM Land — GPU architecture for markets (right) vs LLM (left). || 【40:58】与 LMM 域的对照 面向市场的 GPU 架构（右） vs LLM GPU 架构（左）
-
-
-**SLIDE** slides/02ItfNK3lYF3NXoI.webp || 【41:00】Same LLM/MM architecture comparison || 【41:00】同一 LLM/MM 架构对比
+![【41:00】同一 LLM/MM 架构对比](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/02ItfNK3lYF3NXoI.webp)
 
 **[41:05 – 41:19]**
 **EN:** I think the one on the left is better, but the one on the right is meant to show the idea of, it's very sort of on the cutting edge, which is this idea of doing pre-fill with a really like bulk model, like a GPU, and then using say like a Grok LPU or an etched ASIC
@@ -775,68 +715,51 @@
 **EN:** Come talk to me today.
 **中文：** 今天就来跟我聊聊吧。
 
+![【41:45】与 LLM 域的对照 Speculative Decoding（草稿→验证）✓/✗ vs GPU → ASIC Profit → Bad/Lukewarm Coffee。推理时延 vs 定制化/通用性取舍。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/cSG1XZtJaCLyD1sd.webp)
 
-**SLIDE** slides/cSG1XZtJaCLyD1sd.webp || 【41:45】Parallels to LLM Land — Speculative Decoding (Draft → Verify) ✓/✗ vs GPU → ASIC Profit → Bad/Lukewarm Coffee. Inference time vs customization/generalization trade-off. || 【41:45】与 LLM 域的对照 Speculative Decoding（草稿→验证）✓/✗ vs GPU → ASIC Profit → Bad/Lukewarm Coffee。推理时延 vs 定制化/通用性取舍。
-
-
-**SLIDE** slides/LXgNKg8FhnT3QMNP.webp || 【41:46】Same LLM parallels diagrams || 【41:46】同一 LLM 对照图
+![【41:46】同一 LLM 对照图](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/LXgNKg8FhnT3QMNP.webp)
 
 **[41:48 – 41:57]**
 **EN:** That's the same picture. And just two different versions. Sorry, my skip slide didn't work. This was Gemini's images, which I think are worse.
 **中文：** 这是同一张照片。而且只是两个不同的版本。抱歉，我的跳跃幻灯片不起作用。这是双子座的形象，我认为更糟糕。
 
+![【41:57】同一 Speculative Decoding vs GPU-to-ASIC 图](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/CcvDHOhXmA6h1pG3.webp)
 
-**SLIDE** slides/CcvDHOhXmA6h1pG3.webp || 【41:57】Same Speculative Decoding vs GPU-to-ASIC diagram || 【41:57】同一 Speculative Decoding vs GPU-to-ASIC 图
-
-
-**SLIDE** slides/W89UL8DtA273ufGX.webp || 【41:58】Parallels to LMM — large context + cross position + cross symbol (Pass marginally) vs Recurrent + Markets + simple features (Pass fail) — quality tier visualisation. || 【41:58】LMM 对照 大 context + cross position + cross symbol（勉强 Pass） vs Recurrent + Markets + 简单特征（Pass fail）— 按质量分级可视化
+![【41:58】LMM 对照 大 context + cross position + cross symbol（勉强 Pass） vs Recurrent + Markets + 简单特征（Pass fail）— 按质量分级可视化](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/W89UL8DtA273ufGX.webp)
 
 **[41:58 – 42:10]**
 **EN:** I don't know. Yeah. Although, look at that little ASIC picture. That's pretty sweet. No, wait, this is Chad GPT, this is Gemini. Right, the word cell and the efficient Chad.
 **中文：** 我不知道。是的。不过，看看那张小小的 ASIC 图片。真是太甜蜜了。不，等等，这是 Chad GPT，这是 Gemini。对了，细胞这个词和高效的乍得。
 
+![【41:59】NVIDIA H100 PCIe vs SXM（TX/NVLink）— 柱状图基准对比：TLS handshake vs SOFTMAX 速度；CUDA vs PTX vs Cooperative Distributed SASS；Communicate → Compute（跨 GPU 协作）。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/8DTuFx1DY9JHtL9N.webp)
 
-**SLIDE** slides/8DTuFx1DY9JHtL9N.webp || 【41:59】NVIDIA H100 PCIe vs SXM (TX/NVLink) — benchmark bar chart: TLS handshake vs SOFTMAX speed; PTX vs SASS vs Binary CUDA vs PTX vs Cooperative Distributed SASS; Communicate → Compute (cross-GPU cooperative). || 【41:59】NVIDIA H100 PCIe vs SXM（TX/NVLink）— 柱状图基准对比：TLS handshake vs SOFTMAX 速度；CUDA vs PTX vs Cooperative Distributed SASS；Communicate → Compute（跨 GPU 协作）。
+![【42:00】Speculative Decoding — Look-Ahead Model → Draft Predictions（yes/no）、Verify（yes/no）。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/a3WAl9G5ISU3PnOp.webp)
 
+![【42:02】同一基准柱状图 + 计算层级图](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/9VJyxghgSDwBDpIf.webp)
 
-**SLIDE** slides/a3WAl9G5ISU3PnOp.webp || 【42:00】Speculative Decoding — Look-Ahead Model → Draft Predictions (yes/no), Verify (yes/no). || 【42:00】Speculative Decoding — Look-Ahead Model → Draft Predictions（yes/no）、Verify（yes/no）。
+![【42:04】Look-Ahead Model + Draft Predictions + Verify（yes/no）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/XNmeBfzVeaNV0b93.webp)
 
+![【42:05】同一模型结构（large context 变体）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/sBM4spKxOiWlUmBv.webp)
 
-**SLIDE** slides/9VJyxghgSDwBDpIf.webp || 【42:02】Same benchmark chart + compute hierarchy || 【42:02】同一基准柱状图 + 计算层级图
+![【42:06】同一模型结构（recurrent 变体）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/IjvV2JJtooOefzOk.webp)
 
+![【42:07】Speculative Decoding ✓/✗ 验证流](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/qmzfM53XFvYxfeIP.webp)
 
-**SLIDE** slides/XNmeBfzVeaNV0b93.webp || 【42:04】Look-Ahead Model + Draft Predictions + Verify (yes/no) || 【42:04】Look-Ahead Model + Draft Predictions + Verify（yes/no）
+![【42:09】基准 + 计算层级 — NVIDIA H100 PCIe vs SXM；Communicate → Compute](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/fwdvNBeU35W5hdQ5.webp)
 
+![【42:10】柱状图：CUDA Communicate→Compute vs PTX Communicate→Compute vs SASS Communicate→Compute vs Binary Communicate→Compute（右侧绿色箭头）。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/bdQ0Nna1rDKf0Xlj.webp)
 
-**SLIDE** slides/sBM4spKxOiWlUmBv.webp || 【42:05】Same model architecture (large context variant) || 【42:05】同一模型结构（large context 变体）
-
-
-**SLIDE** slides/IjvV2JJtooOefzOk.webp || 【42:06】Same model architecture (recurrent variant) || 【42:06】同一模型结构（recurrent 变体）
-
-
-**SLIDE** slides/qmzfM53XFvYxfeIP.webp || 【42:07】Speculative Decoding ✓/✗ verification flow || 【42:07】Speculative Decoding ✓/✗ 验证流
-
-
-**SLIDE** slides/fwdvNBeU35W5hdQ5.webp || 【42:09】Benchmark + compute hierarchy — NVIDIA H100 PCIe vs SXM; Communicate → Compute || 【42:09】基准 + 计算层级 — NVIDIA H100 PCIe vs SXM；Communicate → Compute
-
-
-**SLIDE** slides/bdQ0Nna1rDKf0Xlj.webp || 【42:10】Bar chart: CUDA Communicate→Compute vs PTX Communicate→Compute vs SASS Communicate→Compute vs Binary Communicate→Compute (green arrows on right). || 【42:10】柱状图：CUDA Communicate→Compute vs PTX Communicate→Compute vs SASS Communicate→Compute vs Binary Communicate→Compute（右侧绿色箭头）。
-
-
-**SLIDE** slides/wQPVrMdtLOWymHDv.webp || 【42:12】Same Communicate→Compute benchmark chart || 【42:12】同一 Communicate→Compute 基准柱状图
+![【42:12】同一 Communicate→Compute 基准柱状图](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/wQPVrMdtLOWymHDv.webp)
 
 **[42:12 – 42:25]**
 **EN:** Yes, anyway, I'm just gonna skip that because it's boring. So beyond market scaling, so there are many ways to kind of continue this LLM, LMM analogy. And one of the things that's really captivated me
 **中文：** 是的，无论如何，我会跳过它，因为它很无聊。因此，除了市场规模之外，还有很多方法可以继续这种 LLM、LMM 类比。其中一件真正让我着迷的事情
 
+![【42:13】同一基准图 + Beyond Market Scaling 章节扉页](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/D8L1yLB8Kar9RQrr.webp)
 
-**SLIDE** slides/D8L1yLB8Kar9RQrr.webp || 【42:13】Same benchmark + Beyond Market Scaling title || 【42:13】同一基准图 + Beyond Market Scaling 章节扉页
+![【42:15】合成数据 预训练语料覆盖 19 个高层类别；最大占比来自 accounting-quality-filtered 与 synthetic web crawl 数据（约 8 万亿 token）。关键组成：large-scale synthetic data generation（Dataology AI）。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/s10JXs5joyWQgyoI.webp)
 
-
-**SLIDE** slides/s10JXs5joyWQgyoI.webp || 【42:15】Synthetic Data — The pretraining corpus spans 19 high-level categories; the largest components are accounting-quality-filtered and synthetic web crawl data (~8 trillion tokens). A key component: large-scale synthetic data generation (Dataology AI). || 【42:15】合成数据 预训练语料覆盖 19 个高层类别；最大占比来自 accounting-quality-filtered 与 synthetic web crawl 数据（约 8 万亿 token）。关键组成：large-scale synthetic data generation（Dataology AI）。
-
-
-**SLIDE** slides/uGgpLTLEaydCfnda.webp || 【42:17】Same synthetic data overview || 【42:17】同一合成数据概览
+![【42:17】同一合成数据概览](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/uGgpLTLEaydCfnda.webp)
 
 **[42:25 – 42:38]**
 **EN:** over the years, I think we may even have a blog post on it because a lot of our interns have worked with us over the years is what does synthetic market data look like? And so this was always just an interesting thought experiment to us.
@@ -858,11 +781,9 @@
 **EN:** of getting synthetic data to actually benefit your model training run, but clearly it's an important part of LLM recipe. So how are we gonna make synthetic data for large market models? And I don't fully know,
 **中文：** 获取合成数据实际上有利于您的模型训练运行，但显然它是法学硕士配方的重要组成部分。那么我们如何为大型市场模型制作合成数据呢？而且我并不完全知道，
 
+![【43:27】合成数据的挑战 单品种 vs 横截面；Bootstrap 问题；重尾分布；rollout 误差累积；训练用途。Cool Academic Work 链接。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/hXjxAFO0xQbTE8OL.webp)
 
-**SLIDE** slides/hXjxAFO0xQbTE8OL.webp || 【43:27】Synthetic Data challenges — Single-instrument vs cross-sectional; Bootstrap issue; Heavy-tailed distributions; Error accumulation in rollouts; Utility for training. Cool Academic Work link. || 【43:27】合成数据的挑战 单品种 vs 横截面；Bootstrap 问题；重尾分布；rollout 误差累积；训练用途。Cool Academic Work 链接。
-
-
-**SLIDE** slides/Niv0sFvr2X2Hl7E6.webp || 【43:28】Same synthetic-data challenges || 【43:28】同一合成数据挑战
+![【43:28】同一合成数据挑战](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/Niv0sFvr2X2Hl7E6.webp)
 
 **[43:31 – 43:47]**
 **EN:** but we're gonna figure it out together with this slide. We're gonna talk about all the problems and then we can brainstorm together afterwards at our happy hour, come see me later. So thinking about the cross-sectional instrument issue. So again, in the synthetic data context,
@@ -916,11 +837,9 @@
 **EN:** is this a good idea at all? There's a really cool academic work from a group at Oxford where they do some work on market data and apply these ideas to it. I recommend checking it out with some great people. Finally, LLMs themselves.
 **中文：** 这是个好主意吗？牛津大学的一个小组做了一项非常酷的学术工作，他们对市场数据进行了一些研究，并将这些想法应用到其中。我建议和一些优秀的人一起看看。最后是法学硕士本身。
 
+![【46:14】LLM Fusion — 跨品种 / 跨代码融合（KRX、NASDAQ、NVDA、SBUX、PG、KO、JPM、MSFT…）。共同的 +1 轴把事件流整合到一处。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/R6UDWJKrQ7Rw2nNF.webp)
 
-**SLIDE** slides/R6UDWJKrQ7Rw2nNF.webp || 【46:14】LLM Fusion — Cross-product / cross-symbol fusion (KRX, NASDAQ, NVDA, SBUX, PG, KO, JPM, MSFT…). Common +1 axis brings together event streams. || 【46:14】LLM Fusion — 跨品种 / 跨代码融合（KRX、NASDAQ、NVDA、SBUX、PG、KO、JPM、MSFT…）。共同的 +1 轴把事件流整合到一处。
-
-
-**SLIDE** slides/NO9ElpjLmLpZ0waT.webp || 【46:15】Same LLM-fusion cross-symbol diagram || 【46:15】同一 LLM fusion 跨品种图
+![【46:15】同一 LLM fusion 跨品种图](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/NO9ElpjLmLpZ0waT.webp)
 
 **[46:18 – 46:34]**
 **EN:** I've avoided talking about LLMs for markets. And again, this is sort of a misconception I wanna correct, is that you can do a lot in markets with just market data. I think people have a Twitter driven characterization of markets as kind of being this very reactive thing
@@ -938,11 +857,9 @@
 **EN:** if you have access to this outside information that is outside the markets themselves. So to tack on to all the problems I've already outlined of large market models, now I wanna add language to it as well.
 **中文：** 如果您有权访问市场本身之外的外部信息。因此，为了解决我已经概述的大型市场模型的所有问题，现在我还想为其添加语言。
 
+![【47:16】LLM Fusion（研究方向）开源模型 - PIT? 带后训练的市场开源模型。把 market data 当成 LMM 的模态？把 language data 当成 LMM 的模态？多模态 LL+LMM 联合预训练。](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/5fCMx1dcjwWUrTyk.webp)
 
-**SLIDE** slides/5fCMx1dcjwWUrTyk.webp || 【47:16】LLM Fusion (research direction) — Open models - PIT? Open models with post-training for markets. Add market data modality to LMM? Add language data modality to LMM? Pretrain multimodal LL+LMM. || 【47:16】LLM Fusion（研究方向）开源模型 - PIT? 带后训练的市场开源模型。把 market data 当成 LMM 的模态？把 language data 当成 LMM 的模态？多模态 LL+LMM 联合预训练。
-
-
-**SLIDE** slides/7F3T5q1qwWwxP51K.webp || 【47:17】Same LLM fusion text || 【47:17】同一 LLM fusion 文本
+![【47:17】同一 LLM fusion 文本](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/7F3T5q1qwWwxP51K.webp)
 
 **[47:18 – 47:30]**
 **EN:** There's lots of interesting questions here that if you wanna work on, please come talk to me after this and I will hire you, is how to fuse LLMs of markets. So there's a whole bunch of interesting quandaries to think about.
@@ -988,15 +905,11 @@
 **EN:** and do that. That would be very interesting. So in conclusion,
 **中文：** 并这样做。那会很有趣。所以总而言之，
 
+![【49:28】LLM Fusion + 结论（配 [South Korea / NORWAY】 题目封页）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/acfLRgzv5b0SlE9R.webp)
 
-**SLIDE** slides/acfLRgzv5b0SlE9R.webp || 【49:28】LLM Fusion + Conclusion (with [South Korea / NORWAY] board image) || 【49:28】LLM Fusion + 结论（配 [South Korea / NORWAY] 题目封页）
+![【49:29】HAIL 作为「[Neo】Lab」 AI 主流仍是「scaling-piled」，所以…XX,000 GPU 现役、定制硬件…正反馈循环。Scaling Deep Learning In Financial Markets 也是 Scaling Deep Learning (in General!)。先解市场问题，再外推到一切！](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/PMI3cBxn1H3OIgyv.webp)
 
-
-**SLIDE** slides/PMI3cBxn1H3OIgyv.webp || 【49:29】HAIL as '[Neo]Lab' — AI zeitgeist is still 'scaling-piled' so… XX,000 GPUs today, custom hardware… Positive feedback loop. Scaling Deep Learning In Financial Markets is… Scaling Deep Learning (in General!). Solve markets first, then everything else! || 【49:29】HAIL 作为「[Neo]Lab」 AI 主流仍是「scaling-piled」，所以…XX,000 GPU 现役、定制硬件…正反馈循环。Scaling Deep Learning In Financial Markets 也是 Scaling Deep Learning (in General!)。先解市场问题，再外推到一切！
-
-
-**SLIDE** slides/3FR98faZ3PEX2bgb.webp || 【49:31】Same HAIL-as-NeoLab summary || 【49:31】同一 HAIL-as-NeoLab 总结
-
+![【49:31】同一 HAIL-as-NeoLab 总结](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/3FR98faZ3PEX2bgb.webp)
 
 ## 结论 · HAIL 与 Q&A
 
@@ -1038,11 +951,9 @@
 **EN:** and then maybe we'll solve everything else. And that is the end of my talk. We have a booth. It's way in the back of a sponsor hall. So please come see me. The t-shirts are A plus this year.
 **中文：** 然后也许我们就能解决其他所有问题。我的演讲到此结束。我们有一个摊位。它位于赞助商大厅的后面。所以请来见我。今年的 T 恤是 A plus。
 
+![【50:55】提问与展位信息 Booth B201；Iain Dunning（链接）；Odd Lots 播客（链接）；hudsonrivertrading.com/machine-learning/](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/JwgskhSylCnryhJN.webp)
 
-**SLIDE** slides/JwgskhSylCnryhJN.webp || 【50:55】Questions and Booth Info — Booth B201; Iain Dunning (link); Odd Lots podcast (link). hudsonrivertrading.com/machine-learning/ || 【50:55】提问与展位信息 Booth B201；Iain Dunning（链接）；Odd Lots 播客（链接）；hudsonrivertrading.com/machine-learning/
-
-
-**SLIDE** slides/mkqMxdbWXWvqkkTZ.webp || 【50:56】Same Q&A / booth || 【50:56】同一 Q&A / 展位
+![【50:56】同一 Q&A / 展位](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/mkqMxdbWXWvqkkTZ.webp)
 
 **[51:04 – 51:16]**
 **EN:** I'm on Twitter. I say irresponsible things sometimes, follow me. I have an hour long podcast that I did with Bloomberg which I think goes into more of a trading aspect of things which might be interesting. And we have this kind of landing page
@@ -1076,8 +987,7 @@
 **EN:** Okay, the question was recursive self-improvement, trading, so on. I think that today, for example, everyone at HRT is token maxing, not performatively, but because they want to accelerate their work. I think we are unanimous in our opinion
 **中文：** 好吧，问题是递归的自我提升、交易等等。例如，我认为今天 HRT 的每个人都在进行代币最大化，不是为了表演，而是因为他们想加速他们的工作。我认为我们的意见是一致的
 
-
-**SLIDE** slides/BKl0oZjNDE4A4t2W.webp || 【53:05】Same Q&A / booth || 【53:05】同一 Q&A / 展位
+![【53:05】同一 Q&A / 展位](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/BKl0oZjNDE4A4t2W.webp)
 
 **[53:22 – 53:44]**
 **EN:** that it's basically impossible to get LLMs today to do useful research in the sense of generating novel ideas and doing kind of meaningful auto-research type flows. We have everything we need to do it and we've tried it and it just isn't there yet. I don't personally find that very surprising.
@@ -1179,18 +1089,15 @@
 **EN:** I think that's what I was saying here, right? Is that what you mean? Yeah, I mean, is that the right way to go where financial companies create their own finance LLMs, rather than reutilizing the existing LLMs and challenging them on increasing the context windows?
 **中文：** 我想这就是我在这里所说的，对吗？你是这个意思吗？是的，我的意思是，金融公司创建自己的金融法学硕士，而不是重新利用现有的法学硕士并挑战他们增加背景窗口，这是正确的方法吗？
 
-
-**SLIDE** slides/6k7dXafslSuoTqGM.webp || 【59:58】LLM Fusion (repeated) || 【59:58】LLM Fusion（复用）
+![【59:58】LLM Fusion（复用）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/6k7dXafslSuoTqGM.webp)
 
 **[60:14 – 60:29]**
 **EN:** That is the research question, I suppose. Yeah, it is. And I wanted to get your opinion on that. I think it's a really interesting research question to pursue. And why not do everything essentially at the same time?
 **中文：** 我想这就是研究问题。是的，确实如此。我想听听你对此的看法。我认为这是一个非常有趣的研究问题。为什么不基本上同时做所有事情呢？
 
+![【60:18】提问与展位信息（复用）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/p3EQa8fOOeKZbWO8.webp)
 
-**SLIDE** slides/p3EQa8fOOeKZbWO8.webp || 【60:18】Questions and Booth Info (repeated) || 【60:18】提问与展位信息（复用）
-
-
-**SLIDE** slides/aVqTjtIvqe6duSgX.webp || 【60:20】Questions and Booth Info (repeated) || 【60:20】提问与展位信息（复用）
+![【60:20】提问与展位信息（复用）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/aVqTjtIvqe6duSgX.webp)
 
 **[60:30 – 60:34]**
 **EN:** But one of those things will probably be the best. Sure, yeah. In the long run.
@@ -1276,5 +1183,4 @@
 **EN:** because the next speaker is up. Thank you everyone. Come mob me right now.
 **中文：** 因为下一位发言者已经发言。谢谢大家。赶紧来围攻我吧
 
-
-**SLIDE** slides/iJpja9ibxONVzSX7.webp || 【65:42】ICML conference logo (closing) || 【65:42】ICML 会议 logo（收尾）
+![【65:42】ICML 会议 logo（收尾）](https://yangtongxueruc.github.io/yang-collection/ep/icml-2026-scaling-dl-financial-markets/slides/iJpja9ibxONVzSX7.webp)

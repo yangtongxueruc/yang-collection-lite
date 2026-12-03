@@ -1,9 +1,11 @@
+# 德国想领跑自动驾驶：慕尼黑拿到了 Waymo，五年 L4 法却还没跑出一辆无人车
 
-## 本期速览 · 一句话
+**Germany Wants to Lead Autonomous Driving. Can It?**
 
-一个部委官员在 19 分钟里被三次追问「为什么五年了还没有一辆车在常态运营」，三次都没正面回答。全场真正的信息在他脱口而出的两句里：**明确反对照 Airbus 模式搞国家冠军**；以及**第一批真实用例不在私家车，而在高强度商用车队**——因为对公交公司来说最大的成本是司机。外加全场最诚实的措辞：被问 KBA／巴伐利亚／慕尼黑三方审批协调得如何，他答的是「**据我们听到的**，运作得还不算差」。
-
-> 逐字稿：Riverside 官方转录（podcast:transcript），46 个对话块。时间码由本地 ASR 与官方文本逐词对齐生成（误差约 ±2 秒）。英文保留官方原文，中文为人工翻译。
+> 播客：Autonomy Insiders / The AV Market Strategist | 2026-11-22 录制 · 2026-11-25 发布 | 19:17
+> 嘉宾：**Christian Hirte**（德国联邦交通部议会国务秘书，CDU 联邦议员，律师；曾任联邦政府东部事务专员）
+> 主持人：Daniel Abreu Marques
+> 说明：本文为 **Riverside 官方转录（podcast:transcript）** 的中英对照整理版。英文为官方转录原文（保留自动转录的轻微口误，如 Bitcom / two thousand and eight）；中文为人工翻译，按上下文校正明显识别错误，非逐字对译。段落时间码由本地 ASR（faster-whisper small.en）与官方文本逐词对齐后生成，误差约 ±2 秒；节标题时间取自官方章节。
 
 ---
 

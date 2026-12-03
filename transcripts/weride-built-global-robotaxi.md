@@ -10,7 +10,6 @@
 **EN:** Hallucination in digital AI may be entertaining, but it is fatal in physical AI. Welcome back to Autonomy Insiders. I'm your host Daniel, and most conversations about robotaxi are still conversations about one city, maybe one country. But today's guest runs a company that has tested or operated in more than 60 cities across 13 countries and holds autonomous driving permits in eight of them.
 **中文：** 数字人工智能中的幻觉可能很有趣，但在物理人工智能中却是致命的。欢迎回到 Autonomy Insider。我是主持人丹尼尔，大多数关于机器人出租车的对话仍然是关于一个城市，也许是一个国家。但今天这位嘉宾经营的公司已在 13 个国家的 60 多个城市进行了测试或运营，并持有其中 8 个城市的自动驾驶许可证。
 
-
 ## Introduction · 开场介绍
 
 **[01:13 – 01:38]**
@@ -21,13 +20,11 @@
 **EN:** the whole industry is going. So Tony, I'm so happy to have you on the show today. Hello Daniel, all the friends. I'm very happy to attend this interview and I feel like it's really a great pleasure to me to talk about autonomous driving and with Daniel and with all the friends. So Tony, maybe let's start with you personally because your CV has also turned in that
 **中文：** 整个行业都在发展。托尼，我很高兴你今天参加节目。丹尼尔，大家好，朋友们。我很高兴参加这次采访，我觉得能和丹尼尔以及各位朋友谈论自动驾驶，真的是一件非常愉快的事情。所以托尼，也许让我们从你个人开始吧，因为你的简历也已经提交了
 
-
 ## Leaving a tenured professorship · 离开终身教职
 
 **[02:04 – 02:34]**
 **EN:** most people in this industry don't have. So you were already a tenured professor when many people would consider their careers complete. So why did you decide to leave academia and start WeRide? Okay, at that time, I was promoted to a tenured professor and according to the academia tradition in the US, we have a luxury that is we have a sabbatical leave. So basically you got paid, but you can visit wherever institute you want and do some
 **中文：** 这个行业的大多数人都没有。所以当很多人认为自己的职业生涯已经完成时，你已经是一名终身教授了。那么您为何决定离开学术界并创办文远知行？好吧，当时我晋升为终身教授，按照美国学术界的传统，我们有一个奢侈，那就是我们有休假。所以基本上你得到了报酬，但是你可以访问任何你想去的机构并做一些事情
-
 
 ## Baidu AI Lab, Andrew Ng, and an unexpected desk mate · 百度 AI Lab、吴恩达与意料之外的同桌
 
@@ -71,7 +68,6 @@
 **EN:** So you have a long standing interest also in philosophy. So has that influenced the way you think about AI and autonomous driving? Oh, absolutely. Oh, but Daniel, thank you for your homework. You know, I like philosophy a lot. You know, I just like philosophy really a lot because, you know, in China and Asian China,
 **中文：** 所以你对哲学也有长期的兴趣。那么这是否影响了您对人工智能和自动驾驶的看法？哦，绝对是。哦，但是丹尼尔，谢谢你的作业。你知道，我非常喜欢哲学。你知道，我非常喜欢哲学，因为，你知道，在中国和亚洲中国，
 
-
 ## What philosophy has to do with autonomous driving · 哲学与自动驾驶
 
 **[06:49 – 07:17]**
@@ -97,7 +93,6 @@
 **[08:55 – 09:25]**
 **EN:** us through WeRide's core business models, particularly also how they differ across the different segments in terms of revenue generation and partnerships? So I think the core of WeRide is basically autonomous driving technology, okay, supported by the AI infrastructure and state of art, but for different, we call it the product lines. We have different business models for robotaxis, right, we team up with Uber for international
 **中文：** 我们通过文远知行的核心商业模式，特别是它们在不同细分市场的创收和合作伙伴关系方面有何不同？所以我认为文远知行的核心基本上是自动驾驶技术，好吧，有人工智能基础设施和最先进的技术支持，但不同的是，我们称之为产品线。我们的机器人出租车有不同的商业模式，对吧，我们与 Uber 合作开展国际业务
-
 
 ## Five product lines, five business models · 五条产品线，五种商业模式
 
@@ -153,7 +148,6 @@
 **EN:** And what prompted you to diversify into those multiple product lines, and maybe also, how do you decide which use cases or vehicle categories to prioritize in a given market? I think, you know, to us, we always think one question before we branch out of a business unit, that is based on our core technology. For example, we didn't do robotruck, you know, that 40-ton, big one, although way more and also our other competitors, they do robotruck, but currently, we don't do it because robotruck,
 **中文：** 是什么促使您多元化进入这些多个产品线，也许您如何决定在给定市场中优先考虑哪些用例或车辆类别？我认为，对我们来说，在我们分支出一个业务部门之前，我们总是会思考一个问题，那就是基于我们的核心技术。例如，我们没有做机器人卡车，你知道，那个40吨的大卡车，虽然更多，我们的其他竞争对手也做机器人卡车，但目前我们不做，因为机器人卡车，
 
-
 ## Why WeRide won't build robotrucks · 为什么文远知行不造自动驾驶卡车
 
 **[15:36 – 16:05]**
@@ -180,7 +174,6 @@
 **EN:** So that's the thing. That makes sense. And maybe let's also talk about what the fleet is actually made of. So you reported roughly 3,400 level 4 vehicles at the end of July and more than 1,800 of those are robotaxis. So robotaxis is a little more than half of the fleet.
 **中文：** 就是这样。这是有道理的。也许我们还可以谈谈这支舰队实际上是由什么组成的。因此，截至 7 月底，您报告了大约 3,400 辆 4 级车辆，其中 1,800 多辆是机器人出租车。因此，机器人出租车仅占车队总数的一半多一点。
 
-
 ## Inside the 3,400-vehicle fleet · 3,400 辆车队内部
 
 **[18:08 – 18:38]**
@@ -190,7 +183,6 @@
 **[18:38 – 19:02]**
 **EN:** And also where do you want that mix to be in three years? So does the robotaxi keep taking share or will the other lines catch up? I think it mainly depends on orders, okay? Because, you know, I don't want to deliberately change, like I say, we plan like the ratio is like 60% robotaxi, 20% robo bus, 15% robo van, 5% robo sweeper. We don't plan like this, okay?
 **中文：** 您希望三年后的组合达到什么水平？那么，机器人出租车会继续占据市场份额，还是其他线路会迎头赶上？我觉得主要还是看订单吧？因为，你知道，我不想刻意改变，就像我说的，我们计划的比例是 60% 机器人出租车、20% 机器人巴士、15% 机器人面包车、5% 机器人扫地机。我们不会这样计划的，好吗？
-
 
 ## How WeRide decides what gets deployed where · 在哪里部署什么
 
@@ -218,7 +210,6 @@
 **EN:** there also differences in the different segments, also in regards to maybe China versus international business? Yeah, it depends on the markets and depends on the cities actually depend on the business. I want to say this is a global market. And we are all human beings are booming in this global economy. We don't want to build up companies that's just a sucker to profit and run away and leave
 **中文：** 不同的细分市场也存在差异，也许是在中国与国际业务方面？是的，这取决于市场，取决于城市，实际上取决于业务。我想说这是一个全球市场。我们都是在这个全球经济中蓬勃发展的人类。我们不想建立那些只是为了利润而逃跑并离开的公司
 
-
 ## Who owns the vehicles: asset-light vs. own fleet · 车辆归属：轻资产 vs 自有车队
 
 **[21:36 – 22:02]**
@@ -233,7 +224,6 @@
 **EN:** it's a public transportation. So we own a bus. That's very natural. So it all depends on the business and all depends on the market and the geography position. Absolutely makes sense. And when we look at one of those regions, I think one standing out, so like the Middle
 **中文：** 这是一种公共交通工具。所以我们拥有一辆公共汽车。这是很自然的。所以这一切都取决于业务、市场和地理位置。绝对有道理。当我们审视其中一个地区时，我认为其中一个地区很突出，就像中部地区一样
 
-
 ## The Middle East doubled in one quarter · 中东一个季度翻倍
 
 **[22:37 – 23:04]**
@@ -243,7 +233,6 @@
 **[23:04 – 23:24]**
 **EN:** how many vehicles run on a given day, who controls pricing, and also bears the cost of a vehicle's off-land, for example, for maintenance. I think with, you know, the number of vehicles, the deployment plan is actually co-decided by Uber and the V-Ride management team. We have a plan decide. We discuss quite frequently.
 **中文：** 某一天有多少辆汽车运行，谁控制定价，并承担车辆在外行驶的费用，例如维护费用。我认为，就车辆数量而言，部署计划实际上是由 Uber 和 V-Ride 管理团队共同决定的。我们有一个计划决定。我们讨论得相当频繁。
-
 
 ## Abu Dhabi: how the Uber partnership actually works · 阿布扎比：Uber 合作如何运转
 
@@ -263,7 +252,6 @@
 **EN:** So that number and decline plan is actually deciding to gather via Uber. Let's flip the side and look at also the riders. I think in September 2025, Uber launched also a dedicated autonomous category in the Abu Dhabi app. So that was a global first, as far as I know. And after that launch, weekly orders also reportedly rose about 20%.
 **中文：** 所以这个数字和下降计划实际上是决定通过 Uber 来收集。让我们反过来看看骑手们。我认为 2025 年 9 月，Uber 在阿布扎比应用程序中还推出了专门的自动驾驶类别。据我所知，这是全球首次。据报道，推出后每周订单量也增加了约 20%。
 
-
 ## What changed when riders could choose a robotaxi · 乘客可选 robotaxi 之后
 
 **[25:08 – 25:36]**
@@ -281,7 +269,6 @@
 **[26:25 – 26:49]**
 **EN:** But I think it's also quite an quick perk because when I read kind of experience reports from autonomous trips, everyone says, OK, I tried a robotaxi and I'm totally in love and I just want a robotaxi. So they don't want to have this randomly designed because they love just the experience is smooth, is it's like private experience. So it's a good way to give that value to the customer.
 **中文：** 但我认为这也是一个相当快的福利，因为当我阅读自动旅行的体验报告时，每个人都说，好吧，我尝试了机器人出租车，我完全爱上了，我只想要一辆机器人出租车。所以他们不想有这种随机设计，因为他们喜欢流畅的体验，就像私人体验一样。因此，这是向客户提供价值的好方法。
-
 
 ## Business class at taxi prices · 出租车价格的商务舱体验
 
@@ -309,7 +296,6 @@
 **EN:** The European market is one of the most important market for you. Right. And we came out with Uber and Uber is quite popular for European market. So to us, we have a plan of different cities, you know, we will let you know once we are ready to announce and we are actually working on build up the technology for different countries. We have to prepare for all of this kind of technology to make sure that they are kind
 **中文：** 欧洲市场是您最重要的市场之一。正确的。我们推出了Uber，Uber在欧洲市场很受欢迎。所以对我们来说，我们有一个不同城市的计划，你知道，一旦我们准备好宣布，我们就会通知你，我们实际上正在努力为不同国家建立技术。我们必须为所有此类技术做好准备，以确保它们是友善的
 
-
 ## Europe: Spain, Slovakia, Denmark and what comes next · 欧洲：西班牙、斯洛伐克、丹麦与下一步
 
 **[29:13 – 29:40]**
@@ -323,7 +309,6 @@
 **[30:09 – 30:28]**
 **EN:** All of this subtle difference you have to take care of. Yeah. And you already mentioned that these are all different countries, all different environments, which makes me want to understand also maybe the selection logic behind it. So what made the launch markets your targets in the European region? Very good question.
 **中文：** 您必须注意所有这些细微的差异。是的。你已经提到这些都是不同的国家，不同的环境，这让我也想了解其背后的选择逻辑。那么，是什么让您将欧洲地区的首发市场作为目标呢？非常好的问题。
-
 
 ## How WeRide picks a European city · 如何挑选欧洲城市
 
@@ -351,7 +336,6 @@
 **EN:** And I know maybe you cannot answer all of it, but someone has to try it at least. So of these 15 cities, you want to, with the Uber, WeRide expansion plans. So how many are in Europe? And for me, as a German, it would be also really interesting to know if Germany is also on the table and maybe even Stuttgart, where I'm located. I personally like Germany a lot.
 **中文：** 我知道也许你无法回答所有问题，但至少必须有人尝试一下。那么在这15个城市中，你想要与Uber、文远知行进行扩张计划。那么有多少人在欧洲呢？对于我来说，作为一个德国人，知道德国是否也在谈判桌上，甚至是我所在的斯图加特，也非常有趣。我个人非常喜欢德国。
 
-
 ## Germany, Wittgenstein and a robotaxi in Stuttgart · 德国、维特根斯坦与斯图加特的 robotaxi
 
 **[32:45 – 33:13]**
@@ -369,7 +353,6 @@
 **[33:50 – 34:15]**
 **EN:** So we right announced that there are unit economics break-even. And can you give us some context on what that means and in which regions you are also break-even or close to break-even? First of all, according to our calculation and numbers, in mid-east, we are very close to a regional break-even. That is, you count all the operational costs and all the local management costs
 **中文：** 因此，我们正确地宣布存在单位经济效益盈亏平衡。您能否向我们介绍一下这意味着什么以及您在哪些地区实现收支平衡或接近收支平衡？首先，根据我们的计算和数字，在中东，我们非常接近区域收支平衡。也就是说，你算上所有的运营成本和所有的本地管理成本
-
 
 ## Unit economics: where WeRide breaks even · 单位经济：盈亏平衡点
 
@@ -400,7 +383,6 @@
 **[36:20 – 36:32]**
 **EN:** differ from those for digital? Yeah, so to speak. Yeah, that's a great question. I think one day I learned the sentence. I'm quite proud I wrote that sentence. I said, hallucination in digital AI may be entertaining,
 **中文：** 与数字有什么不同？是的，可以这么说。是的，这是一个很好的问题。我想有一天我学会了这句话。我很自豪我写了这句话。我说，数字AI中的幻觉可能很有趣，
-
 
 ## Physical AI vs. digital AI · 物理 AI 与数字 AI
 
@@ -439,7 +421,6 @@
 **[38:48 – 39:07]**
 **EN:** at the China Urban Driving Competition. So why do you believe that your direction is the right one, and more fundamentally, maybe also, do you see level two and level four as two points on the same path or as two generally different problems? So frankly speaking, I think there are,
 **中文：** 中国城市驾驶大赛。那么，为什么你相信你的方向是正确的，更根本的是，也许你认为第二级和第四级是同一条道路上的两个点，还是两个通常不同的问题？坦白地说，我认为有，
-
 
 ## L4 to L2: projection, lifting and the qualification test · L4 到 L2：投影、举重与资格测试
 
@@ -499,7 +480,6 @@
 **EN:** So competition and autonomous driving is intensifying. So with both tech companies, traditional automakers making both moves and claims, how do you see the competitive landscape evolving and also what will separate the long-term winners from the rest?
 **中文：** 因此竞争和自动驾驶正在加剧。那么，科技公司和传统汽车制造商都在采取行动并提出主张，您如何看待竞争格局的演变以及什么将长期赢家与其他公司区分开来？
 
-
 ## What separates the long-term winners · 什么区分长期赢家
 
 **[42:45 – 43:04]**
@@ -529,7 +509,6 @@
 **[44:19 – 44:31]**
 **EN:** That's not something every CEO does. So you have a standing invite to come back on the show, especially when the European expansion list gets longer. And I keep asking for Stuttgart. And yeah, Tony, thanks again.
 **中文：** 这并不是每个首席执行官都会做的事情。所以你有一个长期邀请回到节目，特别是当欧洲扩张名单变得更长的时候。我一直要求斯图加特。是的，托尼，再次感谢。
-
 
 ## Closing: a live lesson in reliability · 收尾：一堂可靠性的现场课
 

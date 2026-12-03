@@ -7,7 +7,6 @@
 
 > 说明：英文为节目官方逐字稿（Substack Transcript），中文为机器翻译。时间戳为音频位置，章节标题依据内容划分。
 
-
 ## Opening & Why Don Keeps Going / 开场与 Burnette 的初心
 
 **SECTION_NOTE**
@@ -40,7 +39,6 @@
 **EN:** Yeah. And I mean, you've been at several different companies, sort of seems like you've gravitated towards trucking, but was there a point or a catalyst where you knew the technology would work or, maybe even now, what's your sort of confidence level in the technology and achieving that goal of saving lives?
 **中文：** 是的。我的意思是，你曾在几家不同的公司工作过，似乎你已经被卡车运输所吸引，但是是否有一个点或一个催化剂让你知道这项技术会起作用，或者甚至现在，你对这项技术和实现拯救生命的目标的信心程度如何？
 
-
 ## From R&D to Commercialization / 从研发到商业化
 
 **SECTION_NOTE**
@@ -60,7 +58,6 @@
 **[04:44 – 06:20]**
 **EN:** No, I think this is, that's a fair point. I mean, this is, we, most of us started as researchers, right? Coming out of academia, focusing on the technology as technologists. I certainly have that background. It's been a long learning journey for me from my kind of days as a software engineer, just writing code at my computer to becoming a leader and someone who has to run a company. Which is much more than just technology, right? There's many aspects to running a company and raising capital and dealing with the whole investor side. And now exactly as you said it, we're now entering that commercialization phase. And so I think the most important thing that you can do is surround yourself with great people who understand how to build great products, who have done it before, who have relationships with customers, who can build relationships with customers while simultaneously telling the story and really inspiring the market. Because that's such an important piece of this is that you can have great technology, but if the end user doesn't quite understand how great it is and how great it's going to be for them and how much it's going to change their business and their lives, you'll never sell it. So absolutely, there's a transition happening. I find it to be incredibly exciting because it's been so long. It's kind of like, okay, we've done that R&D phase and we've done it for a long time. Now it's time for something new. So it's time to move on. And we're right at that inflection point, as you said. And I think that's incredibly exciting, not only for us, but for the broader industry.
 **中文：** 不，我认为这是一个公平的观点。我的意思是，我们大多数人都是从研究人员开始的，对吗？来自学术界，作为技术专家专注于技术。我当然有这样的背景。对我来说，从担任软件工程师、在电脑上编写代码到成为领导者和必须经营公司的人，这是一个漫长的学习旅程。这不仅仅是技术，对吧？经营一家公司、筹集资金以及与整个投资者打交道涉及很多方面。现在正如您所说，我们现在正在进入商业化阶段。因此，我认为你能做的最重要的事情就是让自己周围都是优秀的人，他们了解如何打造出色的产品，以前做过这些，与客户建立了关系，可以在讲述故事并真正激励市场的同时与客户建立关系。因为这非常重要，因为你可以拥有伟大的技术，但如果最终用户不太明白它有多么伟大，它对他们来说有多么伟大，以及它将在多大程度上改变他们的业务和他们的生活，你永远不会出售它。所以绝对，转变正在发生。我发现这非常令人兴奋，因为已经过去了很长时间。有点像，好吧，我们已经完成了研发阶段，而且我们已经做了很长时间了。现在是时候尝试一些新的东西了。所以是时候继续前进了。正如你所说，我们正处于这个拐点。我认为这非常令人兴奋，不仅对我们来说，而且对更广泛的行业来说也是如此。
-
 
 ## Kodiak: A Vehicle-Agnostic Physical AI Company / Kodiak：车辆无关的实体 AI 公司
 
@@ -98,7 +95,6 @@
 **EN:** Yeah, definitely. Very cool. So I believe there's a few different categories industries that you guys are focusing on long haul trucking, industrial and defense. Can you talk a little bit more about each of those?
 **中文：** 是的，绝对是。非常酷。因此，我相信你们正在关注长途卡车运输、工业和国防等几个不同类别的行业。您能详细谈谈其中的每一个吗？
 
-
 ## Three Markets: Defense, Industrial, Long-Haul / 三大市场：国防、工业、长途
 
 **SECTION_NOTE**
@@ -122,7 +118,6 @@
 **[12:34 – 12:42]**
 **EN:** Very cool. And you've also got a lot of progress you're making in industrial and long haul trucking. I'll let you pick which one you want to tackle next.
 **中文：** 非常酷。您在工业和长途卡车运输方面也取得了很大进展。我会让你选择接下来要解决的问题。
-
 
 ## Industrial: Atlas Energy & The Permian Basin / 工业场景：Atlas 与二叠纪盆地
 
@@ -156,7 +151,6 @@
 **EN:** It might be like picking between one of your kids, but if you had to pick.
 **中文：** 这可能就像在你的一个孩子之间做出选择，但如果你必须选择的话。
 
-
 ## Long-Haul: Pulling the Driver by Year-End / 长途：年底前撤出司机
 
 **SECTION_NOTE**
@@ -173,7 +167,6 @@
 **EN:** Got it. What does it take to get there? Are there concrete product or regulatory steps or safety milestones that you need to hit?
 **中文：** 知道了。需要什么才能到达那里？您是否需要达到具体的产品或监管步骤或安全里程碑？
 
-
 ## Proving the Safety Case / 安全论证
 
 **SECTION_NOTE**
@@ -189,7 +182,6 @@
 **[23:40 – 23:55]**
 **EN:** Are these trucks primarily driving on highways, or are they also, you've got this generalizable system, do they also need to be, get off the highway and kind of go into the depot and do a, what's it called, a post and a hitch, is that what it's called when they park it?
 **中文：** 这些卡车主要是在高速公路上行驶，还是也有这个通用系统，它们是否也需要离开高速公路，进入车库，做一个，它叫什么，一个柱子和一个挂钩，这就是他们停车时所说的吗？
-
 
 ## Not Just Highway: Depot-to-Dock / 不止高速：从场站到月台
 
@@ -215,7 +207,6 @@
 **EN:** Yeah, you mentioned the goal on the safety side being safer than a human driver, which, I think mathematically as an engineer, I'm a former aerospace engineer. I retired about 12 years ago, but, I think it makes a lot of sense, right? If it's mathematically safer. I think one, I don't know if that I've heard I think transparency is so important here, right? If you are transparent about the analysis that you do.
 **中文：** 是的，你提到了安全方面的目标是比人类驾驶员更安全，我认为从数学上来说，作为一名工程师，我是一名前航空航天工程师。我大约 12 年前退休了，但是，我认为这很有意义，对吧？如果从数学上来说更安全。我想，我不知道我是否听说过，我认为透明度在这里非常重要，对吧？如果您对所做的分析保持透明。
 
-
 ## Transparency & Learning from Incidents / 透明与从事故中学习
 
 **SECTION_NOTE**
@@ -240,7 +231,6 @@
 **EN:** I think it's not a high bar when you sometimes look around when you're driving and see everyone on their phones and tired and not paying attention. So I think that makes a lot of sense. And, I think on a lighter note, I did see that you were in New York recently and you got to ring the opening bell on the New York Stock Exchange, which I think is pretty cool and kind of also reminded me, I've known this for a while, but you guys are a public company in an industry where most other trucking and robo-taxi players are all private. What's that been like?
 **中文：** 我认为，当你开车时有时环顾四周，看到每个人都在打电话，疲惫不堪，注意力不集中，这并不是一个很高的标准。所以我认为这很有意义。而且，我想更轻松一点，我确实看到你们最近在纽约，你们必须敲响纽约证券交易所的开市钟，我认为这很酷，也提醒了我，我已经知道这一点有一段时间了，但你们是一家上市公司，而这个行业的大多数其他卡车运输和机器人出租车公司都是私营的。那是什么样子的？
 
-
 ## Life as a Public Company (NASDAQ) / 上市公司之路（纳斯达克）
 
 **SECTION_NOTE**
@@ -257,7 +247,6 @@
 **EN:** So, I mean, I guess for a company like yours that is, like you said, early in the revenue journey, I guess, what are the milestones or the KPIs that you're presenting to investors? I think in your last update, you talked about 40,000 cumulative hours of paid driverless operations. I think, which was a 71% increase. You also mentioned that safety score, 91%. I also, I got one for you. I don't know if you track this, but I like the gross weight that you've transported autonomously too. I think that might be an interesting metric, but yeah, what are you kind of tracking internally and also what do investors kind of care about?
 **中文：** 所以，我的意思是，我想对于像您这样的公司，就像您所说的，在收入旅程的早期，我想您向投资者展示的里程碑或关键绩效指标是什么？我想您在上次更新中谈到了 40,000 小时的付费无人驾驶操作累计时间。我认为增长了 71%。您还提到了安全评分，91%。我也，我给你买了一份。我不知道你是否注意到这一点，但我也喜欢你自动运输的总重量。我认为这可能是一个有趣的指标，但是，是的，您在内部跟踪什么以及投资者关心什么？
 
-
 ## KPIs: Paid Driverless Hours / 关键指标：付费无人驾驶小时数
 
 **SECTION_NOTE**
@@ -273,7 +262,6 @@
 **[37:40 – 38:08]**
 **EN:** Yeah, no, I think I like that metric because there's a lot of argument over vehicles and whether it's a safety driver or not. But yeah, like paid driverless miles, hours. I think those hard metrics are definitely interesting. And like you said, as a public company, you kind of need to provide a lot of that information. Do you feel like you're in the lead? I mean, there's a lot of competition and trucking and other areas of autonomous vehicles. What do you think about the competition or do you not think about them at all?
 **中文：** 是的，不，我想我喜欢这个指标，因为关于车辆以及它是否是安全驾驶员存在很多争论。但是，是的，比如付费无人驾驶里程、时间。我认为这些硬指标绝对很有趣。正如您所说，作为一家上市公司，您需要提供大量此类信息。你觉得自己处于领先地位吗？我的意思是，自动驾驶汽车在卡车运输和其他领域存在很多竞争。您对比赛有何看法，或者您根本不考虑它们？
-
 
 ## Competition & A Rising Tide / 竞争与「水涨船高」
 
@@ -298,7 +286,6 @@
 **[41:39 – 42:12]**
 **EN:** Yeah. All right. Last question before I let you go here. You said something earlier that caught my attention and I don't want to put words in your mouth, but I think it was something to the effect that, long haul trucking will be bigger than the robo taxi industry. I guess right now, Waymo's valued. Private valuation over $100 billion. And I think they're kind of the leaders in, kind of the autonomous vehicle space. Tell me what you see long term, do you think trucking, long haul trucking will be bigger, from a TAM or revenue perspective than Robotaxi? How do you think about the two down the road?
 **中文：** 是的。好的。在我让你走之前的最后一个问题。你早些时候说过的话引起了我的注意，我不想把话放在你嘴里，但我认为它的大意是，长途卡车运输将比机器人出租车行业更大。我想现在 Waymo 很有价值。私人估值超过1000亿美元。我认为他们是自动驾驶汽车领域的领导者。告诉我你对长期的看法，从 TAM 或收入的角度来看，你认为卡车运输、长途卡车运输会比 Robotaxi 更大吗？对于两人的未来，你怎么看？
-
 
 ## TAM: Long-Haul > Robotaxi / 市场规模：长途卡车 > Robotaxi
 

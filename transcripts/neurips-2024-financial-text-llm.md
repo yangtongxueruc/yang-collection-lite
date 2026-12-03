@@ -1,9 +1,6 @@
+![标题：用 LLM 拆解金融文本数据（Citadel Securities 量化研究员 Ph.D.）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/6rPwg0QWRQjnjjM6.webp)
 
-**SLIDE** slides/6rPwg0QWRQjnjjM6.webp || Title: Demystify Financial Textual Data with LLMs (Ph.D. / Quantitative Researcher, Citadel Securities) || 标题：用 LLM 拆解金融文本数据（Citadel Securities 量化研究员 Ph.D.）
-
-
-**SLIDE** slides/x2ee8cTDaZU6juMs.webp || Citadel Securities: The world's next-gen capital markets firm (New Employee / Quant Research Intern) || Citadel Securities：全球新一代资本市场公司（新人/量化研究实习）
-
+![Citadel Securities：全球新一代资本市场公司（新人/量化研究实习）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/x2ee8cTDaZU6juMs.webp)
 
 ## 开场：Citadel Securities 与议程
 
@@ -17,8 +14,7 @@
 **EN:** Good afternoon, everyone. Welcome to the Expo talk on demystifying financial textual data with large language models. Before my colleague, Dianqi Li, begins with the presentation, let me introduce our firm at Citadel Securities. We are one of the world's largest market makers
 **中文：** 大家下午好。欢迎参加关于使用大型语言模型揭开金融文本数据神秘面纱的博览会演讲。在我的同事 Dianqi Li 开始演讲之前，让我先介绍一下我们 Citadel 证券公司。我们是全球最大的做市商之一
 
-
-**SLIDE** slides/V26015bCKVb41ylK.webp || Our mission, set by CEO Peng Zhao: founded 2002, #1 on Wall Street, $480B equity AUM, 7x daily transactions vs peers || CEO Peng Zhao 制定的使命：2002 年成立、华尔街第一、4,800 亿美元股票 AUM、日均交易量为同行 7 倍
+![CEO Peng Zhao 制定的使命：2002 年成立、华尔街第一、4,800 亿美元股票 AUM、日均交易量为同行 7 倍](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/V26015bCKVb41ylK.webp)
 
 **[00:37 – 00:59]**
 **EN:** in financial assets. Our goal is to make it as easy, efficient, and cheap, as possible for our customers to trade financial products. We do this by first connecting to the world's large financial centers and taking in all the data that they generate.
@@ -40,8 +36,7 @@
 **EN:** And all of our trading is based on a foundation of cutting-edge machine learning and deep learning research. And that's why we're here today at NeurIPS, both to learn from the academic community and also to find the next generation
 **中文：** 我们所有的交易都是基于尖端机器学习和深度学习研究的基础。这就是为什么我们今天来到 NeurIPS，既是为了向学术界学习，也是为了寻找下一代
 
-
-**SLIDE** slides/8rNiWApZ3rk8VV32.webp || Title slide repeat || 标题页重复
+![标题页重复](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/8rNiWApZ3rk8VV32.webp)
 
 **[02:10 – 02:15]**
 **EN:** of our research leaders. With that intro, please join me in welcoming my colleague, Dianqi Li.
@@ -59,9 +54,7 @@
 **EN:** and a large language model. And I also spent quite a meaningful time at Microsoft Research when I was in Seattle. So today I'm going to share some insight how we view a large language model to interpret the information
 **中文：** 和一个大的语言模型。当我在西雅图的时候，我也在微软研究院度过了一段非常有意义的时光。所以今天我将分享一些我们如何看待大型语言模型来解释信息的见解
 
-
-**SLIDE** slides/128SgDEe7FU5ZhWd.webp || Outline: 1. Systematic/Semi-Systematic Trading – Demystify financial textual data with LLMs; 2. Q&A || 大纲：1. 系统化/半系统化交易——用 LLM 拆解金融文本数据；2. Q&A
-
+![大纲：1. 系统化/半系统化交易——用 LLM 拆解金融文本数据；2. Q&A](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/128SgDEe7FU5ZhWd.webp)
 
 ## 系统化/半系统化交易与自动阅读系统
 
@@ -83,8 +76,7 @@
 **EN:** from machine learning community at some high level to draw some comparison between the model we have in machine learning and also in the quant trading. So just easy to help you understand. And the second topic will show you
 **中文：** 来自较高级别的机器学习社区，以对我们在机器学习和量化交易中的模型进行一些比较。所以很容易帮助您理解。第二个主题将向您展示
 
-
-**SLIDE** slides/gQTNRnISHl1YKP5n.webp || Systematic / Semi-Systematic Trading || 系统化 / 半系统化交易
+![系统化 / 半系统化交易](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/gQTNRnISHl1YKP5n.webp)
 
 **[03:46 – 03:59]**
 **EN:** what kinds of financial textual data we have and how do we view what kind of role can be played by large model in this field. And after our brief presentation, we will have some Q&A session at the end.
@@ -94,8 +86,7 @@
 **EN:** Since there are a lot of existing tasks in quantitative trading field, so we will narrow down our task as the most easiest one. It's basically we have some underlying assets we want to predict the price change.
 **中文：** 由于量化交易领域现有的任务有很多，因此我们将缩小任务范围，选择最简单的任务。基本上我们有一些基础资产想要预测价格变化。
 
-
-**SLIDE** slides/n0MXxvkZ8N1um6xM.webp || An automated reading system that uses mathematical models to make trading decisions under human supervision || 在人工监督下用数学模型做交易决策的自动阅读系统
+![在人工监督下用数学模型做交易决策的自动阅读系统](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/n0MXxvkZ8N1um6xM.webp)
 
 **[04:15 – 04:31]**
 **EN:** And so that's a single goal. Once we have the price prediction, we know how we buy or sell the underlying assets. First, what's systematic trading? Basically, it's just an automatic trading system that fully use a mathematical model
@@ -105,15 +96,13 @@
 **EN:** to design, develop, and to execute the final decision making fully automated. But still, we will have some human to serve as a supervision at the end because we don't want the automatic system to run fairly without any control and regulation.
 **中文：** 设计、开发和执行最终决策完全自动化。但最终我们还是会有一些人来作为监督，因为我们不希望自动化系统在没有任何控制和调节的情况下公平地运行。
 
-
-**SLIDE** slides/u8ILg929pBYqN2fH.webp || Model-driven reading pipeline with charts: input → signal → PnL || 模型驱动的阅读流水线（图表）：输入 → 信号 → 盈亏
+![模型驱动的阅读流水线（图表）：输入 → 信号 → 盈亏](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/u8ILg929pBYqN2fH.webp)
 
 **[04:49 – 05:05]**
 **EN:** There are two key parts in systematic trading. The first one is called Alpha, or usually we call the Alpha research. Let me give you a really quick example. Say if we want to predict the Apple stock price change today, so the price change is the target of Y,
 **中文：** 系统交易有两个关键部分。第一个叫做Alpha，或者通常我们称之为Alpha研究。让我给你一个非常简单的例子。假设我们要预测今天苹果股价的变化，那么价格变化就是Y的目标，
 
-
-**SLIDE** slides/CFj0xfbNne7PDyeL.webp || Price chart illustrating automated reading performance vs benchmark || 展示自动阅读系统相对基准表现的股价走势图
+![展示自动阅读系统相对基准表现的股价走势图](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/CFj0xfbNne7PDyeL.webp)
 
 **[05:05 – 05:20]**
 **EN:** and also we have a lot of different kind of data we call the X. And when we build a model between the X and Y, if the model has a very reasonable prediction against the Y, so basically the prediction is what we call the Alpha.
@@ -123,9 +112,7 @@
 **EN:** The second step is once we have the Alpha, the second goal is we try to monetize this Alpha so we can make the profit on the market. Basically, in this step, we build some portfolio optimization strategy to try to maximize our reward, but also we will have some risk control
 **中文：** 第二步是一旦我们有了阿尔法，第二个目标是我们尝试将阿尔法货币化，这样我们就可以在市场上获利。基本上，在这一步中，我们建立一些投资组合优化策略来尝试最大化我们的回报，但我们也会有一些风险控制
 
-
-**SLIDE** slides/02ts4KCq35TC0hYT.webp || Two pillars: Alpha (excess return) + Generalization (cross-market robustness) || 两大支柱：Alpha（超额收益）+ 泛化（跨市场稳健性）
-
+![两大支柱：Alpha（超额收益）+ 泛化（跨市场稳健性）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/02ts4KCq35TC0hYT.webp)
 
 ## 两大支柱：Alpha 与泛化
 
@@ -139,8 +126,7 @@
 **EN:** in case we lose all the money. So there's a trade-off between the reward and the risk control. So that's the main step for the monetization part. For systematic trading, most of the components will be covered by automated models
 **中文：** 以防我们失去所有的钱。因此，在回报和风险控制之间需要进行权衡。这是货币化部分的主要步骤。对于系统化交易，大部分组件将被自动化模型覆盖
 
-
-**SLIDE** slides/92xMjduEgFGjvcak.webp || Models + Algorithms → Alpha & Generalization || 模型 + 算法 → Alpha 与泛化
+![模型 + 算法 → Alpha 与泛化](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/92xMjduEgFGjvcak.webp)
 
 **[05:49 – 06:05]**
 **EN:** and automated the algorithm. So that's why we call it systematic trading. On the other side, we have something called a semi-systematic trading. So basically, semi-systematic trading is we leveRAGe the signal or the component
@@ -170,9 +156,7 @@
 **EN:** we want to, the both side could involve together to the next level of the performance. So which means the human can adjust the signal better and better, so we collect the signal from the human in that we can feed it back to the systematic side
 **中文：** 我们希望双方能够共同将表演提升到一个新的水平。所以这意味着人类可以越来越好地调整信号，所以我们从人类那里收集信号，然后将其反馈到系统端
 
-
-**SLIDE** slides/KaC1dx80CaWMKdiT.webp || Interaction & Feedback & Decision: human-in-the-loop decision making || 交互、反馈与决策：人在回路的决策过程
-
+![交互、反馈与决策：人在回路的决策过程](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/KaC1dx80CaWMKdiT.webp)
 
 ## 交互、反馈与决策：人在回路
 
@@ -190,11 +174,9 @@
 **EN:** you will be familiar with this figure because it's basically just a reinforced learning human feedback in modern model. We have very similar idea, but it's just we interpret this in a different form and inject in the trading business.
 **中文：** 你会熟悉这个数字，因为它基本上只是现代模型中的强化学习人类反馈。我们有非常相似的想法，但只是我们以不同的形式解释它并注入到贸易业务中。
 
+![交互、反馈与决策（演讲者标识）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/qFXtR32EFKqmiM5H.webp)
 
-**SLIDE** slides/qFXtR32EFKqmiM5H.webp || Interaction & Feedback & Decision (panel logo) || 交互、反馈与决策（演讲者标识）
-
-
-**SLIDE** slides/NdwMgGzWNpoZbeop.webp || Quantitative Analysis & Trade pipeline || 量化分析与交易流水线
+![量化分析与交易流水线](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/NdwMgGzWNpoZbeop.webp)
 
 **[08:01 – 08:14]**
 **EN:** Okay, so for both kind of like the strategy, we will, the first task is we want to collect some data so we can predict the Y because the Y is very simple. It's basically the price change for some certain assets want to predict it all.
@@ -212,9 +194,7 @@
 **EN:** or mass customer flow in the next quarter. And also for rest data, sometimes it will be also very useful because the weather can predict the temperature and the temperature can reflect a certain assets like electricity, natural gas,
 **中文：** 或下个季度的大量客流。对于其他数据，有时它也会非常有用，因为天气可以预测温度，而温度可以反映某些资产，例如电力、天然气、
 
-
-**SLIDE** slides/q09xjZsL9YPychLf.webp || Multi-modal inputs: Order Book, Market Data, Text Data, Analyst Data, Image, Weather || 多模态输入：订单簿、市场数据、文本数据、分析师研报、图像、天气
-
+![多模态输入：订单簿、市场数据、文本数据、分析师研报、图像、天气](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/q09xjZsL9YPychLf.webp)
 
 ## 金融数据的多模态来源
 
@@ -239,8 +219,7 @@
 **EN:** So which means a certain type of data has a very low noise to signal ratio with respect to the target to predict. So that's why in quantitative finance field and also for some other finance field, the high quality labels are very difficult to collect.
 **中文：** 因此，这意味着某种类型的数据相对于要预测的目标具有非常低的噪声信号比。所以这就是为什么在量化金融领域以及其他一些金融领域，高质量的标签很难收集。
 
-
-**SLIDE** slides/N05FrTNqfjO37hlS.webp || Structured + unstructured data inputs feeding the trading model || 结构化 + 非结构化数据共同输入交易模型
+![结构化 + 非结构化数据共同输入交易模型](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/N05FrTNqfjO37hlS.webp)
 
 **[09:57 – 10:12]**
 **EN:** I want to draw a quick comparison between the task we have in tech industry and also in finance industry. So both the talks are very, has a little complex feature and very large scale data, but also there are some key difference.
@@ -278,9 +257,7 @@
 **EN:** because if all the player on the market has equal information, has exactly capability to create the market, then they will reach equilibrium position and nobody can make a profit from others. So that's why a successful trading company,
 **中文：** 因为如果市场上的所有参与者都拥有平等的信息，并且完全有能力创造市场，那么他们就会达到均衡位置，没有人可以从别人那里获利。这就是为什么一家成功的贸易公司，
 
-
-**SLIDE** slides/mrXbkjNxXPwFp9xg.webp || Textual Data in Finance: Difficulties — Complex features, Long horizon, Many tasks; vs Lower Signal-To-Noise, Heterogeneous types, Low visibility & slow updates || 金融文本数据的难点：特征复杂、跨度长、任务多样；信噪比低、类型异构、可见度低且更新滞后
-
+![金融文本数据的难点：特征复杂、跨度长、任务多样；信噪比低、类型异构、可见度低且更新滞后](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/mrXbkjNxXPwFp9xg.webp)
 
 ## 金融文本数据的难点：精度 vs 召回率
 
@@ -298,8 +275,7 @@
 **EN:** between the recommendation system and also the investment strategy because for example, for Instagram and Snapchat, when they try to predict the user behavior, they will try to collect as much
 **中文：** 推荐系统和投资策略之间存在差异，因为例如，对于 Instagram 和 Snapchat，当他们试图预测用户行为时，他们会尝试收集尽可能多的信息
 
-
-**SLIDE** slides/brtGkU81mhv9dUC8.webp || Precision & Recall Trade-off — Effective financial investment strategies require comprehensive understanding of the market || 精度与召回率的权衡——有效的金融投资策略需要对市场有全面理解
+![精度与召回率的权衡——有效的金融投资策略需要对市场有全面理解](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/brtGkU81mhv9dUC8.webp)
 
 **[12:41 – 12:58]**
 **EN:** as the information from you as possible so they can predict your behavior. So they can feel very precise, the relevant items or their ads to you. So you can collect that so they can make the money. Similar for us, but our target is not a user,
@@ -309,8 +285,7 @@
 **EN:** our target is a market. We want to collect as much information from the market to fully get a comprehensive view about how the market will behave in the next few seconds or even in a few days. So we collect those information
 **中文：** 我们的目标是市场。我们希望从市场上收集尽可能多的信息，以全面全面地了解市场在未来几秒钟甚至几天内的表现。所以我们收集这些信息
 
-
-**SLIDE** slides/jYrlY60RkDDPBCT3.webp || Same Precision/Recall trade-off slide, different framing || 同一精度/召回率权衡页，不同表述
+![同一精度/召回率权衡页，不同表述](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/jYrlY60RkDDPBCT3.webp)
 
 **[13:12 – 13:27]**
 **EN:** and make a prediction and get a full view and then we will have some people at the end or systematic trading to file the final shot to make the prediction so we can make a profit from the market. But also there are some key differences
@@ -328,16 +303,13 @@
 **EN:** But meanwhile, we also care about the record because it can capture as many as the trading opportunity on the market so it can help us scale up the P&L on the market. So yeah, basically we just want to collect a full view about the market,
 **中文：** 但同时，我们也关心记录，因为它可以捕获尽可能多的市场上的交易机会，从而帮助我们扩大市场上的损益。所以是的，基本上我们只是想收集有关市场的完整视图，
 
-
-**SLIDE** slides/Z1QjaNEIlOgeYzKL.webp || Title slide repeat (transition) || 标题页重复（过渡）
+![标题页重复（过渡）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/Z1QjaNEIlOgeYzKL.webp)
 
 **[14:14 – 14:31]**
 **EN:** collect whatever the data set that we have. So that's why either coming to the second part, we will, the textual data is a very key important part in the market. So in this part, we show what kinds of data we are facing and what kind of role
 **中文：** 收集我们拥有的任何数据集。所以这就是为什么无论是进入第二部分，我们都会，文本数据是市场中非常关键的重要部分。所以在这一部分，我们展示我们面临什么样的数据以及什么样的角色
 
-
-**SLIDE** slides/Lty8IMBWuIelB68e.webp || Challenges: News, Social Media, Earnings Call, SEC Filings, Balance Sheets, Patent Filings, Company Phrases, Research Reports, Court Cases — vs Less public/accessible, Unstructured, Difficult to understand || 数据来源挑战：新闻、社媒、财报电话会、SEC 备案、财报、专利、公司公告、研报、庭审记录——来源公开度低、获取难、非结构化、难理解
-
+![数据来源挑战：新闻、社媒、财报电话会、SEC 备案、财报、专利、公司公告、研报、庭审记录——来源公开度低、获取难、非结构化、难理解](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/Lty8IMBWuIelB68e.webp)
 
 ## 数据来源挑战全景：公开度与可读性
 
@@ -362,8 +334,7 @@
 **EN:** So it has less, it's unstructured. It's really hard to directly apply the large language model. So we'll take a look on that to this later. And also it's very easy to, it's not very easy to understand some of the data from the language point of view.
 **中文：** 所以它的内容较少，而且是非结构化的。直接应用大语言模型确实很难。所以我们稍后会讨论这一点。而且从语言的角度来看，理解一些数据也很容易，但不是很容易。
 
-
-**SLIDE** slides/9rLzRxGUdbVioGsb.webp || News example: screenshots from Bloomberg / WSJ / Reuters / Twitter / SEC Filing || 新闻示例：彭博 / WSJ / 路透 / Twitter / SEC 备案截图
+![新闻示例：彭博 / WSJ / 路透 / Twitter / SEC 备案截图](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/9rLzRxGUdbVioGsb.webp)
 
 **[15:26 – 15:41]**
 **EN:** So I lead, I post a few example in here to give you some idea about what kind of those data looks like, including the news. And a lot of people, I think probably feel like it would be a joke, said like a social media can affect our stock market,
@@ -381,9 +352,7 @@
 **EN:** And also we have a Research Report, some Balance Sheet, and as he's following, those kinds of data are not only purely written in plain language, but also has a lot of complex structure, for example, tables and also plots.
 **中文：** 我们还有一份研究报告，一些资产负债表，正如他所言，这些类型的数据不仅纯粹用简单的语言编写，而且还有很多复杂的结构，例如表格和图表。
 
-
-**SLIDE** slides/gpkb1d49UjrDNEXF.webp || Key information across many platforms & types — Tweet, Press Releases, stock-level facts embedded in long documents || 跨平台、跨类型的关键信息：推文、新闻稿、藏在长文档中的个股事实
-
+![跨平台、跨类型的关键信息：推文、新闻稿、藏在长文档中的个股事实](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/gpkb1d49UjrDNEXF.webp)
 
 ## 跨平台跨类型的关键信息抽取
 
@@ -421,9 +390,7 @@
 **EN:** so what does EPS mean? What does META and how we link META to META and Apple, AAPL to Apple? And what does IV mean? IV mean implied volatility. So what does implied volatility flat
 **中文：** 那么EPS是什么意思呢？ META 是什么？我们如何将 META 与 META 以及 apple、AAPL 与 apple 联系起来？ IV 是什么意思？ IV 表示隐含波动率。那么隐含波动率平坦是指什么呢？
 
-
-**SLIDE** slides/oznyTmZEbM5PXPqV.webp || Traditional NLP vs LLMs: Rule-based & hand-crafted (powerful but only as good as the human) vs Data-driven & long-context (still a work in progress) || 传统 NLP vs LLM：基于规则、手工编写（强但受限于人）vs 数据驱动、长上下文（仍在演进）
-
+![传统 NLP vs LLM：基于规则、手工编写（强但受限于人）vs 数据驱动、长上下文（仍在演进）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/oznyTmZEbM5PXPqV.webp)
 
 ## 传统 NLP vs LLM：能力与短板
 
@@ -441,9 +408,7 @@
 **EN:** Once upon a time, we also has a lot of different kinds of NLP techniques and the model to predict each individual task. And right now we also have seen large language model has a very strong zero shot or a few short capability
 **中文：** 曾几何时，我们也有很多不同种类的 nlp 技术和模型来预测每个单独的任务。现在我们也看到大型语言模型具有非常强的零镜头或一些短的能力
 
-
-**SLIDE** slides/ZTi7Mc5DZMjBmXGB.webp || Can you tell whether Apple is expected to...? — chatbot interface with chart || 你能判断苹果是否将……吗？——带图表的对话式界面
-
+![你能判断苹果是否将……吗？——带图表的对话式界面](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/ZTi7Mc5DZMjBmXGB.webp)
 
 ## 案例：判断「是否要交易」——以苹果为例
 
@@ -485,8 +450,7 @@
 **EN:** How do we use that to make the prediction? So that's why I mean, human prior is still very important. We need to ask, what kind of information we are looking for and how do we analyze those information
 **中文：** 我们如何使用它来进行预测？所以这就是为什么我的意思是，人类先验仍然非常重要。我们需要问，我们正在寻找什么样的信息以及我们如何分析这些信息
 
-
-**SLIDE** slides/ACbiryynyWCjULLD.webp || Same chatbot interface shown with data table || 同一对话式界面，附带数据表
+![同一对话式界面，附带数据表](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/ACbiryynyWCjULLD.webp)
 
 **[20:52 – 20:59]**
 **EN:** to connect with other data to get a full view about the market so we can make the best trade on the market.
@@ -584,9 +548,7 @@
 **EN:** and how that, so that's probably the first question. The second question is, do they make money on those certain types of business and also what other promising estimation in the future? So that's how you can get composed of all the final trading decision
 **中文：** 以及如何做到这一点，这可能是第一个问题。第二个问题是，他们在这些特定类型的业务上赚钱吗？未来还有哪些有前途的估计？这就是您如何做出所有最终交易决策的方式
 
-
-**SLIDE** slides/69RXEOktrmVwDXtq.webp || What do you want to trade? FTX 2025-11-08 / SBF case with timestamped balance snapshots || 你想交易什么？FTX 2025-11-08 / SBF 案例：带时间戳的余额快照
-
+![你想交易什么？FTX 2025-11-08 / SBF 案例：带时间戳的余额快照](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/69RXEOktrmVwDXtq.webp)
 
 ## 案例：FTX 崩盘事件中的时序文本证据
 
@@ -616,9 +578,7 @@
 **EN:** So maybe like for example, today AMD and Nvidia and also Wacom, they're all like is like dipping right now. So that's not a sequential has a sequential overview of sequential order. So that's why probably we need to consider some other structuring here.
 **中文：** 所以也许就像今天的 AMD 和 Nvidia 以及 Wacom 一样，他们现在都在下跌。所以这不是一个顺序的顺序概述。这就是为什么我们可能需要在这里考虑一些其他的结构。
 
-
-**SLIDE** slides/tyNuYDDArn6Ey8hf.webp || Various formats: PDF, XLS, HTML, Figures, etc. Consist of fine-text language and semi-structured data || 格式多样：PDF、XLS、HTML、图表等——由细粒度文本与半结构化数据组成
-
+![格式多样：PDF、XLS、HTML、图表等——由细粒度文本与半结构化数据组成](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/tyNuYDDArn6Ey8hf.webp)
 
 ## 格式多样性：PDF / XLS / HTML / 图表
 
@@ -648,9 +608,7 @@
 **EN:** to understand the table. So it always becomes what kind of information you are looking for and what kind of prior you have to use those kind of model. And also you can decompose the table understanding into some like tone of thought as well
 **中文：** 以了解该表。所以它总是变成你正在寻找什么样的信息以及你必须使用什么样的模型。你也可以将表格理解分解成一些类似的思维语气
 
-
-**SLIDE** slides/p0BZGBQGNm3forBK.webp || Timeline: Trading Day → Trading Strategy → Trading Hours || 时间线：交易日 → 交易策略 → 交易时段
-
+![时间线：交易日 → 交易策略 → 交易时段](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/p0BZGBQGNm3forBK.webp)
 
 ## 时间维度：交易日 / 策略 / 时段
 
@@ -687,8 +645,7 @@
 **EN:** They're similar to ICLR this year. So it's quite a new direction to study at a current point. And also another challenging thing for time series understanding or the textual understanding is first, there is no a really good foundation model for time series.
 **中文：** 它们与今年的 iClear 类似。因此，目前这是一个相当新的研究方向。对于时间序列理解或文本理解来说，另一个具有挑战性的事情是，首先，时间序列没有一个真正好的基础模型。
 
-
-**SLIDE** slides/iq7Nqof8h2LFhIu0.webp || Same trading-day timeline view || 同一交易日时间线视图
+![同一交易日时间线视图](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/iq7Nqof8h2LFhIu0.webp)
 
 **[31:28 – 31:45]**
 **EN:** And also second, there is no really good multimodality model to combine both time series and the language. So that's why I make the task is still on exported at the current point. At this end, I would say similar
@@ -706,9 +663,7 @@
 **EN:** with a large model to search all the result within the database we have. So you can improve the efficiency to find out the really useful information because in the trading industry, time is really important.
 **中文：** 使用大型模型来搜索我们拥有的数据库中的所有结果。这样您就可以提高效率来找到真正有用的信息，因为在交易行业中，时间非常重要。
 
-
-**SLIDE** slides/SJ3xOuYltOoJIIp3.webp || Refactorize: possible reasons (Limited data, model capacity, imperceptible prompts, absence of grounding, …) || Refactorize：可能原因（数据有限、模型容量、提示难感知、缺乏 grounding 等）
-
+![Refactorize：可能原因（数据有限、模型容量、提示难感知、缺乏 grounding 等）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/SJ3xOuYltOoJIIp3.webp)
 
 ## Refactorize：重新组织数据与上下文
 
@@ -729,8 +684,7 @@
 **EN:** understanding challenge because in most of the documents, for example, as the SEC filings and the earnings usually consist of a lot of the pages or you have thousands of pages, how do you find the key information
 **中文：** 理解上的挑战，因为在大多数文件中，例如，美国证券交易委员会的文件和收益通常由很多页组成，或者你有数千页，你如何找到关键信息
 
-
-**SLIDE** slides/q9DlIWs1r7q3VqSs.webp || Q & A (cityscape background) || Q & A（城市景观背景）
+![Q & A（城市景观背景）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/q9DlIWs1r7q3VqSs.webp)
 
 **[33:18 – 33:39]**
 **EN:** within those kinds of long documents is also a very key important example component in the trading business. Okay, I think that's like the overview about what kind of financial textual data we have and how do we think about large language model
@@ -768,9 +722,7 @@
 **EN:** You mentioned at some point that time series foundational models are not good enough for your use case. So I'm from AWS Central Econ and we have open-sourced Chronos and Google has open-sourced Time FM
 **中文：** 您在某个时候提到时间序列基础模型对于您的用例来说不够好。我来自 AWS Central Econ，我们有开源的 Chronos，谷歌也有开源的 Time FM
 
-
-**SLIDE** slides/4oDJkdwrnO5KUETs.webp || Refactorize bullets repeated || Refactorize 要点重复
-
+![Refactorize 要点重复](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/4oDJkdwrnO5KUETs.webp)
 
 ## 长上下文能力与局限
 
@@ -823,8 +775,7 @@
 **EN:** or something like that. We are going to build some proprietary model by ourselves. Thank you. Hello, thank you very much for the talk. It was very interesting and comprehensive and I think it gives a great lay of the land.
 **中文：** 或类似的东西。我们将自己构建一些专有模型。谢谢。您好，非常感谢您的演讲。它非常有趣且全面，我认为它提供了一个很好的背景。
 
-
-**SLIDE** slides/2rD0JrZ2i6AVQoD1.webp || Long Context capability with chart || 长上下文能力（带图表）
+![长上下文能力（带图表）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/2rD0JrZ2i6AVQoD1.webp)
 
 **[37:55 – 38:11]**
 **EN:** One question I had, you mentioned a couple of times, this kind of difference between what you might think of is Beta and Smart Beta and Alpha. I think you mentioned, which I totally agree with, that if you try to train kind of end to end to making money or optimizing sharp ratio,
@@ -850,8 +801,7 @@
 **EN:** and things like that. How do you include that uncertainty so that the teams know that this isn't just a point estimate of the stock's going to go up or going to go down, but maybe a multidimensional distribution that conditional on this,
 **中文：** 诸如此类的事情。如何包含这种不确定性，以便团队知道这不仅仅是对股票将上涨或下跌的点估计，而且可能是以此为条件的多维分布，
 
-
-**SLIDE** slides/boBfXWG97CjIJYq0.webp || Various formats: PDF, XLS, HTML, Figures — JSON-like semi-structured sample || 格式多样：PDF、XLS、HTML、图表——类 JSON 的半结构化样本
+![格式多样：PDF、XLS、HTML、图表——类 JSON 的半结构化样本](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/boBfXWG97CjIJYq0.webp)
 
 **[39:15 – 39:29]**
 **EN:** we think that the posterior is 60, 40 this way, but conditioned a different way. Those kind of higher moments of risk and volatility and skedacity and things like that. Okay, thanks for the question. There are a lot of questions.
@@ -885,8 +835,7 @@
 **EN:** So we're all negotiated with, oh, sorry, communicated with them to find out the best format or best interface for them to facilitate the trading business. Okay, thank you. Yeah, thank you. Hi, thank you very much for the talk.
 **中文：** 所以我们都跟他们协商哦,对不起,跟他们沟通,找出他们最好的格式或者最好的界面,方便他们进行交易业务。好的，谢谢。是的，谢谢。你好，非常感谢你的谈话。
 
-
-**SLIDE** slides/JcBwAmIhGzcIQTPJ.webp || Same format-diversity slide repeated || 同一「格式多样」页重复
+![同一「格式多样」页重复](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/JcBwAmIhGzcIQTPJ.webp)
 
 **[41:11 – 41:28]**
 **EN:** It was very interesting. Thank you. I really like the slide on the compare and contrasting financial versus general data domain. How would you think about this in an agentic framework? For example, general data domain slash tech companies might think about booking agents,
@@ -936,9 +885,7 @@
 **EN:** Okay, thank you. Hi, Dianqi. Thanks for sharing. So actually, I'm also going to be in a full-time quantitative research next week, exactly after this conference.
 **中文：** 好的，谢谢。嗨，典琪。感谢分享。所以实际上，我也将在下周，就在这次会议之后，进行全职定量研究。
 
-
-**SLIDE** slides/8a7aoU4P0UioRgpi.webp || Title slide repeat || 标题页重复
-
+![标题页重复](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/8a7aoU4P0UioRgpi.webp)
 
 ## RAG：负责任地为 LLM 接上领域知识
 
@@ -960,8 +907,7 @@
 **EN:** And also some subtle language might exist in this year's earnings call, but not in previous ones. And so it's quite hard for you to detect them and do sentiment analysis or other related tasks. So do you mind sharing any general solutions to them?
 **中文：** 今年的财报电话会议中可能存在一些微妙的语言，但在以前的电话会议中则没有。因此，您很难检测到它们并进行情绪分析或其他相关任务。那么您介意分享一些通用的解决方案吗？
 
-
-**SLIDE** slides/cCK2yQUaxrTc3nAc.webp || Refactorize bullets, repeated for emphasis || Refactorize 要点再次强调
+![Refactorize 要点再次强调](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/cCK2yQUaxrTc3nAc.webp)
 
 **[44:29 – 44:45]**
 **EN:** Okay, so I think the solution is also similar to the general solution in long context understanding. So from my knowledge, okay, so I feel like long context understanding, there are two directions right now. So first one is we feed an entire document
@@ -1019,11 +965,9 @@
 **EN:** Do you want to take some water first because you talked to. Sorry, can you come closer because. Can you hear me? Let me shoot you from the Capital One Financial Group. So I do have a question about the unstructured data on your slides.
 **中文：** 你要先喝点水吗，因为你跟我们说话了。抱歉，你能靠近点吗，因为。你能听到我吗？让我从第一资本金融集团拍摄你。所以我确实对幻灯片上的非结构化数据有疑问。
 
+![结构化 + 非结构化数据回顾](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/9IqS4yrTkFm0mkvd.webp)
 
-**SLIDE** slides/9IqS4yrTkFm0mkvd.webp || Structured + unstructured data recap || 结构化 + 非结构化数据回顾
-
-
-**SLIDE** slides/Cppio3rInsx0axaG.webp || Various formats: PDF, XLS, HTML, Figures — closing slide || 格式多样：PDF、XLS、HTML、图表——收尾页
+![格式多样：PDF、XLS、HTML、图表——收尾页](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/Cppio3rInsx0axaG.webp)
 
 **[47:58 – 48:20]**
 **EN:** So, you know, in, yes, I'm not in this one. Then the one was table like financial report. Unstructured data. Oh, unstructured data. Yes. As we know, like every digit in this document means money.
@@ -1105,8 +1049,7 @@
 **EN:** large-language model to extract actual data as I was asking the previous question, you are using the large-language models to extract probably graph data or text data to augment data set to probably be used to enhance a current model rather than developing new.
 **中文：** 正如我问上一个问题一样，您正在使用大语言模型来提取可能的图形数据或文本数据以扩充数据集，以便可能用于增强当前模型而不是开发新模型。
 
-
-**SLIDE** slides/nDRbqignWHi3oKD3.webp || Ground LLMs with more accurate, domain-specific information → Reliably address domain knowledge drift, factuality, hallucinations — No need to retrain the model. What's the most responsible RAG setting for financial markets? || 用更准确、更领域化的信息为 LLM 提供依据 → 缓解领域知识漂移、事实性问题与幻觉，无需重新训练模型。金融市场最负责任的 RAG 设置是什么？
+![用更准确、更领域化的信息为 LLM 提供依据 → 缓解领域知识漂移、事实性问题与幻觉，无需重新训练模型。金融市场最负责任的 RAG 设置是什么？](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-financial-text-llm/slides/nDRbqignWHi3oKD3.webp)
 
 **[54:03 – 54:20]**
 **EN:** So my question is, is that gonna be, like the problem come up with the noiseness and the current reasoning ability for the large-language models, is that a way to de-noise that?

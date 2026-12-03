@@ -1,4 +1,3 @@
-
 ## 开场预告与系列收官
 
 **SECTION_NOTE**
@@ -14,7 +13,6 @@
 **[00:38 – 01:15]**
 **EN:** Very nice to see some friendly faces on the Zoom. Welcome to this, the last uh la- uh fourth and last session in our uh public webinar series on the agentic pivot in uh AI tools. Uh again, disclaimer, nothing here is investment advice. My quick background, if you've been following along, you know this by now. Uh I come from a practitioner lens and a work for de- deconstruction lens. Um and uh just to frame where we've been, um this is the fourth and final session
 **中文：** 很高兴在 Zoom 上看到一些友好的面孔。欢迎参加本次公共网络研讨会系列的最后一场，也是最后一场，主题是人工智能工具中的代理枢轴。呃，再次声明，这里没有任何投资建议。我的简要背景知识，如果您一直在关注，您现在就知道了。呃我来自一个镜头实践者和一个解构镜头的工作。嗯，嗯，只是为了框架我们去过的地方，嗯，这是第四次也是最后一次会议
-
 
 ## 系列回顾与方法论缘起
 
@@ -51,7 +49,6 @@
 **[05:33 – 06:11]**
 **EN:** Um so just a few high-level thoughts. >> [snorts] >> I've been thinking thinking through this um with agents. When we ran our first cohort of uh AI with investment research, we talked about agents. We talked about those primarily as conceptual, right? We could sort of walk through a whiteboard architecture, but there was no substrate to actually execute some of these visions. So, they were possible in theory, but not in practice. You know, the I've been spending hours, probably hundreds of hours, um building agents uh for investment process. And I actually don't think we're in the production phase just yet.
 **中文：** 嗯，只是一些高层次的想法。 >> [哼哼] >> 我一直在和特工一起思考这个问题。当我们进行第一批人工智能投资研究时，我们谈到了代理。我们讨论这些主要是概念性的，对吧？我们可以浏览一下白板架构，但没有基础来实际执行其中一些愿景。因此，它们在理论上是可能的，但在实践中却是不可能的。你知道，我花了几个小时，可能是数百个小时，嗯，建立代理机构来进行投资流程。事实上我认为我们还没有进入生产阶段。
-
 
 ## 我们处在 Agent 的「演示时代」
 
@@ -109,7 +106,6 @@
 **EN:** But I think we lose we lose um context sometimes when people say I AI for investing. It's like what does that mean? >> [snorts] >> You know, it's kind of a like the use of an LLM is a little bit of an absurd approach in investment in investment research. Um you know, it's uh LLMs are powered by unreliable language models, sort natively bad at math, with no persistent context. They break in production. They're sort of stochastic by nature. You know, by design, they're designed to give inconsistent inconsistent outputs.
 **中文：** 但我认为，当人们说我用人工智能进行投资时，我们有时会失去背景。好像是什么意思？ >> [哼哼] >> 你知道，这有点像使用法学硕士在投资研究中的投资有点荒谬。嗯，你知道，法学硕士由不可靠的语言模型提供支持，他们天生不擅长数学，没有持久的背景。他们在生产中中断。它们本质上是随机的。您知道，根据设计，它们旨在提供不一致的输出。
 
-
 ## 为什么 LLM 本身不适合投资研究
 
 **SECTION_NOTE**
@@ -146,7 +142,6 @@
 **EN:** Or could I release another version of myself to go do, you know, continuous expectations analysis, right? And so the mindset that's that's helped me along this development process is to, you know, train agentic versions of myself to do one specific workflow, right? Hey, go and uh hey mini Brett, go and counter pitch every single idea, right? And give me an update on that uh update on that every uh every um ev- every week or every day, right? So, you're getting process leverage through these cloned workflows. And then when you start to make a decision on a name, right? You're you're presented with more information. You're
 **中文：** 或者我可以释放自己的另一个版本来进行持续的期望分析，对吗？因此，在这个开发过程中帮助我的心态是，你知道，训练我自己的代理版本来完成一个特定的工作流程，对吗？嘿，去吧，呃嘿迷你布雷特，去反驳每一个想法，对吧？并给我更新每个呃每个呃-每周或每天的更新，对吧？因此，您可以通过这些克隆的工作流程来利用流程。然后当你开始决定名字时，对吗？您会看到更多信息。你是
 
-
 ## Agent 心智模型：克隆你自己
 
 **SECTION_NOTE**
@@ -175,7 +170,6 @@
 **EN:** Maybe like soon. Um the key innovation in LLMs has really been the ability to tool call coding agents, right? So coding agents are systems that can, you know, read, write, and debug uh code. It's really the deterministic execution layer. Like LLMs are bad at math, but guess who's guess what's good at math? Code. And so the ability of an LLM to orchestrate a coding agent to me is like like distilling that like one of the big pivotal shifts that's that's uh that's happened here. The other sort of concept is you know sort of this this concept of an autonomous loop, the ability of a of the Claude Code system
 **中文：** 也许很快。嗯，法学硕士的关键创新确实是调用编码代理工具的能力，对吧？因此，编码代理是可以读取、写入和调试呃代码的系统。它实际上是确定性执行层。就像法学硕士不擅长数学一样，但猜猜谁猜谁擅长数学？代码。因此，法学硕士为我编排编码代理的能力就像是对它进行提炼，就像这里发生的重大关键转变之一一样。另一种概念是你知道这种自治循环的概念，克劳德代码系统的能力
 
-
 ## 关键创新：工具调用与持久运行时
 
 **SECTION_NOTE**
@@ -191,7 +185,6 @@
 **[23:57 – 24:38]**
 **EN:** Like there are funds doing this today running, you know, multiple six figures and multiple six figures of token usage across agents really building this today really building this today. So the game has started a very early, but the game has started. So, you know, I started with with session one talking about this exoskeleton hypothesis. Sort of the argument that chatbots are kind of meh, like not not a game changer from investment research. But actually, you know, I believe that agents are a big deal. And Jan 12th was sort of the dawn of the super app evolution in my opinion with Claude Code, which was incredibly
 **中文：** 就像今天有基金在运行一样，你知道，跨代理的代币使用量达到了六位数和六位数，今天确实在构建这个，今天确实在构建这个。所以比赛很早就开始了，但比赛已经开始了。所以，你知道，我从第一节开始讨论这个外骨骼假设。有人认为聊天机器人有点无聊，就像投资研究中的游戏规则改变者一样。但实际上，你知道，我相信经纪人是一件大事。在我看来，1 月 12 日是 Claude Code 超级应用程序进化的黎明，这令人难以置信
-
 
 ## 外骨骼假说（Exoskeleton Hypothesis）
 
@@ -241,7 +234,6 @@
 **EN:** I believe. All right. So that's a little bit of an intro. I wanted to just give a little bit of a framing in the session of where what we've covered in the first three sessions. Um and I so I pulled a few just a handful of sort of critical slides uh from session one. To me, one of the things I do, um I don't think I'm the, you know, most visionary, smartest person in the world on technical things by any means. So I have an Andrej Karpathy rule. I pay attention to what Andre says and then I go and I think a lot about how it could apply to finance and investing. It's been a reliable tool. It's been really helpful uh for me. So when Andrej changed his mind and sort of pivoted
 **中文：** 我相信。好的。这是一个简单的介绍。我想在本次会议中简单介绍一下我们在前三场会议中所讨论的内容。嗯，我从第一场会议中摘录了一些关键幻灯片。对我来说，我所做的一件事，嗯，我不认为我是世界上在技术问题上最有远见、最聪明的人。所以我有一个安德烈·卡帕蒂规则。我留意安德烈所说的话，然后我思考了很多关于如何将其应用于金融和投资的问题。这是一个可靠的工具。这对我来说真的很有帮助。所以当安德烈改变主意并改变立场时
 
-
 ## Karpathy 规则与 Agentic Workspace
 
 **SECTION_NOTE**
@@ -261,7 +253,6 @@
 **[32:34 – 33:17]**
 **EN:** exoskeleton that you wrap around your pro- your process. That's sort of the exoskeleton hypothesis. And you start to see workflows that support that, right? I work I started, you know, my career at a Tiger Cub where I was intensely focused on evaluating Well, if I want to go evaluate the Boston Scientific CEO with ChatGPT and I say give me an overview of the CEO, I get something that's like really low quality from an output. With an agent, I can turn that into a 17-page institutional grade deep dive because now with the flexible substrate of an agent, I can I can encode the exact frameworks that that I want to. I couldn't do this in a prompt before
 **中文：** 您包裹在亲您的过程中的外骨骼。这就是外骨骼假说。您开始看到支持这一点的工作流程，对吧？你知道，我的职业生涯是在 Tiger Cub 开始的，在那里我非常专注于评估。好吧，如果我想用 ChatGPT 评估波士顿科学公司的首席执行官，我说给我一个关于首席执行官的概述，我会从输出中得到一些质量非常低的东西。有了代理，我可以将其变成 17 页的机构级深入研究，因为现在有了代理的灵活基础，我可以编码我想要的确切框架。我之前无法在提示中执行此操作
-
 
 ## 实战示例：管理层深度调研
 
@@ -286,7 +277,6 @@
 **[35:13 – 35:56]**
 **EN:** this is like completely different species from what I could ever get out of of a chatbot. So these are the sort of things that have that have agent-pilled agent-pilled me. We talked about investment research as a as a sort of really nuanced consideration that investors will talk about the mosaic theory. That's sort of the idea of a of um you know, generating an alpha rarely comes from one piece of information. Hey, I read that 10K, I got this stat, and that alone is driving my driving my investment process. In reality, it's a sort of daily blocking and tackling of many different process inputs that sort of, you know, meld together to develop a differentiated insight and
 **中文：** 这就像我从聊天机器人中得到的完全不同的物种。所以这些都是让我被代理所困扰的事情。我们将投资研究视为一种真正细致入微的考虑，投资者将谈论马赛克理论。这有点像“嗯”的想法，生成阿尔法很少来自一条信息。嘿，我读到了 10K，我得到了这个统计数据，仅此一点就推动了我的投资过程。事实上，这是一种日常阻塞和处理许多不同的流程输入，你知道，这些输入融合在一起以形成差异化的洞察力和
-
 
 ## 马赛克理论与理解力
 
@@ -340,7 +330,6 @@
 **EN:** Uh but it helps you monitor the business uh clo- closely. And the challenge in so many things investing is the heterogeneity that the way, you know, generalists or specialists or a tight specialist thinks about modeling can be quite can be quite different, right? So my conclusion was, you know, AI Excel is not really there yet. On a promising trajectory, much better than 2025 and was able to handle level one, you know, level one use cases like a simple update for a quarter. You know, I found very high reliability on updating a simple quarter as long as the architecture is sort of all set up all set up for me. In simple in more complex use cases like, "Hey, my Danaher model is 5 years out of date. I need to you to res- there's a resegmentation and you to
 **中文：** 呃，但它可以帮助你密切监控业务。投资的许多事物面临的挑战是异质性，你知道，通才、专家或严密的专家对建模的看法可能会大不相同，对吗？所以我的结论是，你知道，AI Excel 还没有真正实现。发展轨迹充满希望，比 2025 年好得多，并且能够处理一级用例，例如一个季度的简单更新。你知道，只要架构都为我设置好了，我发现更新一个简单的季度的可靠性非常高。在简单的更复杂的用例中，例如，“嘿，我的丹纳赫模型已经过时了 5 年。我需要你重新 - 有一个重新细分，你需要
 
-
 ## AI 进入 Excel：金融建模现状
 
 **SECTION_NOTE**
@@ -360,7 +349,6 @@
 **[44:53 – 45:27]**
 **EN:** implications, business momentum, and the business is getting better. Powered by all these sort of agentic agentic processes. So, this is like kind of the vision of what I'm hoping gets built. And, you know, I can try and help build uh if if if I can. So, that's a little bit of a summary. Um Let's Let's talk about wrapping up and framing a few other things. I really wanted to talk about three in this wrapping up session. Number one is a a few thoughts on the trajectory of the tool system tool tools ecosystem.
 **中文：** 影响，业务势头，业务越来越好。由所有这些代理代理流程提供支持。所以，这就像我希望建成的愿景一样。而且，你知道，如果可以的话，我可以尝试帮助建立呃。所以，这是一个小小的总结。嗯，让我们来谈谈总结和框架其他一些事情。我真的很想在这次总结会议上谈谈三个问题。第一是对工具系统工具生态系统发展轨迹的一些思考。
-
 
 ## 工具生态轨迹：黑客时代 → 仪表盘时代
 
@@ -402,7 +390,6 @@
 **EN:** finance agents evolve.
 **中文：** 金融代理人不断发展。
 
-
 ## Alpha 的形态
 
 **SECTION_NOTE**
@@ -438,7 +425,6 @@
 **[55:50 – 56:31]**
 **EN:** the shape of the shape the shape of alpha. All right, so that's a little philosophical. We'll close with a little bit a few thoughts on implementing agents in the investment in the investment process. And again, it's sort of pointing you to the common mistake of compressing sort of compressing the important parts of your investment process with AI. That's a bad idea because this is a competitive game, right? An AI bot trying to trade stocks a bad idea. Sort of non-deterministic overtrading. Um and there's really like, you know, finding a toolbox. Like I might have 20 different trades if I'm a quant over time, like maybe one or two work and and most of those you sort of active
 **中文：** 形状的形状 阿尔法的形状。好吧，这有点哲学。最后，我们将谈谈在投资过程中实施投资代理的一些想法。再说一次，它在某种程度上向你指出了用人工智能压缩投资过程的重要部分的常见错误。这是一个坏主意，因为这是一款竞技游戏，对吧？试图交易股票的人工智能机器人是个坏主意。一种不确定性的过度交易。嗯，这真的很像，你知道，找到一个工具箱。就像如果我是一名宽客，随着时间的推移，我可能会有 20 种不同的交易，比如可能有一两个工作，而且大多数都是你活跃的
-
 
 ## 落地 Agent：红黄绿灯框架
 
@@ -520,7 +506,6 @@
 **EN:** phase and acceleration phase, where I do think you can start to develop real efficiencies uh efficiencies here. So I'll leave you with a few ideas on on um on how to get started with agents. Number one is you have to have a repeatable process. Because agents follow instructions well, but if you don't know what instructions to give the agent, the agent's not going to produce produce impressive results. So, you need a repeatable analytical process you can execute uh with discipline. The long-term analyst job is incredibly process heavy. A lot of this job is just, you know, structured, repeatable. And so, let's sort of break down those pieces that that that that that are structured repeatable. I have We have advantages in that cuz we teach that every day at
 **中文：** 阶段和加速阶段，我确实认为你可以开始提高真正的效率，呃，效率。因此，我将给您留下一些关于如何开始使用代理的想法。第一是你必须有一个可重复的过程。因为代理很好地遵循指示，但如果您不知道向代理提供哪些指示，代理就不会产生令人印象深刻的结果。因此，您需要一个可重复的分析过程，可以严格执行。长期分析师的工作流程极其繁重。你知道，这项工作的很多内容都是结构化的、可重复的。因此，让我们对那些可重复结构的部分进行分解。我有 我们在这方面有优势，因为我们每天都在教授这一点
 
-
 ## 如何开始：可重复流程 + 技能文件
 
 **SECTION_NOTE**
@@ -553,7 +538,6 @@
 **EN:** There's the sort of a big debate uh, on this. Uh, I think it depends on your firm. Depends depends on your firm culture. Uh, I think my sort of belief increasingly that's going to be a massive market. In the terminals business, there wasn't one winner. Bloomberg, FactSet, CapIQ, uh, all created real institutional scale businesses. I sort of believe there's room for a number of uh, of really successful finance agents and horizontal vendors in in in uh, in finance. Uh, that's my that's my belief and you can sort of imagine a world where the ultimate TAM for finance agents is multiples the size of the terminal business uh, today, or at least I can.
 **中文：** 关于这一点，有一场大辩论。呃，我想这取决于你的公司。取决于你的公司文化。呃，我认为我越来越相信这将是一个巨大的市场。在码头业务中，没有一个赢家。 Bloomberg、FactSet、CapIQ，呃，都创建了真正的机构规模业务。我有点相信，在金融领域，有许多呃、真正成功的金融代理人和横向供应商的空间。呃，这是我的信念，你可以想象这样一个世界：金融代理的最终 TAM 是终端业务规模的几倍，呃，今天，或者至少我可以。
 
-
 ## AI Accelerator 项目与收尾
 
 **SECTION_NOTE**
@@ -577,7 +561,6 @@
 **[76:05 – 76:44]**
 **EN:** in-person work as as well too. So stay in touch if you're on the email list which I think you will be if you've registered for the zoom. Um we'll have a an info session on this program May 28th or you can email me or info and I think we'll have this up for enrollment hopefully not if if not now then very soon on our website at fundamentedge.com. With that that's 113 pages done and the end of the spring 2026 webinar webinar series uh, series. So happy to take any questions.
 **中文：** 面对面的工作也是如此。因此，如果您在电子邮件列表中，请保持联系（如果您注册了 Zoom，我想您也会在其中）。嗯，我们将于 5 月 28 日就该计划举行一次信息会议，或者您可以给我发电子邮件或提供信息，我想我们会在我们的网站fundamentedge.com 上进行注册，希望不会（如果不是现在的话）。至此，113 页就完成了，2026 年春季网络研讨会网络研讨会系列呃系列也结束了。很高兴回答任何问题。
-
 
 ## 观众问答 Q&A
 

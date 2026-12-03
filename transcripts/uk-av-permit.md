@@ -1,4 +1,3 @@
-
 ## 开场 · 伦敦第一批 robotaxi
 
 **SECTION_NOTE**
@@ -14,7 +13,6 @@
 **[00:26 – 00:48]**
 **EN:** drivers, Uber drivers over at Wayve. There's no legal difference between the current service available on the Uber app to take on a supervised um autonomous vehicle ride and a standard Uber vehicle ride. Politically, they can't stop it this forever, but actually legally they can actually delay
 **中文：** 合作车主， Wayve的优步合作车主。优步乘客端目前提供的受监管的自动驾驶车辆行程和标准优步车辆行程之间没有法律差异。在政治上，他们不能永远阻止它，但实际上在法律上，他们实际上可以推迟
-
 
 ## 嘉宾与 IFDT 的由来
 
@@ -89,7 +87,6 @@
 **EN:** organization. We're not part of any academic organization and we're currently philanthropically funded. So, we've previously received a grant from the Mercatus Center um known as Emergent Ventures. This is a one-off grant, no strings attached, just to help us get off the ground. And now we're planning
 **中文：** 组织。我们不属于任何学术组织，目前由慈善机构资助。因此，我们之前已经从Mercatus中心获得了一笔赠款，称为Emergent Ventures。这是一次性补助金，没有附加条件，只是为了帮助我们起步。现在我们正在计划
 
-
 ## 为什么「许可」和软件一样重要
 
 **SECTION_NOTE**
@@ -114,7 +111,6 @@
 **EN:** need a lot of safety asurances. We need a lot of understanding of who is responsible in any given moment. We need integration with other forms of um transport and other forms of action that happens on the road. So for instance, we need to know what to do when there is a emergency vehicle driving past the
 **中文：** 需要大量的安全保障。在任何特定时刻，我们都需要对谁负责有很多了解。我们需要与其他形式的um运输和道路上发生的其他形式的行动相结合。因此，例如，我们需要知道当紧急车辆驶过
 
-
 ## 法律上的两条路：有人监督 vs 无人驾驶
 
 **SECTION_NOTE**
@@ -138,7 +134,6 @@
 **[07:50 – 08:10]**
 **EN:** responsible. A driverless vehicle doesn't have that. Currently, there are no driverless vehicles legally in the UK operating as driverless vehicles. They have to be placed as supervised vehicles because they don't have a permit to operate as driverless vehicles. So that's the distinction and the
 **中文：** 负责。无人驾驶车辆没有这个功能。目前，英国没有合法的无人驾驶车辆作为无人驾驶车辆运营。它们必须被放置为监督车辆，因为它们没有作为无人驾驶车辆运营的许可证。这就是区别，
-
 
 ## 两部法律：2018 与 2024
 
@@ -175,7 +170,6 @@
 **[10:11 – 10:31]**
 **EN:** definitions and a lot of secondary legislation or clarifications that has to be published and that happens often in conjunction with industry and right now this regulatory environment will be completed or scheduled to be completed by 2027. So by the end of next year, will we have everything legally defined
 **中文：** 定义和许多二级立法或澄清，这些立法或澄清必须发布，并且经常与行业一起发生，现在这种监管环境将完成或计划于2027年完成。因此，到明年年底，我们是否会在法律上定义
-
 
 ## 四个角色：DfT、DVSA、VCA 与 TfL
 
@@ -218,7 +212,6 @@
 **EN:** tube network as it's known, and also the bus network and light rail services. In other places in the UK, it might be other transport operators or transport authorities to be precise. Transport authorities don't always include operators like TfL, but instead could also include local government. So the
 **中文：** 地铁网络，以及公交网络和轻轨服务。在英国的其他地方，更准确地说，可能是其他运输运营商或运输当局。交通部门并不总是包括TfL这样的运营商，而是也可以包括当地政府。因此，
 
-
 ## 提速的 APS 试点许可
 
 **SECTION_NOTE**
@@ -256,7 +249,6 @@
 **EN:** The current uh framework of automated passenger service permits are by nature temporary. So they have to be renewed and when the when the full regulatory environment arrives, they'll keep that same structure essentially. There'll be maybe more clarification as to how quickly you can get a license, but the
 **中文：** 目前的自动化乘客服务许可证框架本质上是临时的。因此，它们必须更新，当完整的监管环境到来时，它们将基本保持相同的结构。可能会有更多关于您可以多快获得许可的说明，但是
 
-
 ## 没有许可证也能测试：Code of Practice
 
 **SECTION_NOTE**
@@ -293,7 +285,6 @@
 **EN:** haven't yet got into that situation. Later on, as we talk about the permitting scheme, we notice there are elements of judgment. There's almost elements of trust both from the DVSA and from TfL towards the operators. So here the relationship would get damaged even though there might not be a legal
 **中文：** 还没有陷入这种情况。后来，当我们谈论许可计划时，我们注意到有判断的元素。DVSA和TfL几乎都有对运营商的信任元素。因此，在这里，即使可能没有法律规定，关系也会受到损害
 
-
 ## 安全案例（safety case）：写什么、谁来看
 
 **SECTION_NOTE**
@@ -326,7 +317,6 @@
 **[19:32 – 19:52]**
 **EN:** reliable as we want them to be? We assume reliability of control by a human with a steering wheel, but there will be additional evidence required for this particular case on control of the vehicle. The DVSA will be more interested in the operational side, but both would want evidence and evidence
 **中文：** 像我们希望的那样可靠？我们假设由具有方向盘的人员进行控制的可靠性，但对于此特定车辆控制情况，需要额外的证据。DVSA将对运营方面更感兴趣，但两者都需要证据和证据
-
 
 ## 车辆特殊许可（VSO）
 
@@ -368,7 +358,6 @@
 **[22:09 – 22:29]**
 **EN:** they are very well able to do so. From a government standpoint, they would prefer this uh application to be reconducted. So there is no baseline, there is no ceiling and there is no floor and this will be an active conversation. It's very scale dependent because if you make a application to provide a fixed route
 **中文：** 他们非常有能力做到这一点。从政府的角度来看，他们希望重新执行此UH申请。因此，没有基线，没有天花板，也没有地板，这将是一个活跃的对话。这取决于规模，因为如果您申请提供固定路线，
-
 
 ## Wayve + Uber 的「曲线」：PHV 三重许可
 
@@ -444,7 +433,6 @@
 **EN:** depot, for instance, so that there is no malicious intent placed onto those cars. But from a software standpoint, well, we will have way better evidence. Here are our edge cases. Here's our safety statistics for millions of miles of testing." And there isn't a direct relationship because it's a separate
 **中文：** 例如，车辆基地，这样就没有恶意放置在这些汽车上。但从软件的角度来看，我们会有更好的证据。以下是我们的边缘案例。以下是我们数百万英里测试的安全统计数据。“而且没有直接的关系，因为它是一个单独的
 
-
 ## APS 许可本身：为什么是 DVSA 而不是 TfL
 
 **SECTION_NOTE**
@@ -518,7 +506,6 @@
 **EN:** safety cases can be addressed and it might also provide a very important trend line. For instance, if there is a reduction over time in the amount of remote um assistance supervision or interventions, then the company will have a more credible case that we can get they can get it to a very low number
 **中文：** 安全案例是可以解决的，它也可能提供一条非常重要的趋势线。例如，如果远程um援助监督或干预的数量随着时间的推移而减少，那么公司将有一个更可信的案例，我们可以让他们将其降至非常低的数字
 
-
 ## ODD 与许可区域
 
 **SECTION_NOTE**
@@ -558,7 +545,6 @@
 **[35:38 – 35:59]**
 **EN:** possible." They'll also have to do that not just to the DVSA, but in London's case to TfL as well. So then TfL has to be convinced by definition that these two authorities have to be addressed separately. That implies that they'll have separate bars of consideration. One of them might have a judgment that's a
 **中文：** “他们不仅必须对DVSA这样做，而且在伦敦对TfL也是如此。因此，根据定义，伦敦交通局必须确信这两个机构必须分开处理。这意味着他们将有单独的考虑栏。他们中的一个可能有一个判断，
-
 
 ## 从申请到拿证要多久
 
@@ -612,7 +598,6 @@
 **EN:** if they you know change a little bit then maybe those first few stages changes will be repeated quite quickly. If a lot of changes are required, then there could be delays for another few months. The expectation that a lot of companies set out should be probably delayed by at least two to 6 months at
 **中文：** 如果他们有一点变化，那么最初几个阶段的变化可能很快就会重复。如果需要进行大量更改，则可能会再延迟几个月。许多公司设定的预期可能会推迟至少两到六个月
 
-
 ## 为什么至今没有人申请
 
 **SECTION_NOTE**
@@ -640,7 +625,6 @@
 **[40:54 – 41:12]**
 **EN:** TfL this is kind of the idea of what we would would want to submit to you are you happy with that and then TfL might say no might have already said no who knows and maybe that's why we haven't seen a full application formally because informally there's not yet certainty that there'll be that go ahead and any
 **中文：** 伦敦交通局这是我们想要提交给你们的想法你们对此满意吗然后伦敦交通局可能会说不可能已经说了不谁知道也许这就是为什么我们还没有看到正式的完整的申请因为非正式地还不确定是否会有这样的申请
-
 
 ## TfL 的沉默、同意指引与「去中心化」张力
 
@@ -702,7 +686,6 @@
 **[44:55 – 45:14]**
 **EN:** saying that they've delayed anything yet because there's no clear evidence of that. But the industry might point to some tensions. Ultimately, however, you know, these are individuals. They have the right to say the things in their individual capacity. Maybe there are no tensions at all. And maybe one last
 **中文：** 说他们已经推迟了行动因为没有明确的证据证明这一点。但该行业可能会指出一些紧张局势。最终，你知道，这些都是个体。他们有权以个人身份发表意见。也许根本就没有紧张关系。也许还有最后一个
-
 
 ## 预测：第一张伦敦 APS 许可长什么样
 

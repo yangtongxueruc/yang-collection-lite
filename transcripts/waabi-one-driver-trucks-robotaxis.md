@@ -1,4 +1,3 @@
-
 ## 开场：Raquel Urtasun 登场
 
 **SECTION_NOTE**
@@ -42,7 +41,6 @@
 **[01:48 – 02:00]**
 **EN:** The company, it sounds like, is based in Toronto. But before we get into Waabi, yeah, maybe start us with, sort of the quick version, because you've been doing it for a while. But how did you get into the field of self-driving? Yeah, yeah.
 **中文：** 听起来公司总部在多伦多。但在聊 Waabi 之前，也许先用简版开场——因为你做这一行已经很久了。那你是怎么进入自动驾驶领域的？对，对。
-
 
 ## 一、从 AI 前沿到自动驾驶：科学家的视角
 
@@ -91,7 +89,6 @@
 **[04:21 – 04:30]**
 **EN:** a single AI system that can truly generalize, that humans do, and solve very complex tasks, also beyond transportation. Really, it's a physical AI platform with what Waabi is building.
 **中文：** 一个能够真正泛化、像人类那样解决极其复杂任务的单一 AI 系统——而且不止于交通领域。Waabi 正在构建的，本质上是一个 Physical AI 平台。
-
 
 ## 二、为什么离开 Uber ATG 创办 Waabi
 
@@ -149,7 +146,6 @@
 **EN:** And if with these two core, pieces of technology, then you will actually finally build a solution that can truly scale. And we've seen, now five years after, starting the company is that is amazing the benefits of this technology and how it's over the charts when you compare to kind of what the other generation of technology can do.
 **中文：** 有了这两块核心技术，你才能最终构建出真正可规模化的方案。公司成立五年后的今天，我们已经看到这项技术的收益有多惊人——与上一代技术相比，它的表现高出一大截。
 
-
 ## 三、AI 优先与仿真：Waabi 的技术主张
 
 **SECTION_NOTE**
@@ -189,7 +185,6 @@
 **[09:21 – 09:35]**
 **EN:** Well, I think that's also very helpful background. And I think, okay, definitely checks out that you are a scientist and researcher, you're releasing white papers. And, I think bringing that transparency, like you said, I think that's one thing that we've seen from the research industry, right?
 **中文：** 我觉得这段背景也很有帮助。也完全印证了你是科学家和研究者——你会公开白皮书。像你说的，这种透明度，是我们在研究界见到的一种特质，对吧？
-
 
 ## 四、Waabi 今天：从研发期进入商业化期
 
@@ -263,7 +258,6 @@
 **EN:** You guys have the solution that I've been waiting for. I want to adopt your solution. And that has been unanimously across the majority of the 400 to 500 companies that we see.
 **中文：** 「你们拥有的正是我一直在等的方案，我想采用你们的方案。」在我们接触的 400 到 500 家公司里，大多数都一致这么说。
 
-
 ## 五、跨车型泛化：从 Peterbilt 到 Volvo VNL
 
 **SECTION_NOTE**
@@ -315,7 +309,6 @@
 **[16:06 – 16:16]**
 **EN:** Yeah, no, that definitely sounds great. And now California is allowing for trucking. So I think, like you said, on the geographies, I like that, not just Texas, a lot of opportunity beyond.
 **中文：** 嗯，听起来确实很棒。现在加州也放开了卡车货运。所以像你说的，在地理范围上——我喜欢这点——不只是得克萨斯，还有大量机会在外。
-
 
 ## 六、人类监督与「等 Volvo 验证」的安全哲学
 
@@ -381,7 +374,6 @@
 **EN:** We are in the, 2027, I mentioned Q1 27, that's when we'll be ready. That's what you see, you will see, fully driverless operations with Waabi, right?
 **中文：** 我们在 2027 年——我提到 27 年 Q1——那时我们就准备好了。你将看到 Waabi 的完全无人驾驶运营，对吧？
 
-
 ## 七、规模化关键输入：瓶颈不是需求
 
 **SECTION_NOTE**
@@ -437,7 +429,6 @@
 **[22:27 – 22:37]**
 **EN:** By doing a few routes, it's going to be really hard to scale. You're going to saturate those routes. So that's where you will see Waabi scaling much faster than Got it.
 **中文：** 只跑几条固定线路是很难规模化的，那些线路很快就会被跑饱和。所以正是在这里，你会看到 Waabi 扩展得比——明白了。
-
 
 ## 八、硬件栈与 OEM 合作：平台无关
 
@@ -499,7 +490,6 @@
 **EN:** So we are building for a future of, many OEMs. Yeah. Well, and I think this concept of portability from one vehicle to the next is very interesting because obviously there's multiple manufacturers, but also every year or two or three, there might be a better, you have different models.
 **中文：** 我们是在为一个「多 OEM」的未来做构建。嗯。而且我觉得「从一个车型迁移到下一个车型」这个概念非常有意思——因为显然有多家厂商，而且每隔一两年、两三年还可能出现更好的车型、不同的款式。
 
-
 ## 九、零样本迁移的实证与行业对照
 
 **SECTION_NOTE**
@@ -556,7 +546,6 @@
 **EN:** You mentioned that you scientifically proved that the Peterbilt, Volvo, VNL, you were able to sort of move everything over and imagine keep the same levels of safety. Can you double click on that? Yeah, yeah.
 **中文：** 你提到你们科学地证明了从 Peterbilt 到 Volvo VNL 的迁移，把所有东西搬过去还保持同等安全水平。能再展开讲讲吗？对，对。
 
-
 ## 十、安全论证：证据导向 vs 流程导向
 
 **SECTION_NOTE**
@@ -596,7 +585,6 @@
 **[30:35 – 30:49]**
 **EN:** And that's the evidence that then we do for launching our technology, putting anything on public roads, new platforms, et cetera. Well, you teased my last topic that I want to cover on robotaxis, because you didn't make that announcement recently.
 **中文：** 我们也正是用这些证据来启动我们的技术、把任何东西带上公共道路、引入新平台等等。嗯，你刚才把我最后想聊的 robotaxi 话题给吊起来了——因为你最近做了那个发布。
-
 
 ## 十一、为什么先做卡车，以及 AV 版图会收敛
 
@@ -659,7 +647,6 @@
 **EN:** And what is very exciting is that when you think about the industry, up to this point, if somebody wanted to do two verticals, they had to have two teams, they had to have two stocks, and then they develop their in parallel.
 **中文：** 非常令人兴奋的一点是：在这个行业里，迄今为止，如果有人想同时做两个垂直领域，就必须有两个团队、两套技术栈，然后并行开发。
 
-
 ## 十二、同一套大脑跑卡车与 Robotaxi
 
 **SECTION_NOTE**
@@ -707,7 +694,6 @@
 **[36:22 – 36:32]**
 **EN:** That's what you need for every single physical AI, physical AI vertical. And yet for context, physical AI is 85%, that is 85% of the global GDP.
 **中文：** 那正是每一个 Physical AI 垂直领域都需要的东西。补充个背景：Physical AI 占了全球 GDP 的 85%。
-
 
 ## 十三、融资与 Uber 合作
 
@@ -792,7 +778,6 @@
 **[40:39 – 40:50]**
 **EN:** make sure Dara doesn't forget that. And, we'll be excited to see Waabi scale in the future in trucking, robotaxi and beyond. Raquel, thank you very much for coming on.
 **中文：** 确保 Dara 别忘了这一点。我们会很期待看到 Waabi 未来在卡车货运、robotaxi 以及更广领域的扩展。Raquel，非常感谢你来。
-
 
 ## 尾场：五星好评与告别
 

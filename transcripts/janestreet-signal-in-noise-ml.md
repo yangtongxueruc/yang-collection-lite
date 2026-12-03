@@ -1,4 +1,3 @@
-
 ## 开场与嘉宾介绍
 
 **SECTION_NOTE**
@@ -12,7 +11,6 @@
 **[00:16 – 00:28]**
 **EN:** Jane Street for almost a decade now and we're going to talk a little bit about what that experience has been like and also about In Young's more recent move to join the research group here and where she's leading a lot of the work
 **中文：** Jane Street 已经近十年了，我们将谈谈那段经历，以及 In Young 最近加入这里研究小组的举动，以及她领导的许多工作。
-
 
 ## 从医学院到 Jane Street：一条非典型路径
 
@@ -58,7 +56,6 @@
 **EN:** Finance is or what to expect from this mysterious proprietary trading company I wanted to give the internship a shot so I guess that was pretty long-winded in short I came straight out of undergrad after interning at Jane Street in my
 **中文：** 金融是或者对这个神秘的自营贸易公司有什么期望我想尝试一下实习所以我想这很冗长简而言之我在我的Jane Street实习后直接从本科毕业。
 
-
 ## 实习的吸引力：每天一个新谜题
 
 **SECTION_NOTE**
@@ -85,7 +82,6 @@
 **[03:19 – 03:31]**
 **EN:** interesting than I had thought it just coming into the internship but the majority of what drove me was just how well-meaning and how smart and also intellectually humble the other interns were and also what I thought would be
 **中文：** 比我刚开始实习时想象的更有趣，但驱动我的大部分是其他实习生的善意、聪明和谦虚，以及我的想法
-
 
 ## 全职第一年：「quant trader」远远不足以描述这份工作
 
@@ -124,7 +120,6 @@
 **EN:** word I put down the phone and yelled out the word park so you hung up on them no no no because yelling out the word Park doesn't do anything and my mentors sitting next to me kindly said there's a
 **中文：** 我放下电话，大喊“公园”这个词，所以你就挂断了电话，不不不，因为大喊“公园”这个词没有任何作用，坐在我旁边的导师善意地说，有一个
 
-
 ## 为什么还要接经纪商电话：2013 年起的客户业务
 
 **SECTION_NOTE**
@@ -156,7 +151,6 @@
 **[06:04 – 06:18]**
 **EN:** kind of anonymous and everything happens on Exchange and that that should lead to fair and efficient outcomes and for the most part I think this is true but there are cases where it's helpful to be able to know who your end counterparty is and
 **中文：** 有点匿名，一切都发生在交易所上，这应该会带来公平和有效的结果，在大多数情况下，我认为这是正确的，但在某些情况下，能够知道您的最终对手方是谁是有帮助的
-
 
 ## 养老金再平衡：订单来源本身就是信息
 
@@ -197,7 +191,6 @@
 **[07:59 – 08:13]**
 **EN:** flow of being able to make markets directly to the end client there's many types of people that we would pick up the phone for but you can imagine that most phone trading is with these counterparties that we know and have
 **中文：** 能够直接向最终客户做市的流程 我们会为许多类型的人接听电话，但您可以想象，大多数电话交易都是与我们认识并拥有的这些交易对手进行的
-
 
 ## 知道对手方，为什么能给出更好的价格
 
@@ -279,7 +272,6 @@
 **EN:** honestly it does make it pretty hard to navigate the overall landscape so a lot of your work today is focused on research and today you're actually on the research desk but I think research as you s of said has been a part of your
 **中文：** 老实说，这确实让你很难驾驭整个环境，所以你今天的很多工作都集中在研究上，今天你实际上是在研究台上，但我认为正如你所说的研究已经成为你的一部分
 
-
 ## 交易研究的四个阶段（总述）
 
 **SECTION_NOTE**
@@ -290,7 +282,6 @@
 **[11:49 – 12:04]**
 **EN:** work the whole way through can you give us a little more texture of what does it mean to do research on a trading idea yeah so I'm going to attempt to break down the process of research and into a few steps so I think there are roughly
 **中文：** 整个过程中，您能给我们更多关于对交易想法进行研究意味着什么的更多信息吗？是的，所以我将尝试将研究过程分解为几个步骤，所以我认为大致有
-
 
 ## 第一步：初始探索——Bloomberg 与 13F
 
@@ -336,7 +327,6 @@
 **EN:** showing the end order to the client and you basically want to know what their positions are and what the flow might be like because that tells you something about what the likely Market impact is of the trading the bigger the impact is
 **中文：** 向客户显示最终订单，您基本上想知道他们的头寸是什么以及流程可能是什么样的，因为这会告诉您交易可能对市场产生的影响，影响越大
 
-
 ## 第二步：数据收集
 
 **SECTION_NOTE**
@@ -365,7 +355,6 @@
 **EN:** traded as well as the times that they traded and the returns during those times where there were large trades there are obviously other pieces of information that you might need and you need a way to robustly collect this
 **中文：** 交易以及交易的时间和进行大额交易期间的回报，显然您可能需要其他信息，并且您需要一种方法来可靠地收集这些信息
 
-
 ## 数据有多脏：拆股、改代码、幸存者偏差
 
 **SECTION_NOTE**
@@ -392,7 +381,6 @@
 **[15:44 – 15:59]**
 **EN:** starting from the get-go from a data set with Millions if not billions of rows where it's difficult to get an intuition for what sorts of checks matter but I agree that data collection is a very tricky and very very important task so
 **中文：** 从一开始就包含数百万甚至数十亿行的数据集，很难直观地了解哪些检查很重要，但我同意数据收集是一项非常棘手且非常重要的任务，因此
-
 
 ## 第三步：预测建模：responder 与线性回归
 
@@ -442,7 +430,6 @@
 **EN:** including sort of like the Deep learning methods that I think comprise the majority of my puzzling and thinking these days I mentioned that it's four steps for research and so so I think I'm cutting some steps out but I would be
 **中文：** 包括有点像深度学习方法，我认为这些方法构成了我这些天的大部分困惑和思考，我提到这是研究的四个步骤，所以我认为我正在削减一些步骤，但我会
 
-
 ## 第四步：生产化——战斗只完成一半
 
 **SECTION_NOTE**
@@ -474,7 +461,6 @@
 **[19:04 – 19:14]**
 **EN:** or a python notebook or you know some other thing and then like your production system is maybe some trading system that's written in OCaml that has like a totally different way of doing the mathematics and expressing the
 **中文：** 或者一个Python笔记本或者你知道一些其他的东西，然后就像你的生产系统可能是用OCaml编写的一些交易系统，它有一种完全不同的方式来进行数学和表达
-
 
 ## 两种研究风格：模拟式 vs 抽象简化式
 
@@ -557,7 +543,6 @@
 **EN:** by simulation has a lot of downsides there's just like a Pure Performance problem of there's an enormous amount of raw data that needs to be clawed through in real time and so having ways of taking that complex data set and
 **中文：** 通过模拟有很多缺点，就像纯粹的性能问题一样，需要实时抓取大量原始数据，因此有方法获取复杂的数据集和
 
-
 ## 短迭代周期：研究最本质的要求
 
 **SECTION_NOTE**
@@ -572,7 +557,6 @@
 **[23:00 – 23:10]**
 **EN:** you really need a short time to Joy where it's like you have some idea you can try it out and just like at runtime it has to happen reasonably fast so you can try new ideas and see how they work and discard the bad ones because it's
 **中文：** 你确实需要一段很短的时间来享受，就像你有一些想法可以尝试一下，就像在运行时它必须发生得相当快一样，这样你就可以尝试新的想法，看看它们是如何工作的，并丢弃不好的想法，因为它是
-
 
 ## 十年演变：从粗线条到一幅完整的画
 
@@ -634,7 +618,6 @@
 **EN:** more useful kind of educational experience for understanding at an intuitive level what was going on with all of this how do you deal with that when you are responsible for training new researchers and Traders who now have
 **中文：** 更有用的教育经验，可以直观地理解所有这一切发生的情况，当您负责培训新的研究人员和交易者时，您如何处理这些问题
 
-
 ## 怎么教新人建立「手感」
 
 **SECTION_NOTE**
@@ -691,7 +674,6 @@
 **[28:03 – 28:12]**
 **EN:** building tools that we think make it easier and better for people to write the software they need to write you sort of talked about like some of the limitations of the early tools of like Bloomberg Terminals and Excel which we
 **中文：** 我们认为构建工具可以让人们更容易、更好地编写他们需要编写的软件，就像我们谈到的早期工具（例如 Bloomberg Terminals 和 Excel）的一些局限性。
-
 
 ## 工具生态：十年前一周的事，现在十分钟
 
@@ -826,7 +808,6 @@
 **EN:** production system and so there's been a lot of I think frictions in terms of how to figure out how to bridge people's enthusiasm in using the Jupyter notebooks versus their extreme difficulty in wrangling in the end
 **中文：** 生产系统，所以我认为在如何弄清楚如何弥合人们使用 Jupyter 笔记本的热情与他们最终争论的极端困难方面存在很多摩擦
 
-
 ## Notebook 的隐式状态与可复现性
 
 **SECTION_NOTE**
@@ -915,7 +896,6 @@
 **EN:** like that's kind of one of the strengths of Jane Street which is that we don't distinguish between these roles in a hard and fast way and we do have a number of individuals that straddled these roles and help bridge the gap so
 **中文：** 这就是 Jane Street 的优势之一，即我们不会以严格而快速的方式区分这些角色，而且我们确实有许多人跨越这些角色并帮助弥合差距，因此
 
-
 ## 从线性回归到深度神经网络
 
 **SECTION_NOTE**
@@ -950,7 +930,6 @@
 **[39:24 – 39:39]**
 **EN:** limited you would prefer to not leave that many data points out of sample and just be very careful about the number of hypotheses that you test such that you have a result that you're going to believe later on that utilizes as much
 **中文：** 有限，您不希望在样本中留下那么多数据点，并且要非常小心您测试的假设数量，这样您就会得到一个您稍后会相信的结果，该结果利用了尽可能多的数据点
-
 
 ## 低数据 vs 高数据：纪律放在不同的地方
 
@@ -1020,7 +999,6 @@
 **EN:** learning context is interpretability right and people sometimes talk about interpretability is do I understand what the model is doing do I understand why it's making the decision it's making and that's important I lik your point about
 **中文：** 学习上下文是可解释性的，人们有时会谈论可解释性，我是否理解模型在做什么，我是否理解它为什么做出这样的决定，这很重要，我喜欢你的观点
 
-
 ## 干预式可解释性：模型必须能被「改」
 
 **SECTION_NOTE**
@@ -1052,7 +1030,6 @@
 **[43:47 – 43:57]**
 **EN:** how is machine learning different in like a financial context versus you know in other settings and I don't know what to tell you but machine learning in a financial context is just really really hard
 **中文：** 机器学习在金融环境中与在其他环境中有何不同，我不知道该告诉你什么，但金融环境中的机器学习真的很难
-
 
 ## 金融 ML 到底难在哪：100 份数据里只有 1 份是信号
 
@@ -1098,7 +1075,6 @@
 **EN:** of the system are squeezing out the data and sort of inherently what you have to do in a financial context is look through these enormous streams of data that are mostly now random and find a little bit of remaining signal that you
 **中文：** 系统的一部分正在挤出数据，在金融环境中，本质上你必须做的就是浏览这些巨大的数据流，这些数据现在大多是随机的，并找到一些剩余的信号，表明你
 
-
 ## 市场的反归纳性：规律一旦被发现就会被抹平
 
 **SECTION_NOTE**
@@ -1139,7 +1115,6 @@
 **EN:** terabytes of Market data every day as you said in some sense most of it is kind of just noisy garbage but also you have to look over all of it and being able to process all of that stuff both real- time and historically is
 **中文：** 正如您所说，每天都有数 TB 的市场数据，从某种意义上说，其中大部分都是嘈杂的垃圾，但您也必须查看所有这些数据，并且能够实时和历史地处理所有这些数据
 
-
 ## 数十 TB 数据与横跨数量级的延迟预算
 
 **SECTION_NOTE**
@@ -1174,7 +1149,6 @@
 **[48:55 – 49:08]**
 **EN:** I think there 's more and more cases where the way that we approach modeling is not what is the best model for the job but in first understanding what are the limitations of the hardware that we have and like the hardware serving
 **中文：** 我认为在越来越多的情况下，我们进行建模的方式并不是最适合这项工作的模型，而是首先了解我们拥有的硬件的局限性以及所服务的硬件的局限性。
-
 
 ## 硬件与模型必须共同设计
 
@@ -1221,7 +1195,6 @@
 **EN:** carefully set up and bias and use my priors to make this model match the domain the thing that matters is can you scale up there's a famous paper about the bitter lesson in machine learning which is about all of the stuff about
 **中文：** 仔细设置和偏差并使用我的先验知识使这个模型与领域相匹配重要的是你可以扩大规模有一篇著名的论文关于机器学习中的The Bitter Lesson，其中涉及所有关于
 
-
 ## The Bitter Lesson 在金融里的边界
 
 **SECTION_NOTE**
@@ -1253,7 +1226,6 @@
 **[51:50 – 52:00]**
 **EN:** different domains here and people both individuals who like kind of switch hit and operate in multiple different modalities just close connections between people who are thinking about different parts of this becomes really
 **中文：** 这里不同的领域和人们都喜欢某种开关点击并以多种不同的方式运作，只是思考不同部分的人们之间的密切联系变得真正
-
 
 ## 未来路线图：数千张高端 GPU 与真实 P&L
 
@@ -1336,7 +1308,6 @@
 **EN:** the efforts that you might see in next token prediction like LLM modeling in the World At Large and I'm also curious to see how that's going to dovetail over the next couple years it's maybe worth thing the way in which we use machine
 **中文：** 你可能会在下一个代币预测中看到的努力，比如全世界的法学硕士建模，我也很好奇这将如何在未来几年内吻合，这可能是值得我们使用机器的方式
 
-
 ## LLM 在交易里的三种用法
 
 **SECTION_NOTE**
@@ -1376,7 +1347,6 @@
 **[57:07 – 57:20]**
 **EN:** affects what the asset prices of things should be and that's going to affect what our Behavior should be and so as we get more and better models that can do more and bigger things there's just like a bunch of opportunities that open up of
 **中文：** 影响事物的资产价格应该是什么，这将影响我们的行为应该是什么，因此，当我们获得更多更好的模型来做更多更大的事情时，就会有很多机会
-
 
 ## 研究助手与 agents：最稀缺的是能提出问题的人
 
@@ -1422,7 +1392,6 @@
 **[58:52 – 59:03]**
 **EN:** doing and a lot of the work we're doing in that place can often just be about figuring out how to best leverage and integrate and drive value from those things and it's kind of exciting seeing all the new things that are coming down
 **中文：** 我们在那个地方所做的很多工作通常只是为了弄清楚如何最好地利用、整合和驱动这些事物的价值，看到所有即将出现的新事物是令人兴奋的
-
 
 ## 收尾
 

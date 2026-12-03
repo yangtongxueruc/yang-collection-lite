@@ -18,7 +18,6 @@
 **EN:** Welcome back to Autonomy Insiders. I'm your host Daniel and on September 22, Waymo did something unusual for a robo taxi company, it started paying riders to take the bus. Link a visa card, combine a Waymo ride with a train or bus within two hours and you get a cashback. So is this the start of real integration between robo taxis and public transit or a smart way to win over transit riders? And what should cities and transit agencies do about it? My guest today has worked on both sides of this question. Dr. Henriette Cornet let automated mobility at UITP, the global public transport association, she coordinated
 **中文：** 欢迎回到《Autonomy Insiders》。我是主持人 Daniel。9 月 22 日，Waymo 做了一件对 Robotaxi 公司来说很不寻常的事——它开始付钱让乘客去坐公交。绑定一张 Visa 卡，在两小时内把一次 Waymo 行程和火车或公交衔接起来，就能拿到返现。那么，这究竟是 Robotaxi 与公共交通真正走向融合的起点，还是一种聪明地「策反」公交乘客的手段？城市与公交机构又该如何应对？今天的嘉宾两边都做过。Henriette Cornet 博士曾在业界最大的公共交通协会 UITP（国际公共交通协会）负责自动驾驶出行，她协调过……
 
-
 ## 第一公里难题与「换乘奖励」机制
 
 **SECTION_NOTE**
@@ -75,7 +74,6 @@
 **[09:51 – 10:28]**
 **EN:** where to park their vehicles. I see that as something to follow closely and it's going to be interesting if this type of collaboration can happen more and more and I do think it can be beneficial for everybody and at the end for the riders, for the people. I think now we talked a bit about the mechanics and I want now to get to a question where everyone in the industry keeps circling around and this is like are robot taxis and public transit partners or are they more like rivals? And I think you actually asked that on your own podcast as well I think in April. So if AVs kill public transit more or less and maybe can you give us your
 **中文：** ……车辆停在哪。我会密切关注这一点；如果这类合作越来越多，会很有意思，而且我相信它对所有人、最终对乘客和市民都有利。机制聊得差不多了，我想进入一个行业里所有人都在绕圈的问题：Robotaxi 和公共交通究竟是伙伴，还是更像对手？我记得你自己在今年 4 月的播客里也问过——自动驾驶会不会多多少少「杀死」公共交通？能不能给我们你的……
-
 
 ## Robotaxi 与公交：伙伴还是对手？
 
@@ -139,7 +137,6 @@
 **EN:** So it will shift the discussion to the cost will not be the reason why you select a ride heading services versus a transit. It will be time. I'm convinced with that. I mean, if you try to cross San Francisco with your car, it will take you an hour. And if everybody at the same time wants to do the same trip, it will be even longer. So I think that's a moment where people will jump back in the train for sure. Yeah, that sounds familiar. And you also spend a lot of your time measuring something most operators don't. So not how do people travel, but also why. Maybe let's look at that also and look at what that tells us. Pulsar analyzes social media to understand why people choose or avoid transit.
 **中文：** 所以讨论的焦点会转移：你选网约车还是公交，原因不会是价格，而会是时间。这一点我深信不疑。比如你开车横穿旧金山要一小时；如果大家同时都想走这条路，会更久。所以我相信那是人们重新跳回火车的时候。没错，很熟悉。而且你把大量时间花在衡量大多数运营商不衡量的东西上——不只是人们怎么出行，还有为什么。我们不妨也看看这个，以及它能告诉我们什么。Pulsar 分析社交媒体，去理解人们为何选择或回避公交。
 
-
 ## 人们为何选/避公交：Pulsar 叙事分析与「人是否在场」
 
 **SECTION_NOTE**
@@ -179,7 +176,6 @@
 **[24:49 – 25:32]**
 **EN:** No, no, that's an important point. And we are back a bit to the, depends when. So the day you are tired, you don't want to see anybody, you don't want to talk to anybody. And there are days where I really enjoy to be surrounded by people. And I think that's the beauty also of living in cities and yeah, all together. Yeah. And what is the most common mistake transit agencies make when they read this writer sentiment about Robotech? Do you have some thoughts about that? Yes, it will be to think of this mode as opposition and to think that every citizen or every person living in the city will have one mode and you will decide for one mode and be done with it. You know what I mean?
 **中文：** 不，不，这点很重要。我们又回到「看情况」了——你累的那天，不想见任何人、不想和任何人说话；也有些日子我真的很享受被人围绕着。我想这也正是城市生活的美妙之处，大家在一起。那么，公交机构在解读这些关于 Robotaxi 的舆论情绪时，最常犯什么错？你有什么想法？会的，就是把这个模式当成「对立面」，以为每个市民、每个城市居民只会用一种模式，你替他决定一种模式就完事了。你懂我意思吧？
-
 
 ## 公交机构的误区、借力技术与三种合作模式
 
@@ -239,7 +235,6 @@
 **EN:** also like you know timetables and they have what's the deviation from the timetable for example. If it's on demand of course it will be different metrics but there are plenty of metrics that that exists for public transit with KPIs, they don't need to be different. It will be really the operation time, other areas that is covered, the frequency of services in terms of when someone wants to book a ride, how long the person has to wait, or this normal customer experience type of metrics. And of course, the performance needs to be measured. I don't think the performance of autonomous vehicles, I don't think it should be public. In that very situation of a partnership,
 **中文：** ……时刻表，也有「偏离时刻表多少」之类的指标。如果是按需服务，指标当然不同，但公共交通现有的 KPI 指标很多，不必另起炉灶。真正要的是运营时长、覆盖的区域、服务频率——也就是当有人想约车时得等多久，这类常规客户体验指标。当然，性能也要衡量。但我认为自动驾驶车辆的性能表现不该公开。在合作的这种情境下……
 
-
 ## 路缘空间、停车与欧洲 SHOW 试点
 
 **SECTION_NOTE**
@@ -284,7 +279,6 @@
 **[38:16 – 38:56]**
 **EN:** And the challenges are elsewhere more into how are they deployed, which services are covered, do people have access to the vehicle, these are the type of questions I'm interested in. And we did cover all of these questions in the show project. So I think that was really an incredible project that people that participate there can be proud of. And you also described that trust differs a lot, so between countries. So Singapore trusts government, Europe is very big companies, the US trusts private firms. So this does probably also mean that cities need different deal structures per region. And for example, for Europe, it could be more trended,
 **中文：** 挑战在别处——更多在于它们怎么部署、覆盖了哪些服务、人们能否用上车，这些才是我感兴趣的问题。而这些我们在 SHOW 项目里都覆盖了。所以我认为那真是个了不起的项目，参与者可以引以为豪。你也描述过信任在国与国之间差异巨大：新加坡信任政府，欧洲（更信任大公司），美国信任私营公司。这大概也意味着城市需要按地区采用不同的合作结构。比如在欧洲，可能更偏向……
-
 
 ## 信任差异与十年后的健康出行结构
 

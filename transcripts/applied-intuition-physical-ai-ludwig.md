@@ -1,4 +1,3 @@
-
 ## Introduction to Peter Ludwig / 开场：Peter Ludwig 其人
 
 **SECTION_NOTE**
@@ -17,7 +16,6 @@
 **[00:45 – 01:01]**
 **EN:** Peter Ludwig is a co-founder of Applied Intuition where he leads the development of software powering the next generation of intelligent machines. Previously, he spent five years as an engineer at Google leading efforts on Google Maps and Android Automotive. And he also holds computer science degrees from University of Michigan. Peter, how are you doing today?
 **中文：** Peter Ludwig是Applied Intuition的联合创始人，他领导开发为下一代智能机器提供动力的软件。在此之前，他在谷歌工作了五年，担任工程师，负责谷歌地图和Android汽车方面的工作。他还拥有密歇根大学的计算机科学学位。彼得，你今天过得怎么样？
-
 
 ## How the Vision and Operations Have Evolved Since Inception / 十年演变：从工程工具到完整软件栈
 
@@ -60,7 +58,6 @@
 **EN:** one thing that I think we've really mastered is being able to stay on top of uh the latest technologies as they're being developed of course with our own research being at the forefront of many of those things and then incorporating those back into the core technology company of course has grown a lot as well. You know we're 1500 people today uh and
 **中文：** 我认为我们真正掌握的一件事是能够掌握最新的技术，因为它们正在开发中，当然我们自己的研究处于其中许多事情的最前沿，然后将这些技术纳入核心技术公司当然也增长了很多。你知道我们今天有1500人，呃，
 
-
 ## Applied Intuition's Global Footprint / 全球布局
 
 **SECTION_NOTE**
@@ -71,7 +68,6 @@
 **[03:47 – 04:07]**
 **EN:** uh with vast majority of that being engineering. So uh we've certainly expanded now and into many areas and and are are really having an impact all over the world. Yeah. What uh cities are your offices in or where you guys based? Yeah. So uh currently I'm taking this call out of our headquarters in Sunnyvale, California. Um but uh we have
 **中文：** 其中绝大多数是工程学。因此，我们现在当然已经扩展到许多领域，并且正在世界各地产生影响。是的。你们的办公室在哪些城市或你们在哪里？是的。所以，呃，目前我在我们位于加利福尼亚州桑尼维尔的总部接听这个电话。嗯，但我们有
-
 
 ## Peter's Background and the Idea Behind Applied Intuition / Peter 的背景与创业初衷
 
@@ -105,7 +101,6 @@
 **EN:** development style. Yeah. We knew how large that gap was and we felt that we could play a bridge and really help bring some of the the best new technologies uh let's say generally Silicon Valley style development out to the industrial sector. So nothing specifically do with Waymo but rather just uh the key thing was that it was it was clear to us back in 2017 that the
 **中文：** 开发风格。是的。我们知道差距有多大，我们觉得我们可以发挥桥梁作用，真正帮助将一些最好的新技术，比如说一般的硅谷风格的开发带到工业部门。因此，与Waymo没有特别的关系，但关键是我们在2017年很清楚，
 
-
 ## Applied Intuition's Mission / 公司使命
 
 **SECTION_NOTE**
@@ -129,7 +124,6 @@
 **[07:08 – 07:28]**
 **EN:** agriculture, uh a lot of work in defense. Uh really all all of these industries uh we have a major presence in at this point. Um and uh and then we we license our technology out to uh whoever wants to buy it uh in these in these industries. And we have different working models depending on the industry. Um but fundamentally we're we're just looking to be really an
 **中文：** 农业，呃，在防御方面做了很多工作。呃，实际上所有这些行业，呃，我们在这一点上都有很大的影响力。呃，呃，然后我们将我们的技术授权给在这些行业中想要购买这些技术的人。根据行业的不同，我们有不同的工作模式。但从根本上说，我们只是想成为真正的
-
 
 ## What Is Physical AI vs Digital AI / 什么是「物理 AI」：与数字 AI 的差别
 
@@ -160,7 +154,6 @@
 **EN:** working besides whatever vehicle type this is. Um there's always risk for bodily harm and uh and that means that the bar for the AI technologies is much much higher than a text response that's appearing on your screen. And so the way that we develop these systems and and take them to market, uh it's it's a a whole different set of approaches than a pure digital AI system where you're just
 **中文：** 除了任何类型的车辆外，还能正常工作。人身伤害的风险总是存在的，这意味着人工智能技术的门槛远远高于屏幕上显示的文本回复。因此，我们开发这些系统并将其推向市场的方式，呃，这是一套完全不同于纯数字 AI系统的方法，
 
-
 ## The HUMAIN Partnership / 与 HUMAIN 的合作
 
 **SECTION_NOTE**
@@ -185,7 +178,6 @@
 **[10:12 – 10:35]**
 **EN:** trucks uh by 2030. And uh and I think this is one of the largest physical AI deals in history. And uh I believe this will also be the world's largest autonomous uh trucking network. And really, you can think of this as a major proof point both of our technology and and also our vision to really bring this technology out into real production deployments. And of course, we're super
 **中文：** 卡车，到2030年。我认为这是历史上最大的物理AI交易之一。我相信这也将是世界上最大的自动驾驶卡车运输网络。实际上，您可以将此视为我们的技术和我们将这项技术真正应用于实际生产部署的愿景的主要证明。当然，我们超级
-
 
 ## The Trucking Vertical and Global Scaling / 卡车业务：形态与全球扩张
 
@@ -231,7 +223,6 @@
 **EN:** true operating system um that uh that runs on the computers uh that control the entire truck. So, not just the self-driving technology, but think about every single system and sensor and uh every aspect of of the of the engine or motors and and batteries, everything being controlled by the cooperating system and uh and then we we license this out uh again to manufacturers all
 **中文：** 真正的操作系统，呃，在控制整个卡车的计算机上运行。所以，不仅仅是自动驾驶技术，还要考虑每一个系统和传感器，以及发动机或电机和电池的每个方面，一切都由合作系统控制，然后我们再次向制造商授权
 
-
 ## Trucking Partnerships and Deployments / 卡车合作与落地：日本五十铃
 
 **SECTION_NOTE**
@@ -268,7 +259,6 @@
 **[15:58 – 16:18]**
 **EN:** will gradually be removed over time. Um but safety is the most important thing. So uh we want to make sure the system is super safe before taking that step. Got it. So there are so you guys have vehicles basically operating in Japan with a Isuzu and they have safety drivers in them right now. That's right. Exactly. And then over the next few years, those safety drivers
 **中文：** 将随着时间的推移逐渐移除。嗯，但安全是最重要的。因此，我们希望在采取这一步骤之前确保系统超级安全。知道了。所以你们有基本上在日本使用五十铃的车辆，他们现在有安全驾驶员。没错，完全正确。然后在接下来的几年里，这些安全驱动因素
-
 
 ## What It Takes to Remove the Safety Driver / 撤掉安全员需要什么
 
@@ -307,7 +297,6 @@
 **EN:** much anything can fail uh well anything can fail in the system and there will be a safe redundant backup that can take over uh and make sure that uh even in the worst case scenario that the the vehicle can can safely let's say pull over to the side of  the road or or do do whatever maneuver it needs to do just to uh to to be safe. also to not only for itself but for
 **中文：** 任何事情都可能失败，呃，系统中的任何事情都可能失败，并且会有一个安全的冗余备份，可以接管呃，并确保呃，即使在最坏的情况下，车辆可以安全地停在路边，或者做任何它需要做的事情来确保安全。不仅是为了自己，而且是为了
 
-
 ## Most Common Causes of Failure in AV Deployments / AV 落地最常见的失效原因
 
 **SECTION_NOTE**
@@ -336,7 +325,6 @@
 **[19:55 – 20:17]**
 **EN:** things the vehicle needs to be designed to handle and then handling each of those things safely. Um c certainly things where you have a let's say a pedestrian that shows up on the highway right those are very unexpected uh circumstances where the vehicle still needs to to behave appropriately and safely. Um, but I think that would be a a good example of a of an extreme edge
 **中文：** 车辆需要设计来处理，然后安全地处理这些东西。嗯，当然，如果您有一个行人出现在高速公路右侧，这些都是非常意想不到的情况，车辆仍然需要适当和安全地行驶。嗯，但我认为这将是一个极端边缘的一个很好的例子
-
 
 ## The Role of Simulation / 仿真在安全部署中的角色
 
@@ -378,7 +366,6 @@
 **[23:02 – 23:19]**
 **EN:** software. Simulation is also  for hardware. Um and so hardware in the loop simulation is uh is a is a critical part of this as well where you actually have the the real computers uh that are involved in the autonomous system executing those tests and and that's a core part of our strategy as well. Yeah. So you've talked a bit about
 **中文：** 软件。仿真也适用于硬件。呃，因此硬件在循环仿真中是呃也是其中的一个关键部分，您实际上拥有真正的计算机呃，它们参与了执行这些测试的自动驾驶系统，这也是我们战略的核心部分。是啊。所以你已经谈了一些关于
-
 
 ## How Much Tech Transfers Between Modalities / 形态迁移：卡车与 Robotaxi 之间能复用多少
 
@@ -428,7 +415,6 @@
 **EN:** cases and different simulations that that happen uh for different use cases and different verticals and uh I would say that that's sort of part of the the fine-tuning of the system and then um and then also there there's different aspects of safety cases right so the the redundancies that we have for a Level 4 system those are not present on a Level 2 system right
 **中文：** 在不同的用例和不同的垂直领域中发生的案例和不同的仿真，嗯，我会说这是系统微调的一部分，然后嗯，然后还有安全案例的不同方面，所以我们L4 系统的冗余并不存在于L2 系统上。
 
-
 ## Lessons from Nearly 10 Years of Operations / 近十年运营的经验教训
 
 **SECTION_NOTE**
@@ -466,7 +452,6 @@
 **EN:** have to be willing and ready to deal with whatever comes up because in the real world you it's you're not you're not living by the uh by the fun rules of just things on screens, right? Like anything can happen and you need to be you need to be ready for whatever can happen. Um and then and then just deploying this stuff is is challenging, right? And so uh there is a there is a
 **中文：** 必须愿意并准备好处理任何事情，因为在现实世界中，你并不是说你没有按照屏幕上有趣的规则生活，对吧？就像任何事情都可能发生一样，你需要为可能发生的任何事情做好准备。嗯，然后然后只是部署这些东西是具有挑战性的，对吧？所以，呃，有一个
 
-
 ## End-to-End AI and Commercialization / 端到端 AI 与商业化路径
 
 **SECTION_NOTE**
@@ -500,7 +485,6 @@
 **EN:** end-to-end systems the model is the easy part really I I mean that it's it's the easy part. Uh any company with with a little bit of money and time can train a decent model uh for for end to end but actually validating the model is safe and getting it to work in uh in a production vehicle that that is really hard. uh and there there's a thousand other problems that you have to solve
 **中文：** 端到端系统模型是简单的部分真的，我的意思是它是简单的部分。呃，任何有少量金钱和时间的公司都可以为端到端培训一个像样的模型，但实际上验证模型是安全的，并让它在生产车辆中工作，这真的很难。呃，还有一千个其他问题需要解决
 
-
 ## B2B/B2C Positioning and Partner Collaboration / 角色定位：技术供应商而非集成商
 
 **SECTION_NOTE**
@@ -532,7 +516,6 @@
 **[32:50 – 33:13]**
 **EN:** is as well integrated and is is showcased as as well as it possibly can be uh in in uh in vehicles. And so we we don't just throw things over the fence. We actually want to help them make the system work really well in their vehicles. And um and that's been I think really a key part of our success. Yeah. Well, so there's the sort of self-driving system piece. You mentioned
 **中文：** 集成得很好，展示得很好，也可能是在车辆中。所以我们不只是把东西扔在篱笆上。实际上，我们希望帮助他们使系统在车辆中运行良好。嗯，我认为这是我们成功的关键部分。是啊。嗯，所以有一种自动驾驶系统部件。你提到
-
 
 ## Future Plans and Peter's Outlook on the AVs / 未来展望：物理 AI 的拐点
 
@@ -566,7 +549,6 @@
 **EN:** frankly going to solve uh many of the unsolved uh aspects of physical AI and this is all going to play out uh over the next few years. We are very much pioneers uh in this area and we've done a lot of published research in this but this this full realization of what can you do with with very performant reinforcement learning uh and a closed-loop simulator and applying that concept
 **中文：** 坦率地说，将解决物理AI的许多未解决的方面，这一切都将在未来几年内发挥作用。我们在这个领域非常开拓，我们在这方面做了很多已发表的研究，但这完全实现了你可以用非常高性能的强化学习和闭环仿真器做什么，并应用这个概念
 
-
 ## Closed-Loop Simulation with Reinforcement Learning / 闭环仿真 + 强化学习
 
 **SECTION_NOTE**
@@ -595,7 +577,6 @@
 **[36:50 – 37:12]**
 **EN:** think solve many aspects of of movement and physics uh that are necessary to productionize systems and this is applicable across any physical domain. So cars, trucks, uh humanoids, defense systems, you name it. uh everything that we're seeing is that these techniques are are fully scalable and we're really well positioned to solve these problems.
 **中文：** 思考解决运动和物理学的许多方面，这是生产系统所必需的，这适用于任何物理领域。所以汽车，卡车，人形机器人，防御系统，你的名字。嗯，我们看到的一切都是这些技术是完全可扩展的，我们非常有能力解决这些问题。
-
 
 ## Conclusion and Final Thoughts / 结语
 

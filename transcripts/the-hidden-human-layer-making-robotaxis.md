@@ -34,7 +34,6 @@
 **EN:** fleet and we just met. Yeah, of course. So, Daniel, if if you're running a robotaxi fleet, uh your engineering team is is brilliant at building the brain of the car, but what we build is the central nervous system.
 **中文：** 舰队和我们刚刚认识。是的，当然。所以，丹尼尔，如果你经营着一支机器人出租车车队，呃，你的工程团队在建造汽车的大脑方面非常出色，但我们建造的是中枢神经系统。
 
-
 ## TaskUs in the AV Ecosystem: From Data Annotation to Operations Coordination · AV生态中的TaskU：从数据标注到操作协调
 
 **[01:49 – 02:02]**
@@ -73,7 +72,6 @@
 **EN:** towards zero? Yeah. So I think building towards absolute zero takes a lot of time but also takes a lot of testing and that's really where we come into it because the real world has an infinite amount of longtails. Even if your driver
 **中文：** 趋向于零？是的。因此，我认为实现绝对零需要大量时间，但也需要大量测试，这正是我们真正要做的，因为现实世界有无限量的长尾。即使你的司机
 
-
 ## Why Autonomous Vehicles Still Need Human Support · 为什么自动驾驶汽车仍然需要人力支持
 
 **[03:35 – 03:49]**
@@ -91,7 +89,6 @@
 **[04:13 – 04:24]**
 **EN:** to them so that they can be able to continue to evolve what they've built from a foundational model and maybe staying on the cut theme. So one important metric is also cost per mile and for an AV operator. So where
 **中文：** 以便他们能够继续发展他们从基础模型构建的内容，并可能保持剪辑主题。因此，对于 AV 运营商来说，一个重要的指标也是每英里成本。那么在哪里
-
 
 ## Cost per Mile and the Right Operator-to-Vehicle Ratio · 每英里成本和正确的运营商与车辆比率
 
@@ -114,7 +111,6 @@
 **[05:20 – 05:30]**
 **EN:** strip out a lot of the overhead from a facilities management piece, but we handle everything with your recruitment, your specialized training, as well as shrinking that cost per mile up to 30 to 50%.
 **中文：** 消除设施管理方面的大量管理费用，但我们会处理您的招聘、专业培训等所有事宜，并将每英里的成本降低高达 30% 至 50%。
-
 
 ## When AV Companies Should Bring in Operational Support · AV 公司何时应引入运营支持
 
@@ -142,7 +138,6 @@
 **EN:** where the best operators are currently looking at is understanding how and being prepared for a failure versus thinking that it'll never happen. And maybe now let's open also a bit to toolbox. So from what I can see and also
 **中文：** 最好的运营商目前关注的是了解如何发生故障并为故障做好准备，而不是认为它永远不会发生。也许现在让我们也打开一点工具箱。所以从我所看到的以及
 
-
 ## Data Annotation and Training for Complex Edge Cases · 复杂边缘情况的数据注释和训练
 
 **[06:44 – 06:57]**
@@ -164,7 +159,6 @@
 **[07:38 – 07:51]**
 **EN:** onto tonight and be better for tomorrow. It's far less about volume and now much more about highfidelity expert level labeling that's coming into play. And remote assistance and teleoperation is I would say where the real time work
 **中文：** 今晚，为了明天会更好。它不再是数量的问题，而是更多关于正在发挥作用的高保真专家级标签。我想说远程协助和远程操作是实时工作的地方
-
 
 ## Remote Assistance Explained: How the Command Center Works · 远程协助解释：指挥中心如何工作
 
@@ -191,7 +185,6 @@
 **[08:51 – 09:02]**
 **EN:** quietly being driven by people in a room somewhere in the world. So what does the public and even some insiders maybe get wrong about that? Yeah, I would say that there's there needs to be a clear distinction around it. So remote
 **中文：** 静静地被世界上某个地方的一个房间里的人们驾驶着。那么公众甚至一些内部人士对此可能有什么误解呢？是的，我想说，需要有一个明确的区别。如此遥远
-
 
 ## Remote Driving vs. Remote Assistance · 远程驾驶与远程协助
 
@@ -226,7 +219,6 @@
 **[10:28 – 10:41]**
 **EN:** remote driving even though remote driving is not usually done by AV companies but what latency is generally acceptable so between those two and maybe also what changes in how you build your operation once you cross that
 **中文：** 远程驾驶，尽管远程驾驶通常不是由自动驾驶公司完成的，但是这两者之间的延迟通常是可以接受的，也许一旦跨越这个延迟，你的运营方式也会发生什么变化
-
 
 ## Latency, Safety, and Commercial Operator Ratios · 延迟、安全性和商业运营商比率
 
@@ -278,7 +270,6 @@
 **EN:** it's hard to imagine how you can can do that. So is this also kind of a progression from an employee perspective. So if you are a new employee, you maybe start with 1 to5 and then only if you gain experience and you
 **中文：** 很难想象你怎么能做到这一点。从员工的角度来看，这也是一种进步。因此，如果您是新员工，您可能会从 1 到 5 开始，然后只有当您获得经验并且您
 
-
 ## Training and Qualification for Remote Assistance Teams · 远程协助团队的培训和资格
 
 **[13:14 – 13:24]**
@@ -305,7 +296,6 @@
 **EN:** build and run these facilities then yourself or are they customer owned? Can you walk us through that? Yeah, I I would say that on on a more than often basis, the request is to work with our customers and their sites. And
 **中文：** 然后您自己建造和运行这些设施还是客户拥有？你能引导我们了解一下吗？是的，我想说，通常情况下，我们的要求是与我们的客户及其网站合作。和
 
-
 ## Own Sites or Customer-Side Operations? · 自有站点还是客户方运营？
 
 **[14:23 – 14:35]**
@@ -327,7 +317,6 @@
 **[15:11 – 15:24]**
 **EN:** driving down the road and they're coming up to an intersection and within that intersection, there's a fire hydrant that is currently just spewing water out the side. At that point, the vehicle's path says it should be going forward,
 **中文：** 沿着道路行驶，他们来到一个十字路口，在那个十字路口内，有一个消防栓，目前正在从侧面喷水。那时，车辆的路径表明它应该向前行驶，
-
 
 ## Edge Cases and Emergency Response on the Road · 道路上的边缘情况和紧急响应
 
@@ -383,7 +372,6 @@
 **EN:** Yes, seems like a really structured process. So, really good to hear. And you also do training and proficiency, so learning as a service model. So, how much of your value is now also teaching the client's own teams rather than doing
 **中文：** 是的，这似乎是一个非常结构化的过程。所以，很高兴听到。而且你还进行培训和熟练程度的培训，因此将学习作为一种服务模式。那么，现在你的价值有多少还在于教授客户自己的团队而不是做事
 
-
 ## Training, Compliance, and "Learning as a Service" · 培训、合规性和“学习即服务”
 
 **[18:01 – 18:12]**
@@ -413,7 +401,6 @@
 **[19:12 – 19:25]**
 **EN:** as well as the size of the team, the focus, the scope of work. But really, what we want to build into is more of a per mile or per task. That removes a lot of the additional overhead. It puts the accountability on us from a utilization
 **中文：** 以及团队的规模、重点、工作范围。但实际上，我们想要构建的更多的是每英里或每项任务。这消除了很多额外的开销。它让我们对使用负有责任
-
 
 ## Business Models, Customers, and the Path to Commercialization · 商业模式、客户和商业化之路
 
@@ -457,7 +444,6 @@
 **EN:** Makes sense. And maybe now let's get to the bigger picture. you sit as we we just heard underneath many fleet at once. So maybe you see also pattern that no singing operator see. So from your perspective what is the real bottleneck
 **中文：** 有道理。也许现在让我们了解更大的情况。你坐在我们刚才听到的声音下面有很多舰队。所以也许您还看到了歌唱操作员没有看到的模式。那么从你的角度来看，真正的瓶颈是什么
 
-
 ## The Biggest Challenges in Scaling Autonomous Mobility · 扩展自主移动性的最大挑战
 
 **[21:30 – 21:43]**
@@ -491,7 +477,6 @@
 **[22:59 – 23:13]**
 **EN:** Yeah. So out of out of our total employee base for the company, we have about 2,700 people that are just dedicated to AV operational support for our current clients. Um that is rapidly growing month over month. But where that
 **中文：** 是的。因此，在公司员工总数中，我们约有 2,700 名员工致力于为当前客户提供 AV 运营支持。嗯，这个数字逐月快速增长。但那在哪里
-
 
 ## Global Teams, Quality, and Resilience in AV Operations · AV 运营中的全球团队、质量和弹性
 
@@ -599,7 +584,6 @@
 **EN:** that I love to dig into because Europe is finally moving on ABS and you also have started to show up here. So maybe let's go deep on the European plan from Taska. So Europe is emerging later than the US and China maybe. How real is the
 **中文：** 我喜欢深入研究这个问题，因为欧洲终于开始转向 ABS，而你们也开始出现在这里。那么也许让我们深入探讨塔斯卡的欧洲计划。因此，欧洲的崛起可能晚于美国和中国。有多真实
 
-
 ## TaskUs' Europe Strategy and Market Entry · TaskUs 的欧洲战略和市场进入
 
 **[28:39 – 28:54]**
@@ -661,7 +645,6 @@
 **[31:34 – 31:47]**
 **EN:** I would say that you have to respect the localization requirements while also capitalizing on the regulatory commonalities. So where is an ability to have similar rules and regulations in place it it makes it a lot easier to
 **中文：** 我想说的是，您必须尊重本地化要求，同时也要利用监管的共性。那么，哪里有能力制定类似的规则和规定，这样就更容易
-
 
 ## Localization, Regulation, and Data Privacy in Europe · 欧洲的本地化、监管和数据隐私
 
@@ -729,7 +712,6 @@
 **EN:** frequency hours are having everything taken care of from a vehicle readiness standpoint. That's where we can come in and shine and really be able to even push our current model of what we've been doing even further.
 **中文：** 从车辆准备状态的角度来看，频率时间已经处理好一切。这就是我们可以发挥作用并真正能够进一步推动我们目前正在做的事情的模式。
 
-
 ## The Future of Human-in-the-Loop and Robotics · 人在环和机器人技术的未来
 
 **[35:09 – 35:22]**
@@ -795,7 +777,6 @@
 **[38:26 – 38:39]**
 **EN:** do behind the curtains so that robotaxi fleets or in general autonomous fleets can drive on the roads. So Nick, this was a very insightful conversation and I'm so happy to have you on today. Thanks for your time.
 **中文：** 在幕后进行，以便机器人出租车车队或一般自动驾驶车队可以在道路上行驶。尼克，这是一次非常有见地的谈话，我很高兴今天有你参加。感谢您抽出时间。
-
 
 ## Closing · 闭幕式
 

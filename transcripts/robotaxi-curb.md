@@ -1,4 +1,3 @@
-
 ## Safer and more congested at the same time
 
 **[00:02 – 00:29]**
@@ -13,7 +12,6 @@
 **EN:** going to inhibit scale. Welcome to Autonomy Insiders. I'm your host Daniel and everyone in this industry debates sensors, foundation models or remote assistance ratios and almost nobody debates. The last 10 meters, where does a robotaxi actually stop? Who decides and what happens when thousands of them want the same curb at 8am?
 **中文：** 去抑制规模。欢迎来到 Autonomy Insider。我是主持人丹尼尔，这个行业的每个人都在争论传感器、基础模型或远程协助比率，但几乎没有人争论。最后10米，机器人出租车到底停在哪里？当成千上万的人想要早上 8 点同样的路边时，谁来决定，会发生什么？
 
-
 ## Nobody is debating the last ten meters
 
 **[01:14 – 01:38]**
@@ -23,7 +21,6 @@
 **[01:38 – 01:55]**
 **EN:** and a member of the World Economic Forum Global Future Council on Autonomous Systems. So Bern, I'm so happy to have you on the show today. Thank you. I'm thrilled for this conversation as well. And thank you very much for inviting me to this. So maybe let's start directly with your quote claim.
 **中文：** 以及世界经济论坛全球未来自治系统理事会成员。伯尔尼，我很高兴您今天参加节目。谢谢。我也为这次谈话感到兴奋。非常感谢您邀请我参加这次活动。因此，也许让我们直接从您的报价声明开始。
-
 
 ## The claim: the Achilles heel is not the AI
 
@@ -51,7 +48,6 @@
 **EN:** from the industry perspective itself. And it can't do that unless it gets this problem of the what we call PUDO orchestration or pickup and drop off orchestration. And the skeptic would maybe say Waymo does hundreds of thousands of rides per week, and people get picked up just fine. So why isn't this a solved problem, or at least a problem to solve itself with scale?
 **中文：** 从行业本身的角度来看。除非它遇到了我们所说的 PUDO 编排或拾取和放下编排的问题，否则它无法做到这一点。持怀疑态度的人可能会说，Waymo 每周有数十万次乘车服务，而且人们都很好地接载了他们。那么为什么这不是一个已解决的问题，或者至少是一个可以大规模解决的问题呢？
 
-
 ## But Waymo does hundreds of thousands of rides a week
 
 **[03:51 – 04:19]**
@@ -66,7 +62,6 @@
 **EN:** if only 5% of those cause a problem, congestion problems and so on, it's well over a million annual opportunities for problems that will appear in the news or that will appear on social media and so on. So it's a lot of problems. Fundamentally, as you double the fleet, you more than double those conflict opportunities. And it gets worse with scale, it doesn't solve itself with scale.
 **中文：** 如果其中只有 5% 造成拥堵问题等问题，那么每年就有超过一百万个机会出现在新闻或社交媒体等上。所以问题很多。从根本上说，当你的机队数量增加一倍时，冲突的机会就会增加一倍以上。随着规模的扩大，情况会变得更糟，但它并不能随着规模的扩大而自行解决。
 
-
 ## Why AI cannot replicate human improvisation at the curb
 
 **[05:11 – 05:39]**
@@ -80,7 +75,6 @@
 **[06:04 – 06:25]**
 **EN:** as well. So we're not going to solve that with just AI. I'm not saying we can't make AI better, but we're not going to solve it with AI because of the human machine issue, which is not going to be AI'd away. That's permanent social factor. Is curb underrated because it's genuinely hard or because it's unglamorous because no
 **中文：** 以及。所以我们不会仅仅用人工智能来解决这个问题。我并不是说我们不能让人工智能变得更好，但我们不会用人工智能来解决它​​，因为人机问题不会被人工智能消除。这是永久性的社会因素。遏制被低估是因为它真的很难，还是因为它没有魅力？
-
 
 ## Hard problem, or just an unglamorous one
 
@@ -108,7 +102,6 @@
 **EN:** lines are painted or where the stop sign is placed. curb infrastructure is traffic infrastructure. So I'm talking about the same level of technology as our current traffic systems and traffic marking and traffic lights and so forth. Very unglamorous, for sure. Yeah.
 **中文：** 画线或放置停车标志的地方。路边基础设施就是交通基础设施。所以我说的是与我们当前的交通系统、交通标记和交通信号灯等相同水平的技术。当然，非常乏味。是的。
 
-
 ## What actually goes wrong at the curb today
 
 **[08:16 – 08:38]**
@@ -135,7 +128,6 @@
 **EN:** So that's pretty important. And today's incidents are anecdotes like blocked bike lanes, confused clusters of vehicles. At what fleet density does this flip from an annoyance to, let's say, a systemic problem? So do you have a number or threshold in mind?
 **中文：** 所以这非常重要。今天发生的事件都是轶事，比如自行车道被堵塞、车辆成群混乱。在机队密度达到什么程度时，这种情况会从烦恼转变为系统性问题？那么您心中有一个数字或阈值吗？
 
-
 ## When annoyance becomes a systemic problem
 
 **[10:17 – 10:35]**
@@ -149,7 +141,6 @@
 **[10:55 – 11:10]**
 **EN:** When I spoke earlier about this being unstructured, we need to structure that so that we don't run into these local problems. It's not congestion everywhere. It's just hundreds and hundreds of small local congestions, which then spreads everywhere. If we look at the curbs,
 **中文：** 当我之前谈到这是非结构化的时，我们需要对其进行结构化，这样我们就不会遇到这些局部问题。并不是到处都拥堵。这只是成百上千个小的局部拥堵，然后蔓延到各处。如果我们看看路边的限制，
-
 
 ## Vans, buses, bikes: new problem or exposed problem
 
@@ -173,7 +164,6 @@
 **EN:** They do double park, but they double park less often. So that is an important difference. And you also touched already a bit on the accessibility dimension that most people skip. So for example, wheelchair users, you mentioned, or elderly persons, someone with luggage in the rain, maybe as well.
 **中文：** 他们确实并排停车，但并排停车的次数较少。所以这是一个重要的区别。您还触及了大多数人跳过的可访问性维度。例如，您提到的轮椅使用者，或者老年人，在雨中携带行李的人，也许也是如此。
 
-
 ## Accessibility, and why it is also a commercial issue
 
 **[12:55 – 13:14]**
@@ -187,7 +177,6 @@
 **[13:38 – 14:05]**
 **EN:** But there's also an important issue, and this is from the robotaxi perspective. These failures, they generate dissatisfied riders. Sometimes it may cause, I don't know if this has happened yet, but it may cause a refund, or it will cause lost customers who don't want to deal with some of these issues I've just described, and also the accessibility issues and so forth. So all of this is going to have a negative impact commercially as well.
 **中文：** 但还有一个重要的问题，这是从机器人出租车的角度来看的。这些失败引起了乘客的不满。有时它可能会导致，我不知道这种情况是否已经发生，但它可能会导致退款，或者会导致客户流失，他们不想处理我刚才描述的一些问题，以及可访问性问题等等。因此，所有这一切也会对商业产生负面影响。
-
 
 ## Public space for private fleets: reservation is not ownership
 
@@ -206,7 +195,6 @@
 **[15:15 – 15:36]**
 **EN:** That's monetized because we pay for the bus. All of these instances, airport bus stops and what we're talking about for robota, it's all governing public space and that's critical. You're not again back to the scale issue. You're not going to scale without that governance. And multiple operators will also run fleets in the same city, probably.
 **中文：** 这是货币化的，因为我们支付公交车费。所有这些实例，机场巴士站以及我们所谈论的机器人，都在管理公共空间，这至关重要。你不会再回到规模问题了。如果没有这种治理，你就无法扩展。多个运营商也可能会在同一个城市运营车队。
-
 
 ## Three fleets, one stadium, no coordination layer
 
@@ -230,7 +218,6 @@
 **EN:** communicates with the runway and not with the other airline. So it's again, the analogy still holds. And you didn't just write papers about this. You also started a company. So let's talk about Puducity and also what orchestration actually means. So give me the mechanics.
 **中文：** 与跑道通信，而不是与其他航空公司通信。如此看来，这个类比仍然成立。你不只是写了这方面的论文。你还创办了一家公司。那么让我们来谈谈 Puducity 以及编排的实际含义。所以请给我机械原理。
 
-
 ## Inside Pudocity: how the Curb Reserver works
 
 **[17:14 – 17:33]**
@@ -252,7 +239,6 @@
 **[18:26 – 18:42]**
 **EN:** And that's basically all that's happening. It's kind of, it's just a reservation system, like a dating system between a car and a space. And you also already call it orchestration as a service. And that also implies that it's a neutral layer between operators and cities, as you just talked about.
 **中文：** 这基本上就是所发生的一切。它只是一个预订系统，就像汽车和空间之间的约会系统。您也已经将其称为编排即服务。正如您刚才所说，这也意味着它是运营商和城市之间的中立层。
-
 
 ## Why the orchestration layer has to be independent
 
@@ -280,7 +266,6 @@
 **EN:** Very important distinction. And I think another hard question that every startup faces is also who pays you. So is it then the operator, the city, the passengers in your example? We're a municipal traffic management system.
 **中文：** 非常重要的区别。我认为每个初创公司面临的另一个难题是谁付钱给你。那么在你的例子中是运营商、城市、乘客吗？我们是市政交通管理系统。
 
-
 ## Who actually pays for it
 
 **[20:09 – 20:25]**
@@ -298,7 +283,6 @@
 **[20:54 – 21:06]**
 **EN:** the passengers are paying for it. But we don't require monetization, only the city does that. So we do the orchestration. If the city monetizes that, then eventually the passenger pays for it.
 **中文：** 乘客正在为此付出代价。但我们不要求货币化，只有城市这样做。所以我们进行编排。如果城市将其货币化，那么最终乘客将为此付费。
-
 
 ## Beyond robotaxis: goods, charging, staging, personal AVs
 
@@ -338,7 +322,6 @@
 **EN:** and waiting, but we haven't yet. We just don't pick up and drop off. So goods or passengers right now. Super interesting. And cities are also notoriously slow customers and AV operators are notoriously closed ecosystem.
 **中文：** 等待，但我们还没有。我们只是不接送。所以现在是货物或乘客。超级有趣。城市也是出了名的缓慢客户，而自动驾驶运营商也是出了名的封闭生态系统。
 
-
 ## Selling to cities vs. operators, and the biggest surprise
 
 **[23:19 – 23:31]**
@@ -373,7 +356,6 @@
 **EN:** And that's been the biggest surprise. And what do you think is Puducities mode? So if this works, what stops a Google or a curb data incumbent like a parking payments company from copying it? Well, there's patents and there's standards compliance. Of course, standards compliance is not a steep mode
 **中文：** 这是最大的惊喜。您认为 Puducities 模式是什么？那么，如果这可行，那么什么可以阻止谷歌或停车支付公司等路边数据提供商复制它呢？嗯，有专利，也有标准合规性。当然，符合标准并不是一个陡峭的模式
 
-
 ## The moat: patents, standards, network effects
 
 **[25:32 – 25:50]**
@@ -395,7 +377,6 @@
 **[26:36 – 26:49]**
 **EN:** So it's an optimization mode, a patent mode and the network effect mode. Those are the biggest. And Puducity is built on standards, as you mentioned, that you personally help draft. So this may be also an unusual position.
 **中文：** 所以这是一种优化模式、专利模式和网络效应模式。这些是最大的。正如您提到的，Pucity 是建立在您亲自帮助起草的标准之上的。所以这可能也是一个不寻常的位置。
-
 
 ## ISO 4448 and ISO 25614 without the jargon
 
@@ -439,7 +420,6 @@
 **EN:** is an area of study called human factors engineering. And that is very important for understanding how fleets of all of these robots can operate in cities. That's where all my work comes from or all my interest comes from that perspective. And I think you can see that in the standards of work.
 **中文：** 是一个称为人为因素工程的研究领域。这对于了解所有这些机器人车队如何在城市中运行非常重要。这就是我所有工作的来源，或者我所有的兴趣都来自这个角度。我认为你可以在工作标准中看到这一点。
 
-
 ## Why standards, not lobbying, are the leverage point
 
 **[29:24 – 29:42]**
@@ -461,7 +441,6 @@
 **[30:22 – 30:36]**
 **EN:** They're not huge differences, but they're shortcomings and differences between them. And that's all because there's no standards in place at the time that they wrote those standards. So that's why I think they're important. And some might play devil's advocate
 **中文：** 它们并不是巨大的差异，而是它们之间的缺点和差异。这都是因为他们编写这些标准时还没有适当的标准。这就是为什么我认为它们很重要。有些人可能会唱反调
-
 
 ## Do standards freeze immature technology too early
 
@@ -488,7 +467,6 @@
 **[31:51 – 32:08]**
 **EN:** more than 50 or 70 robot taxis, these problems that we're looking to solve already. So we're late, not early in that regard. And you also sit on the World Economic Forum Global Future Council on Autonomous Systems. So can you tell a bit about what is that body
 **中文：** 超过 50 或 70 辆机器人出租车，这些问题我们已经在寻求解决。所以我们在这方面迟到了，而不是早了。您也是世界经济论坛全球未来自治系统理事会的成员。那么你能告诉我一下那个身体是什么吗
-
 
 ## Inside the WEF Global Future Council on Autonomous Systems
 
@@ -532,7 +510,6 @@
 **EN:** Yeah, I think so. And most of the deployment stories today are more American or Chinese. This show here is European focused as well. European cities are denser, more transit oriented, probably also more regulation friendly than US cities.
 **中文：** 是的，我想是的。今天的大多数部署故事更多是美国或中国的。这里的展览也以欧洲为重点。欧洲城市比美国城市更密集、更以交通为导向，而且可能也更有利于监管。
 
-
 ## Is the curb problem worse in Barcelona than in Phoenix
 
 **[34:29 – 34:47]**
@@ -554,7 +531,6 @@
 **[35:37 – 35:52]**
 **EN:** before they get past a small fleet, but we'll see. I hope so. I think you hope so. Absolutely, and here in Europe, 18 EU transfer minister signed joint declaration on cross-border A-B testing,
 **中文：** 在他们通过一支小舰队之前，但我们拭目以待。我希望如此。我想你希望如此。绝对的，在欧洲这里，18位欧盟转移部长签署了跨境A-B测试联合声明，
-
 
 ## The one clause every transport minister should write into permits
 
@@ -614,7 +590,6 @@
 **EN:** and their safety and their loss of parking revenue, which is important for many cities as well. And all these curbs also probably generate a lot of data, so demand patterns, dwell times, movement of people, so who should, in your opinion, own this PUDO data? Oh, 100% of the cities own it.
 **中文：** 他们的安全以及停车收入的损失，这对许多城市也很重要。所有这些限制也可能会产生大量数据，例如需求模式、停留时间、人员流动，那么您认为谁应该拥有这些 PUDO 数据？哦，100%的城市都拥有它。
 
-
 ## Who should own the curb data
 
 **[39:15 – 39:30]**
@@ -628,7 +603,6 @@
 **[39:48 – 40:03]**
 **EN:** so it's not available from our system, but the size of the vehicle and the time it was used and the place it was used, that's available. And that belongs to the city, all of it. Let's close by looking forward and maybe also get some of your lease consensus takes.
 **中文：** 所以我们的系统无法提供这些信息，但车辆的大小、使用时间和使用地点是可用的。这一切都属于这座城市。让我们展望未来，或许还能得到一些租赁共识。
-
 
 ## The AV belief Bern says is simply wrong
 
@@ -655,7 +629,6 @@
 **[41:32 – 41:42]**
 **EN:** is part of one chapter is about what we've been talking about here. And ungoverned, this is just gonna create more congestion, not less. You can already see it. You already see it.
 **中文：** 是一章的一部分，内容是关于我们在这里讨论的内容。如果不加治理，这只会造成更多的拥堵，而不是更少。你已经可以看到它了。你已经看到了。
-
 
 ## Next steps for operators, cities and investors
 
@@ -690,7 +663,6 @@
 **[43:33 – 43:51]**
 **EN:** were the people that sold the picks and shovels. This is the same story. So everyone's investing in the automated vehicle and no one has considered the operations layer that's actually gonna make a difference. Did a really, really concrete calls to actions
 **中文：** 是卖镐和铲子的人。这是同一个故事。因此，每个人都在投资自动驾驶汽车，但没有人考虑过真正会产生影响的运营层。做了非常非常具体的行动呼吁
-
 
 ## Closing thoughts
 

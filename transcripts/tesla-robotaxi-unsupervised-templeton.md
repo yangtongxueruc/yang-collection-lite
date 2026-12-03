@@ -1,5 +1,11 @@
 ## 开场：一个词，三种含义
 
+**SECTION_NOTE**
+- 冷开场立论：最大的里程碑不是「车里没人」，而是「不再需要人全职盯着」
+- 嘉宾 Brad Templeton：2007 年起写自动驾驶，2010 年起任 Google 自驾团队（→Waymo）顾问
+- 主持人 Daniel Abreu Marques（Autonomy Insiders / The AV Market Strategist）
+**END_SECTION_NOTE**
+
 **[00:00 – 00:47]**
 **EN:** Welcome to Autonomy Insider, the show where global industry leaders in autonomous driving impact their real world insights. I think the biggest milestone of all, not the only milestone, but the biggest one of all is no longer needing a human to watch you full time. But the most visible milestone is taking the person out. But every company, any sane human being, frankly, when they take that person out, they don't say, okay, car, goodbye, go out and drive around, I hope you come back. No, they don't do that. They watch it. They watch it remotely over the data networks, and so everyone says, well, is there any regulation in this space? If they do something bad, yeah, the death penalty.
 **中文：** 欢迎来到 Autonomy Insider——一档让全球自动驾驶领域的行业领袖分享一线洞察的节目。我认为最大的里程碑——不是唯一的里程碑，但它是最大的那个——是不再需要有人全职盯着车。而最显眼的里程碑，是把人从车里拿掉。可每一家公司、任何一个理性的人，在把人拿掉的时候都不会说：好，车，再见，你自己出去转一圈，希望你能回来。不会的。他们会盯着它——通过数据网络远程盯着它。所以大家都会问：这个领域到底有没有监管？如果它做了坏事呢？有啊，死刑。
@@ -13,6 +19,12 @@
 **中文：** 今天的嘉宾认为，这个词承担了太多它不该承担的重量——不是因为特斯拉做错了什么，而是因为每一家严肃的 Robotaxi 公司在这个阶段都做过一模一样的事。问题从来不在于车里有没有人，而在于是否有人在某个地方看着。Brad Templeton 从 2007 年起写自动驾驶，比这个行业里大多数公司存在的时间都长。他 1989 年创办 ClariNet，2000 到 2010 年任电子前哨基金会（EFF）主席，是奇点大学计算学的创始主席；从 2010 年起，他为 Google 自动驾驶汽车团队提供战略……
 
 ## 一、从 DARPA 挑战赛到 Google 自驾团队
+
+**SECTION_NOTE**
+- 2007 年 DARPA 挑战赛把「科幻概念」变成「可能有原型」
+- 他关心的是「如果成真」背后的数字规模，由此入行
+- 自我定位：技术拥护者 + 企业宣称的怀疑论者（「我希望人们说真话」）
+**END_SECTION_NOTE**
 
 **[02:09 – 02:47]**
 **EN:** and technology, the project that became Waymo. And he holds 21 patents in self-driving cars and telephony. And today he writes about the industry for Forbes and consults for automakers and investors. So Brad knows how these companies run operations from the inside and he has spent decades as a professional skeptic of corporate claims. So Brett, welcome to the show. So happy to have you on today. Thanks. I, well, everyone should be a skeptic of claims. I am generally a booster of the technology. I would like actually everyone to succeed and you know, get this technology out on the roads, get it changing the world, get it saving lives. But I want it to be done well and I want people to tell the truth.
@@ -36,6 +48,12 @@
 
 ## 二、为什么「停止远程监督」没有新闻稿
 
+**SECTION_NOTE**
+- Waymo / Zoox / Aurora 高管私下确认已停止全时远程监督，但无人发新闻稿
+- 「停止盯车」等于承认「之前一直在盯」，所以退出是静默的
+- 特斯拉语汇史：连续十年「明年就完全自驾」；加州要求披露接管率，回应是「我们没在测试自动驾驶」
+**END_SECTION_NOTE**
+
 **[05:09 – 05:49]**
 **EN:** And you wrote recently a piece about Tesla and the topic of remote supervision, which I really liked and I want to talk about today. And also in that piece in Forbes, you wrote that executives from, for example, Waymo, Zooks and Aurora confirmed to you directly that they stopped full-time remote supervision. None of them put that really in a press release. So why do they tell you and what does it say about how this industry is communicating? Yeah, well, every company is guilty of trying to look a little better than they are, a little more autonomous. I understand their motive because, of course, the public is quite skeptical of this technology. And so, and investors are skeptical of the technology.
 **中文：** 你最近写了一篇关于特斯拉和远程监督的文章，我很喜欢，今天就想聊它。在那篇 Forbes 文章里你写到，Waymo、Zoox 和 Aurora 的高管都直接向你确认，他们已经停止了全职远程监督。但没有一家把这件事真正放进新闻稿。他们为什么愿意告诉你？这说明这个行业是怎么沟通的？
@@ -54,6 +72,12 @@
 
 ## 三、真正的里程碑，与安全论证的诞生
 
+**SECTION_NOTE**
+- 每车时都付一小时人力，就永远不是那个能规模化的东西
+- 把人拿掉后先远程盯：不是省钱问题，是「要不要继续」的判断问题
+- 安全论证 = 数百万英里真实数据 + 遥测 + 一场类似火箭发射的 go/no-go 会
+**END_SECTION_NOTE**
+
 **[07:34 – 08:07]**
 **EN:** not being in the car. Now, when you're trying to build this vehicle and your goal, of course, is to have the human being not be involved full-time, because that's the only thing that would scale, right? Obviously, if you have to have a full hour of human labor for every hour of the car moves, it's not unuseful to do that, but it's not the brass ring. It's not that thing that finally can scale and where human labor is not involved. Human labor is still involved. We've got people who occasionally assist the cars. You've got people who plug in the cars and clean them and all those things, but not human labor all the time. And that's
 **中文：** ——「车里有没有人」。当你在造这辆车时，目标当然是让人不再全职参与，因为那是唯一能规模化的方式。如果你每让车跑一小时就要付一小时人力，那也不是没用，但不是那个金戒指，不是那个终于能规模化、人力不再参与的东西。人力当然还在参与：有人偶尔协助车辆，有人插枪充电、清洁，各种杂事，只是不再全时。那才是……
@@ -67,6 +91,12 @@
 **中文：** ——大量数据：好，现在车里真的没人了，是真实场景、非常接近真实场景，而盯着的人最好什么都不用做——这就是目标，直到你能判断不再需要他们。于是他们最终积累了海量数据，通常是数百万英里，然后构建安全论证（safety case）。接着有一场会议：向律师、向董事会、向高管、向安全工程师、向所有人汇报。就像一次火箭发射——马斯克对这个略知一二——每个人都要回答：你同意发射吗？
 
 ## 四、这个行业的监管就是「死刑」
+
+**SECTION_NOTE**
+- Cruise 拖行行人、Uber ATG 撞死行人，两起事故直接终结两家公司
+- 「做错一件大事 = 公司死亡」本身就是最强监管
+- 马斯克把特斯拉押在自动驾驶与 Optimus 上，因此更不敢冒这个风险
+**END_SECTION_NOTE**
 
 **[09:19 – 10:01]**
 **EN:** go, go, go, go, go. And finally, they decide, okay, we can do it. We can wave goodbye to it and hope it comes back. But that happens after they've done that for a while. But you obviously want to do that, so you do this for enough time to be sure you're safe. Now, as Elon Musk has said, and everyone else would agree, that you are under a lot of pressure to do this well. And everyone knows the story of two companies, Cruise, a unit of General Motors, and Uber ATG, the original self-driving project from Uber back in the prior decade, not the efforts that Uber has now. And both of those companies had serious incidents with pedestrians. In the case of Uber, they killed a pedestrian.
@@ -85,6 +115,12 @@
 **中文：** 他们造了带远程方向盘的操控台。但主要来说，他们的角色是当那只人眼：看着情况说「哦，这看起来变危险了」，然后按下急停按钮。通常就是这样。但你不会为「停止盯车」的那天大张旗鼓，因为看起来激动人心的部分是更早那一段。事实上，正如你提到的，我得去缠着这些人问：你们已经跑出去几个月了，现在还有人在全时盯着车吗？他们一开始不回答，最后说：没有了。
 
 ## 五、三层远程人力：监督、协助、驾驶
+
+**SECTION_NOTE**
+- 三层：远程监督（全时盯＋急停）/ 远程协助（事件触发）/ 远程驾驶（真接管）
+- 特斯拉有远程方向盘操控台，参议院作证称不用于 10 mph 以上
+- 真话分级：宣誓作证 > 财报电话会 > 新闻稿 > 推特预测
+**END_SECTION_NOTE**
 
 **[11:46 – 12:26]**
 **EN:** Now, actually, in one case, I wrote something where I assumed that Zoox, which is not in Europe yet, but there are a number of cities in the United States, that Zoox was still watching, and the CTO of Zoox, who I've known since the beginning, came in and said, no, no, no, we actually, we did announce that. And so I didn't catch that announcement when they did it, because they didn't make a a big deal of it. And in Garpisi also clustered the term remote supervision, which is used a lot of times in different contexts into three different layers. So more like remote supervision, remote assist, and then remote driving. And everyone has a different kind of involvement of a human actually doing the job.
@@ -107,6 +143,12 @@
 **中文：** ——速度下工作。它的用途是：车况很差时把车从高速上挪下来、停到路肩这类情况。公司也不怎么谈这个。他们是在美国参议院被问了，才肯出来给细节。特斯拉向参议员承认他们确实有这些远程方向盘，并说不用于 10 英里/小时（约 16 公里/小时）以上。而坐过特斯拉的人觉得他们可能在这点上没说真话。不过顺带说，真话是分等级的——
 
 ## 六、远程驾驶：特斯拉的长处，与它的代价
+
+**SECTION_NOTE**
+- Vay 走「老派远程驾驶」；特斯拉是「车决策 + 人给策略」
+- 远程驾驶的真正价值：消防车挡路这类「非碰撞但属安全」的场景
+- 代价同样真实：特斯拉公开的车祸报告里已有 4 起归因于远程驾驶员
+**END_SECTION_NOTE**
 
 **[14:48 – 15:26]**
 **EN:** testifying under oath is a bad place to not say the truth, so you're more likely to believe people in that situation. The other one is in an earnings call for a public company. You typically are bound pretty strongly to tell the truth there. And in a press release, there's a little less requirement, and in an Elon Musk prediction on Twitter, the standards for truth are not there yet. And you gave Tesla credit for being one of the only Western robotaxi companies, you know, with a true remote driving system. So why is that a strength in your opinion? And also where does it become kind of a risk given that Tesla's own crash reports also had attributed some crashes to the remote drivers already?
@@ -134,6 +176,12 @@
 
 ## 七、旧金山停电：单点故障是人
 
+**SECTION_NOTE**
+- Waymo 车队排队等远程协助，越堆越堵
+- Brad 的推断：不是车处理不了信号灯失效，是「人类疯了」导致全城同时求助
+- 规模化之后，远程人力池本身就是单点故障
+**END_SECTION_NOTE**
+
 **[18:08 – 18:43]**
 **EN:** do it. But Tesla realized, I think correctly, that there would be situations where they would need to get the vehicle out of here quickly. And that remote driver would be the way to do that. And another incident was during the San Francisco power outage where Waymo cars waited in a queue for the remote assist so that the level where they can get hints from the supervisor, as you put it, so what did that event reveal about also the remote assist as a single point of failure, so to speak, once it gets really big? Obviously they didn't anticipate that. Uh, and that's a fault on their part, which they admit, because you
 **中文：** 而特斯拉意识到（我认为这是对的）：会有一些情况需要把车尽快弄出去，远程驾驶就是那种方式。另一个事件是旧金山停电，Waymo 的车排着队等远程协助——也就是你所说的、能从监督者那里拿到提示的那个层级。这件事揭示了当规模真的很大时，远程协助本身也是一个单点故障，对吗？显然他们没预料到。这是他们的失误，他们也承认，因为……
@@ -160,6 +208,12 @@
 
 ## 八、安全论证到底写给谁看
 
+**SECTION_NOTE**
+- 没有行业统一门槛，这是每家公司内部决定
+- 真实受众是董事会和律师——不是监管
+- 欧洲困在型式认证；美国宽松；中国把「人车比」写进许可但不公开
+**END_SECTION_NOTE**
+
 **[21:13 – 21:55]**
 **EN:** Now we mentioned more or less remote assist is something that is forever. Then remote driving is relatively rare and remote supervision is the phase every company goes through and then quietly leaves. So what evidence should the company have before it switches this remote supervision off? So is there an industry rule of thumb up? No, it's every company internally. Some people externally, some companies actually publish a formal safety case, which is a detailed document outlining data, outlining procedures and protocols. There are like standards within the automotive industry. The older standards aren't as well adapted. There's, there's standards like ISO 26262, functional safety
 **中文：** 没有，这是每家公司内部的事——有些公司会对外。有些公司确实会发布正式的安全论证，一份详细文件，列出数据、流程与协议。汽车业有些标准，但旧标准适配性不好，比如 ISO 26262 功能安全……
@@ -181,6 +235,12 @@
 **中文：** 总之，每个地方都有自己的监管风格，决定你是否必须向监管者提交安全论证。你还必须向公众做论证——虽然公众不会去读一份满是 ISO 合规文件的厚文件。你只需要让公众感到：我们的车在路上，你可以放心；坐进我们的车，你可以放心。显然，做不到这一点你就没有生意。所以你得把这些拼起来，得知道自己不会出那种严重事故，然后你就准备好了。
 
 ## 九、特斯拉现在走到哪一步
+
+**SECTION_NOTE**
+- 头几周有 chase car，撤掉之后特斯拉就不再对外说明
+- 算术：车队只跑一半时间，远程盯比车内坐人更便宜，人也只是转岗
+- 结论：理性推断仍在盯，但「他们不告诉我们判断所需的信息」
+**END_SECTION_NOTE**
 
 **[24:14 – 24:54]**
 **EN:** And we discussed now a lot about the framework and the definitions, and earlier I introduced it, I want to talk about Tesla with you. So Tesla took out the employee out of the car in Austin in January. So which phase do you believe Tesla is in today, and also why? Well, actually, when they did that, the first few weeks, they had a chase car following the vehicle with a human being watching. So they were definitely remotely supervising, but not that remote, you could see them. And then they stopped the chase car. And so the question is, if you're a Tesla stan, as they're called the people who are just the total cheerleaders for Tesla, they said, well, okay, then there's not going
@@ -216,6 +276,12 @@
 
 ## 十、那份车祸报告该怎么读
 
+**SECTION_NOTE**
+- 约百万英里：10 起有责、14 起无责、4 起由远程驾驶员造成
+- 「无责」碰撞数其实是行驶里程的代理（分母）
+- 机器人开得比人安全 → 大部分碰撞是别人撞它 → 只看总数会淹没真正关心的犯错率
+**END_SECTION_NOTE**
+
 **[29:06 – 29:45]**
 **EN:** And I think another super interesting thing that I read in one of your object is also related to Tesla crash reports that are public now and mostly before the cyber cap launch. So 10 of them show at fault crashes, 14 not at fault and four cost by remote driver, as I mentioned earlier, so in roughly a million miles. So what do those numbers tell you? And also why do you find this not at fault numbers so interesting? Well, because Tesla has now made published statements about how many miles they've driven. One of the problem with those numbers they talk about is they, they are under a federal regulation in the United States that requires companies doing testing or operation
 **中文：** 我在你文章里读到的另一件很有意思的事，也和特斯拉现在公开的车祸报告有关——大部分是在 Cybercab 发布之前。大约一百万英里里，10 起是有责碰撞，14 起无责，还有 4 起是远程驾驶员造成的。这些数字告诉了你什么？你为什么觉得「无责」这个数字特别有意思？
@@ -241,6 +307,12 @@
 **中文：** 你停在红灯前，有人从后面撞你。你只是路上的一块砖，他们撞了你，完全不是你的错。但只要你开得够多，这就会发生在你身上，你无法阻止。所以你被撞的频率告诉我们你开了多少——而现在这些数据并不包含你开了多少。这非常重要，因为每个人都想知道：你多久撞一次？这很有意思。分母是什么？我们有强制报告提供的分子，但分母是什么？总之，特斯拉现在提供了一些数据，这解决了那个问题。
 
 ## 十一、远程人力比例与单位经济
+
+**SECTION_NOTE**
+- Waymo 70 名远程员工 / 约 2000 辆车 ≈ 1:30，超过 50 边际收益递减
+- 1:60 且 $30/小时 ≈ $0.5/车时；1:120 → $0.25——对 CFO 好看，但不改变生意本质
+- 远程协助不需要低延迟（车已停下在等菜单）
+**END_SECTION_NOTE**
 
 **[32:38 – 33:15]**
 **EN:** But at the time when I was writing about that, it was not the case that we had that denominator, and I was looking for ways to find proxies for it. And another topic that always comes up when you think about this remote assistance or remote supervision is also the ratios that the different operators have. One operator for 30 cars or something like this, And I think you, you said Waymo was roughly at 30 cars with diminishing returns past 50. So what does that permanent human layer mean for a robotaxi unit economics in your opinion? And also, does it matter where those operators then sit? Is it at home or abroad?
@@ -272,6 +344,12 @@
 
 ## 十二、比例能不能当成熟度指标
 
+**SECTION_NOTE**
+- 「介入」是人主动；这里每一次都是车先求助——别拿接管率当成熟度指标
+- Cruise：80% 的情况下人只是确认车的第一选择
+- 中国的人车比写进运营许可，数字不公开
+**END_SECTION_NOTE**
+
 **[36:51 – 37:27]**
 **EN:** And can you also use this ratio if you compare, for example, like a rewrite, I know it's at 1 to 40, and if you compare it to someone who has a 1 to 30, can you use it as kind of a maturity signal of the stack because it needs less intervention so you can watch 10 vehicles more? Well, so it's not intervention. I think that's one of the things that confuses people. This is the car has asked for help. intervention to me means a human being made a decision to intervene, knew something that the car didn't know. Now this is the car saying I don't know what to do, or actually it's usually saying I'm just not a hundred percent sure what
 **中文：** 那这个比例能不能也用来比较？比如 WeRide 是 1:40，跟 1:30 的比，你能不能用它当技术栈成熟度的信号——因为它需要的介入更少，所以你能多看 10 辆车？
@@ -289,6 +367,12 @@
 **中文：** ——对我说的，他对所有人都被这件事困扰感到意外，因为对他来说：为什么不每五分钟做一次？他又不是付不起，他在别的事情上花得多得多。而且如果这让车运行得更顺畅一点……说实话，也许那种压力带来了坏结果：当 Cruise 撞到那位行人时，他们本该有一个人快速看一下问题。我不知道观众对这个几年前的事故有多熟悉，但如我所说，它导致了 Cruise 的死亡，这家公司已经不存在了。
 
 ## 十三、时间表、「狼来了」与 Cybercab
+
+**SECTION_NOTE**
+- 「没人知道哪一年」——他知道自己不知道，也确定马斯克不知道
+- 「狼来了」：喊了十年之后，即使成真也不该被相信；责任在孩子不在村民
+- Cybercab：$300/月必付、仅市内、每月约 15 小时——无法证伪，但也不构成证明
+**END_SECTION_NOTE**
 
 **[39:11 – 39:53]**
 **EN:** By the way, Cruz had no fault in hitting the pedestrian, that another car hit the pedestrian and flung her across the lanes into the path of the Cruz. Cruz hit her. Cruz's mistake was after they had stopped on top of her, they decided to pull over. And sadly with her underneath, and she got further injuries, but she lived, they gave her a big bag of money. I'm sure she wouldn't want to repeat the experience, but didn't die. Anyway, crews, nonetheless, because they made other mistakes around that, was taken off the roads and eventually shut down by General Motors. And if we come back to Tesla again, Tesla is also betting on cameras and unlike many other experts, I think you don't call that impossible.
@@ -351,6 +435,12 @@
 **中文：** 所以那个模式没有我（以及很多人）希望的那样奏效。这也是我不确定特斯拉 Cybercab 那种方式能否奏效的众多原因之一。所以问题更有意思了：你会买一辆你自己不能开、只能在你所在城市里转、出不了城、还只坐两个人的车吗？3 万美元是个好价格，300 美元一个月其实也不算差——按实际驾驶使用算大约每小时 20 美元，这并不算过分。我想用车多的人会觉得挺值。但它能不能靠租给别人自己回本，这很清楚。
 
 ## 十四、如果只能问马斯克一个问题
+
+**SECTION_NOTE**
+- 他的一个问题：公布数据。如果你的车这么厉害，就爬到屋顶上去喊
+- 个体轶事在统计上等于零；车管所「半小时发驾照」只适用于人类
+- 「7 倍更安全」= 气囊触发 vs 警方记录、高速 vs 全路况、车主画像——苹果比橘子
+**END_SECTION_NOTE**
 
 **[48:13 – 48:39]**
 **EN:** But whether it pays for itself by hiring it out to other people, that's clear. One last question before we close. So if you could put one question to Elon Musk on this topic and would be guaranteed an honest answer, what would you ask him? Obviously I'd want to ask about what we've just been talking about, but frankly there are other questions that I would want to ask. I think they'd go outside of it. But within the range of this topic, yeah, I would... Well, actually, it's a broader question. I would say,

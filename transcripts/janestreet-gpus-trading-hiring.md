@@ -1,4 +1,3 @@
-
 ## 开场：得州数据中心探访与核心疑问
 
 **SECTION_NOTE**
@@ -18,7 +17,6 @@
 **[00:37 – 00:54]**
 **EN:** trading you guys do can you afford to have be running big models to in in the middle of making trading decisions I think the thing to understand here is there isn't one time horizon there are many time horizons uh there are trading systems we build and trades that we do where in order to be competitive you
 **中文：** 你们做的交易​​你们能负担得起在做出交易决策的过程中运行大型模型吗？我认为这里要理解的是，没有一个时间范围，而是有很多时间范围，呃，我们建立了一些交易系统，我们在哪里进行交易，以便与您竞争
-
 
 ## 交易的时间跨度谱系：从 100 纳秒到数小时
 
@@ -56,7 +54,6 @@
 **EN:** predicting like surely it's just not the next thing in the order book or maybe it is right so we're definitely like dancing towards stuff that's hard to talk about but I think the simplest and most important one that we've been thinking about like we think about it now but
 **中文：** 预测这肯定不是订单中的下一件事情，或者也许是正确的，所以我们肯定喜欢朝着难以谈论的东西跳舞，但我认为我们一直在思考的最简单和最重要的事情就像我们现在思考的那样，但是
 
-
 ## 模型预测什么：公允价值（fair value）
 
 **SECTION_NOTE**
@@ -72,7 +69,6 @@
 **[03:00 – 03:13]**
 **EN:** different trading processes. That's not the only kind of thing that we use as a prediction target, but it's an important one. It seemed like a meme I was getting for a while about like what trading firms do is like you you got to get the colo and the where the NASDAQ exchanges and it's
 **中文：** 不同的交易流程。这不是我们用作预测目标的唯一一类东西，但它是一个重要的东西。这似乎是我有一段时间听到的一个模因，关于贸易公司所做的事情就像你一样，你必须获得 colo 以及纳斯达克交易所的位置，它是
-
 
 ## 推理放在哪：托管（colo）、自建与工程约束
 
@@ -105,7 +101,6 @@
 **[04:23 – 04:37]**
 **EN:** out rather than being able to do liquid cooled in one rack. So these are all uh things we need to keep in mind as our comput you know comput. You guys recently signed a $6 billion comput deal with CoreWeave. Mhm. What are you going to use that for?
 **中文：** 而不是能够在一个机架中进行液体冷却。所以这些都是我们在计算时需要牢记的事情。你们最近与 CoreWeave 签署了一项价值 60 亿美元的计算协议。嗯。你要用它做什么？
-
 
 ## 60 亿美元 CoreWeave 协议与 Jane Street 的「规模定律」
 
@@ -147,7 +142,6 @@
 **EN:** needs. those there's going to be a whole different set of trade-offs there. And so there's just like a lot of value in kind of working that out and picking the the best thing that you can do for for different applications. What is the um inference workload actually or how does it compare to what
 **中文：** 需要。那里将会有一套完全不同的权衡。因此，解决这个问题并为不同的应用程序选择最好的事情是很有价值的。实际的推理工作负载是多少，或者它与实际的推理工作负载相比如何
 
-
 ## 推理工作负载：延迟、批处理与极高的数据速率
 
 **SECTION_NOTE**
@@ -171,7 +165,6 @@
 **[07:31 – 07:49]**
 **EN:** consumed in one domain kind of causally one after the other is really high. And so again like the dynamics change and like but I think a lot of the same kind of basic engineering questions are not so dissimilar but like all the constants are twiddled to different places and so you end up making different choices.
 **中文：** 在一个领域中因果性地依次消耗的消耗量确实很高。再次像动态变化一样，但我认为很多相同类型的基本工程问题并没有那么不同，但就像所有常数都被扭曲到不同的地方，所以你最终会做出不同的选择。
-
 
 ## 存储、x86 与去中心化：被打破的两条捷径
 
@@ -209,7 +202,6 @@
 **EN:** the other and there's a ton of data. So moving around is like non-trivial. Um, and also we had to give up on this x86 only thing because Nvidia has a bunch of cool new products that mean that you need to support ARM. Now zooming out, I want to ask a very naive question. There's maybe a naive view that uh, you
 **中文：** 另一个有大量数据。因此，四处走动并不是一件小事。嗯，我们也不得不放弃这个 x86 唯一的东西，因为 Nvidia 有很多很酷的新产品，这意味着你需要支持 ARM。现在缩小范围，我想问一个非常天真的问题。也许有一种天真的观点认为，呃，你
 
-
 ## 交易是「AGI 完全」问题吗
 
 **SECTION_NOTE**
@@ -241,7 +233,6 @@
 **[11:06 – 11:21]**
 **EN:** different things flow into that and as various pieces of that get automated you know you have the usual thing of like the other hard parts that we don't yet know how to automate well that ends up being where the competitive edge lies I feel like humans and like human cognition are like more valuable than
 **中文：** 不同的东西流入其中，随着其中的各个部分实现自动化，你知道你有通常的事情，就像其他困难的部分一样，我们还不知道如何很好地实现自动化，最终成为竞争优势所在，我觉得人类和人类认知比人类更有价值
-
 
 ## 人才悖论：越强的模型越抬高招聘门槛
 
@@ -283,7 +274,6 @@
 **EN:** comes next. And like you know what it's been like you know 25 30 years and like not everything has gone that way. the systems are still, you know, we don't have a lot of people like standing on the floor of exchanges anymore, but there's still lots of trading that is deeply intermediated by humans and human
 **中文：** 接下来是。就像你知道 25 到 30 年来的情况一样，但并不是所有事情都朝着这个方向发展。你知道，系统仍然存在，我们不再有很多人站在交易所的地板上，但仍然有很多交易是由人类和人类深度中介的
 
-
 ## 人类在环、相变与非电子化交易
 
 **SECTION_NOTE**
@@ -311,7 +301,6 @@
 **[14:21 – 14:36]**
 **EN:** for a human to kind of weigh in on a kind of transaction bytransaction basis. Dan, what what have been the more notable changes over the last 20 years that you've been doing in buildings like these? Yeah, people are actually care about data centers and want to talk about it.
 **中文：** 让人们在逐笔交易的基础上进行权衡。 Dan，过去 20 年来，您在此类建筑中所做的最显着的改变是什么？是的，人们实际上很关心数据中心并且想要谈论它。
-
 
 ## 物理工程视角：20 年变迁与当前瓶颈
 
@@ -361,7 +350,6 @@
 **EN:** lead components are being um designed and built offsite and shipped to site. So almost as close to plug-and-play as you can get. Well, one of the points you made earlier is that as uh as the racks themselves get more uh dense uh you know more and more of the data center is like the
 **中文：** 主要部件正在异地设计和制造并运送到现场。因此几乎尽可能接近即插即用。嗯，您之前提出的观点之一是，随着机架本身变得越来越密集，您知道越来越多的数据中心就像
 
-
 ## 机架密度、芯片封装类比与 NVL72 vs TPU
 
 **SECTION_NOTE**
@@ -393,7 +381,6 @@
 **[18:25 – 18:39]**
 **EN:** about, you know, over a year sometimes and you're just you're deciding on the infrastructure before you're placing an order for the chips. So, you know, you're trying, for instance, the you know, TPUs, they use lower temperature water and they're they're half as dense as as you know, an
 **中文：** 您知道，有时大约需要一年多的时间，您只是在订购芯片之前决定基础设施。所以，你知道，你正在尝试，例如，TPU，它们使用较低温度的水，它们的密度只有你知道的一半，
-
 
 ## 供应链：芯片、冷却、变压器与建设周期
 
@@ -447,7 +434,6 @@
 **EN:** problem. It's it's interesting to this doesn't exactly answer it but like you know you could disconnect the uh the powering the data center from the chips and say okay well you know I I I might need to use this compute later let me commit to the data center and the power now but like delay the decision on the
 **中文：** 问题。有趣的是，这并没有完全回答这个问题，但就像你知道的那样，你可以断开数据中心与芯片的供电，然后说好吧，你知道我我我稍后可能需要使用此计算，让我现在就致力于数据中心和电源，但就像延迟做出决定一样
 
-
 ## 电力 vs 芯片：能否拆分与分流
 
 **SECTION_NOTE**
@@ -463,7 +449,6 @@
 **[21:56 – 22:11]**
 **EN:** data center capacity than is the chips themselves for obvious reasons. But uh you can you can really bifrocate those two. This also changes the considerations around hiring. I mean you already have like the highest bar for hiring but it just increases even more if you hire one
 **中文：** 数据中心的容量比芯片本身更大，原因显而易见。但是呃，你可以，你真的可以把这两者分开。这也改变了招聘方面的考虑因素。我的意思是，你已经有了最高的招聘门槛，但如果你雇佣一个人，门槛就会更高
-
 
 ## GPU 规模：几万 → 几十万张，瓶颈是人才
 
@@ -496,7 +481,6 @@
 **[23:34 – 23:46]**
 **EN:** I guess this might be a good opportunity for you guys to mention what kinds of roles you're currently hiring for. Oh man, why don't you start in the in the engineering space? Yeah, I I'll start. I mean, I think so, we're generally just looking for really smart people, people that that that are
 **中文：** 我想这对你们来说可能是一个很好的机会来提及你们目前正在招聘的职位类型。天哪，你为什么不从工程领域开始呢？是的，我会开始。我的意思是，我认为是的，我们通常只是在寻找真正聪明的人，那些人
-
 
 ## 招聘哪些岗位
 
@@ -581,7 +565,6 @@
 **[28:26 – 28:44]**
 **EN:** the systems that we build. Um, it's been really cool to have you guys um, make these fun puzzles and challenges. I think in general you do that, but also you um, you've been uh, you guys have made a couple for the listeners of the podcast in particular. And I think people who are listening to
 **中文：** 我们构建的系统。嗯，有你们来制作这些有趣的谜题和挑战真是太酷了。我认为一般来说你们都会这样做，但你们也特别为播客的听众制作了一些。我认为那些正在倾听的人
-
 
 ## 谜题文化与开放世界挑战
 

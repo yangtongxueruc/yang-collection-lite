@@ -1,4 +1,3 @@
-
 ## 开场与嘉宾介绍（Introduction to David Risher）
 
 **[00:00 – 00:19]**
@@ -33,7 +32,6 @@
 **EN:** I think, you know, I've been covering the industry for over a decade, and I almost feel like, you know, this is maybe the AV 2.0, but now they're here. We're in San Francisco, there's Waymos everywhere, there's Zooxes everywhere. So let's start broad. Tell me, what does Lyft's overall AV strategy look like these days? You know what, I might even zoom out one more click and sort of talk about the impact
 **中文：** 我想，你知道，我已经报道这个行业十多年了，我几乎感觉，你知道，这可能是 AV 2.0，但现在他们来了。我们在旧金山，到处都有 waymos，到处都有 zooxes。那么让我们从广泛的角度开始吧。告诉我，lyft 目前的整体 AV 策略是什么样的？你知道吗，我什至可能会再缩小一次点击并谈论其影响
 
-
 ## Lyft 的整体自动驾驶战略（Lyft's overall AV strategy）
 
 **[02:30 – 02:53]**
@@ -47,7 +45,6 @@
 **[03:14 – 03:39]**
 **EN:** things. And then we have this whole fleet management thing, which I'm sure we'll talk about. So our strategy is really to build the best hybrid network out there with drivers and AVs, such that we can take our, you know, $20 billion business, frankly, and make it a $30 billion, $40 billion, $50 billion business as this transition happens. Does the strategy or how much confidence do you have that the AV technology is maybe not
 **中文：** 事物。然后我们还有整个车队管理的事情，我相信我们会讨论这个问题。因此，我们的战略实际上是建立最好的由司机和自动驾驶汽车组成的混合网络，这样我们就可以将我们 200 亿美元的业务，坦率地说，在转型发生时使其成为 300 亿美元、400 亿美元、500 亿美元的业务。您对 AV 技术的策略或信心有多大？
-
 
 ## David 对自动驾驶技术成熟度的信心（confidence in AV tech maturity）
 
@@ -66,7 +63,6 @@
 **[04:24 – 04:42]**
 **EN:** But I think the basic technical problem, if not entirely solved, is so close to being solved that you can predict that that one's going to work out. Yeah. Got it. So obviously, I think yourself and other executives and other companies have been talking about the impact of AVs on Rideshare. I think, like, I mean, you're the CEO.
 **中文：** 但我认为基本的技术问题即使没有完全解决，也已经接近解决，你可以预测这个问题将会解决。是的。知道了。显然，我认为您自己以及其他高管和其他公司一直在谈论自动驾驶汽车对共享出行的影响。我想，就像，我的意思是，你是首席执行官。
-
 
 ## 自动驾驶对 Lyft 当下的重要程度（how important AVs are right now）
 
@@ -97,7 +93,6 @@
 **[06:32 – 06:47]**
 **EN:** because if I don't, there are all sorts of just inertial reasons why the company will kind of continue doing what it's doing as opposed to changing to what it has to be doing. Yeah, I guess that makes sense by the time it filters down, right? Might be watered down. You know, I guess I'm always looking for objective measures, too.
 **中文：** 因为如果我不这样做，公司就会因为各种惯性原因而继续做它正在做的事情，而不是改变它必须做的事情。是的，我想当它被过滤掉时这是有道理的，对吗？可能会被浇水。你知道，我想我也一直在寻找客观的衡量标准。
-
 
 ## 投资者是否看重自动驾驶（are investors interested in AVs）
 
@@ -132,7 +127,6 @@
 **[08:44 – 09:01]**
 **EN:** We have 1.5 million drivers on the platform, 50 million riders on the platform. Like, if we don't take care of them every day, it's not going to matter what we've done for three or four years. That's a good point. I mean, a billion rides in a given year. I mean, I think that's hard to wrap your head around that number. And obviously, you look at growth of a company like Waymo.
 **中文：** 我们平台上有150万司机，5000万乘客。就像，如果我们不每天照顾他们，我们三四年来所做的一切都没有意义。这是一个很好的观点。我的意思是，一年内的骑行次数达到十亿次。我的意思是，我认为你很难理解这个数字。显然，你会看到像 waymo 这样的公司的成长。
-
 
 ## Lyft 在未来的差异化优势（where Lyft stands out）
 
@@ -192,7 +186,6 @@
 **EN:** through our Flexdrive subsidiary and we're building out now. So there's a whole set of activities. And again, on the surface, it just looks like an app in a car. But wow, there's a lot of infrastructure below.
 **中文：** 通过我们的 flex drive 子公司，我们现在正在扩建。所以有一整套活动。再说一遍，从表面上看，它看起来就像汽车中的应用程序。但是哇，下面有很多基础设施。
 
-
 ## 自动驾驶公司对 Lyft 价值主张的接受度（receptiveness of AV companies）
 
 **[12:20 – 12:30]**
@@ -218,7 +211,6 @@
 **[13:25 – 13:38]**
 **EN:** That's the conversation now. So one of the things that I think I was wrong about and has surprised me about AVs, you know, I guess I keep referencing Waymo because they're the only one in the US doing paid driverless rides
 **中文：** 这就是现在的对话。因此，关于自动驾驶汽车，我认为我错了并且让我感到惊讶的一件事是，你知道，我想我一直引用 waymo，因为他们是美国唯一一家提供付费无人驾驶服务的公司
-
 
 ## 自动驾驶公司面临的最大挑战（hardest challenge for AV companies）
 
@@ -258,7 +250,6 @@
 **EN:** also to partner with companies like us to try to make sure that they're really deploying those assets using all the tools instead of just the ones that they're kind of home growing. So I think obviously the perfect segue to talk about Lyft's partnership with Waymo in Nashville.
 **中文：** 还要与像我们这样的公司合作，努力确保他们真正使用所有工具来部署这些资产，而不仅仅是他们自己种植的工具。因此，我认为显然这是谈论 lyft 与 waymo 在纳什维尔的合作关系的完美话题。
 
-
 ## Lyft 与 Waymo 在纳什维尔的合作如何运作（Waymo Nashville partnership）
 
 **[15:29 – 15:42]**
@@ -292,7 +283,6 @@
 **[16:56 – 17:08]**
 **EN:** whether through Lyft or Waymo. Yeah, I mean, I guess you could even take it, I mean, one step further and say, you're even kind of competing with Waymo in Nashville, right, because people can order a Waymo on the Waymo app, it sounds like,
 **中文：** 无论是通过 lyft 还是 waymo。是的，我的意思是，我想你甚至可以进一步说，你甚至可以在纳什维尔与 waymo 竞争，对吧，因为人们可以在 waymo 应用程序上订购 waymo，听起来就像，
-
 
 ## Lyft 与 Waymo 在纳什维尔如何互补（hybrid partnership complement）
 
@@ -339,7 +329,6 @@
 **[18:49 – 19:02]**
 **EN:** that that very expensive asset is gonna be utilized, which means that the company is making money on it, which is kind of important if you want that service to continue to grow and improve. What's the biggest downside of this model or this type of partnership?
 **中文：** 那个非常昂贵的资产将被利用，这意味着公司正在从中赚钱，如果你希望该服务继续增长和改进，这一点很重要。这种模式或这种合作伙伴关系的最大缺点是什么？
-
 
 ## 混合模式合作中的最大挑战（biggest challenge in the hybrid partnership）
 
@@ -407,7 +396,6 @@
 **EN:** to make it work and coexist, right? That's it, yep. So obviously another big piece of, you know, in Nashville, obviously you guys have, you know, have this fleet that you're building out. I think one thing I've noted
 **中文：** 让它发挥作用并共存，对吗？就是这样，是的。显然，在纳什维尔，显然你们拥有，你们知道，拥有你们正在建造的这支舰队。我想我已经注意到一件事
 
-
 ## Lyft 司机如何看待与 Waymo 的合作（what drivers think）
 
 **[22:05 – 22:17]**
@@ -449,7 +437,6 @@
 **[24:02 – 24:14]**
 **EN:** of a current or future lift driver are better, same or worse as AVs proliferate? Well, I mean, it's hard to know. I don't think for present lift drivers, it's gonna be a real problem. I really don't.
 **中文：** 随着自动驾驶汽车的激增，当前或未来的电梯司机的表现会更好、相同还是更差？嗯，我的意思是，这很难知道。我认为对于现在的电梯司机来说，这不会是一个真正的问题。我真的不知道。
-
 
 ## 自动驾驶普及对 human 司机的长期影响（impact on human drivers）
 
@@ -517,7 +504,6 @@
 **EN:** you'll be able to. Yeah, no, I think the hybrid network of AVs and humans, I think we'll see for quite a while. So, you know, I mean, we're talking about, we've talked about Waymo, talked about the human drivers.
 **中文：** 你会的。是的，不，我认为自动驾驶汽车和人类的混合网络，我想我们会在很长一段时间内看到。所以，你知道，我的意思是，我们正在谈论 waymo，谈论人类司机。
 
-
 ## David 的首次 Zoox Robotaxi 体验（first Zoox ride）
 
 **[27:09 – 27:18]**
@@ -559,7 +545,6 @@
 **[28:47 – 29:02]**
 **EN:** to usher in this new wave much more effectively than if they're just one. And so, I mean, I guess you envision, all right, so I mentioned people are downloading the Waymo app. I think a lot of people are downloading the robotaxi app. They have their own following, obviously.
 **中文：** 比他们只是一个人更有效地引领这一新浪潮。所以，我的意思是，我猜你会想象，好吧，所以我提到人们正在下载 waymo 应用程序。我认为很多人都在下载 robotaxi 应用程序。显然，他们有自己的追随者。
-
 
 ## 用户会下载多个打车/自动驾驶 App 吗（multiple apps）
 
@@ -607,7 +592,6 @@
 **EN:** Okay, I mean, we've talked a lot about Waymo's relationship with Uber. They have the product in Austin and Atlanta, and then now, I think they've announced 10 or 12 markets, Waymo has without Uber. They announced Nashville with you guys.
 **中文：** 好的，我的意思是，我们已经讨论了 waymo 与 uber 的关系。他们在奥斯汀和亚特兰大拥有该产品，然后现在，我认为他们已经宣布了 10 或 12 个市场，waymo 没有 uber。他们宣布纳什维尔和你们在一起。
 
-
 ## David 对 Waymo 与 Uber 关系的看法（Waymo & Uber）
 
 **[31:00 – 31:12]**
@@ -646,7 +630,6 @@
 **EN:** Yeah, well, and I think both of us, it sounds like are eager to see how this Nashville launch goes. And I guess my last question before we move on to international would be, I guess on that note,
 **中文：** 是的，嗯，我想我们俩，听起来都很想看看纳什维尔的发布会进展如何。我想在我们进入国际比赛之前我的最后一个问题是，我想在这一点上，
 
-
 ## 需求聚合与 Flexdrive 车队维护的协同（Flexdrive synergy）
 
 **[32:39 – 32:51]**
@@ -684,7 +667,6 @@
 **[34:12 – 34:25]**
 **EN:** and I think not a lot of people know that there's three robo taxis at companies operating in China. So talk a little bit about what you're seeing in China, what you're looking to do in London with Apollo Go and what you're excited for in the future internationally.
 **中文：** 我认为没有多少人知道在中国运营的公司有三辆机器人出租车。因此，请谈谈您在中国看到的情况、您希望通过 Apollo Go 在伦敦做什么以及您对未来在国际舞台上感到兴奋的事情。
-
 
 ## Lyft 在国际伙伴上的自动驾驶进展（international partners）
 
@@ -748,7 +730,6 @@
 **EN:** will be quite different tech, different policies and stuff like that. Well, I think London's gonna be an interesting and exciting market, because obviously it's one of the biggest transportation markets in the world,
 **中文：** 将有完全不同的技术、不同的政策等等。嗯，我认为伦敦将是一个有趣且令人兴奋的市场，因为显然它是世界上最大的交通市场之一，
 
-
 ## 伦敦理想的 Lyft 自动驾驶产品形态（ideal product in London）
 
 **[37:19 – 37:30]**
@@ -771,7 +752,6 @@
 **EN:** and I think we're on a very good path too, it'll help us frankly, globally. Great, so I guess on that final note, final question in a year or two, what do you think you're gonna be most excited about? What are you gonna wanna talk about
 **中文：** 我认为我们也走在一条非常好的道路上，坦率地说，这将在全球范围内帮助我们。太好了，所以我想最后一点，一两年内的最后一个问题，你认为你最兴奋的是什么？你想聊什么
 
-
 ## 让 David 最兴奋的 Lyft 自动驾驶未来（most excited about）
 
 **[38:20 – 38:33]**
@@ -785,7 +765,6 @@
 **[38:45 – 38:57]**
 **EN:** and say, you know what, Lyft really helped the sector, sort of do it quote the right way, I think I'll be pretty proud of that. All right, and you just gave me an idea for our next interview, I think it's gonna have to be in the back of an AV driving along somewhere and-
 **中文：** 并说，你知道吗，lyft 确实帮助了该行业，以正确的方式引用，我想我会为此感到非常自豪。好吧，你刚刚给了我一个关于我们下一次采访的想法，我想它必须在一辆行驶在某个地方的自动驾驶汽车的后面，然后-
-
 
 ## 总结与收尾（conclusions and final thoughts）
 

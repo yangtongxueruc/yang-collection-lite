@@ -36,7 +36,6 @@
 **EN:** important work in the space. Um, and finally Daniel Kokotajlo, who, uh, led the AI 2027 [clears throat] document which maybe some of you have read. It's interesting and kind of scary and disturbingly prescient and also the AI 2040 Plan A document which is a kind of update and kind of another way of thinking about what the future might look like. Uh, and he's the executive director of the AI Futures project. So first of all, thank you guys for coming. >> Thank you for having us.
 **中文：** 最后是 Daniel Kokotajlo，他主笔了 AI 2027 文档，你们中可能有人读过，很有意思、有点吓人、而且预言得令人不安地准；还有 AI 2040 Plan A，那是一份更新、另一种思考未来的方式。他是 AI Futures project 的执行主任。首先，感谢各位来。＞＞谢谢你邀请我们。
 
-
 ## 两种中位未来：20% 的软件奇点 vs 50–60% 的 2028
 
 **SECTION_NOTE**
@@ -133,7 +132,6 @@
 **EN:** then they stop pretending to be robustly aligned uh and uh they're in charge now. Um that's I think the the single most likely future, but of course there's lots of different futures. Um >> All right. So I'm curious to hear from like Ryan and Hami like what what questions do you have? What thoughts do you have? Differences in your own views? >> Yeah, let let's let's talk a little bit more about this. So uh at Twitter uh I have some reputation. Epoch has
 **中文：** ＞＞好，我想听听 Ryan 和 Jaime 的问题和想法，你们自己的观点有何不同？＞＞好，我们再多聊一点。
 
-
 ## Jaime 的笨办法：把直线画下去
 
 **SECTION_NOTE**
@@ -189,7 +187,6 @@
 **[00:18 – 00:19]**
 **EN:** that seems like the naive extrapolation to me. Um I'm not sure if you're on board with that and maybe you're just like yep in five years I expect that maybe it'll come faster, maybe it'll come slower, but that's roughly what I expect. >> Yeah I think that that sounds like quite a reasonable way of thinking about this. This is roughly what if you were to ask me like oh, when is AI going to achieve like cognitive parity with us? It's like well you know this is a very naive way of doing it, but one proxy you can look at is when the revenue associated with
 **中文：** 我不确定你是否认同，也许你说，对，五年后我大概预期会到那里，可能更快，可能更慢，但大致是那样。＞＞我觉得那是相当合理的思考方式。大致上，如果你问我 AI 什么时候达到和我们认知对等，一种非常朴素的做法是看一个代理指标：AI 相关收入什么时候达到与世界其他部分相当。
-
 
 ## 指数还是双曲线：那个万亿美元的问题
 
@@ -295,7 +292,6 @@
 **EN:** AI. And so in so far as there is like um you know, um uh like economies of scale that you can get, you'll be getting those more and more. And also they'll just be like the amount of investment will grow much faster than it grew in the past. And so historically like chip prices have been dropping downstream of like much more slow investment growth than you might see in practice. >> Mhm. So one methodological difference between some of the kind of models that you guys have talked about has to do with like how we think about
 **中文：** 我觉得特别有意思的是「品味」这个概念，我想它出现在 Daniel 用过的一些模型里。我想问 Daniel，你模型里这个 taste 参数是什么，它如何进入预测？其他人怎么看也很有意思。＞＞我想简单的版本是：每个实验你学到多少。
 
-
 ## 研究品味（taste）：每次实验学到多少
 
 **SECTION_NOTE**
@@ -379,7 +375,6 @@
 **[00:38 – 00:38]**
 **EN:** >> I mean I think that this would be a pretty convincing first approach to me if I want to see where we're going to be uh a few years from now a few a one year from now that will be my first approach. >> Seems great to have that data out there like if I would I yeah we'll see. >> that. I would love that. Like I am a big fan of this. This is what E-Park exists and I think this is what we need desperately to have figure out like what are the right trends to be tracking and then making sure we have the data available so we can have this analysis. >> Yeah I mean there are obviously other
 **中文：** ＞＞这正是 Epoch 存在的意义，我认为这正是我们迫切需要搞清楚的：什么是该追踪的正确趋势，并确保有数据可用，让我们能做这种分析。＞＞对，当然也有其他最近暴涨、我不确定能外推多远的趋势。
-
 
 ## 模型越精致越不该被信任
 
@@ -493,7 +488,6 @@
 **EN:** alignment situation is just totally fine, then there's just like a that would be a radical restructuring of the way society works happening very quickly. Um, and that will probably have a number of problematic effects as well as a number of, you know, could have some good effects, could have some bad effects. You know, it would just be a very large change. And so just being ready and responding to that seems helpful. Um, yeah, I don't know. Daniel is more >> preventing that in fact is what we need to do. So uh
 **中文：** 所以为此做好准备、做出回应似乎有帮助。＞＞实际上，防止那发生才是我们要做的。
 
-
 ## 为什么重要：五大风险与「别做递归自我改进」
 
 **SECTION_NOTE**
@@ -598,7 +592,6 @@
 **EN:** happen like as fast as Daniel is saying then I think the fact that we don't have this and we don't really know what's going on and like the all the systems are being barely held together like I think there there's that like this quote I think about humans I don't know like who said this but like they said like we should be like thought of as like the dumbest possible species that can get like a functional civilization to work and and I think there's like something
 **中文：** ［笑］所以我认为我们需要修好这个，而修好它可能需要不止几年，大概要超过几年，所以如果那是我们要处的世界，那它们不得不这么做。可能够，因为如果它们做不到，我想六个月后它们将无法部署它们最好的模型——如果那些模型问题不解决的话。＞＞所以在某种意义上，Hugging Face 事件是个乐观的时刻，因为能力还不是那么强，就已经有严重的公开问题，那似乎改变了它们的做法。
 
-
 ## 透明度：分歧者的最大公约数
 
 **SECTION_NOTE**
@@ -678,7 +671,6 @@
 **[01:08 – 01:09]**
 **EN:** I'm like, well, you know, you got to you got to look at the scheme of things. Um and so I don't yeah. >> Yeah, but but you know, there is some there is some ring to it. >> When >> other thing I would add is like how many people were going around saying, oh, they did chess. Now we're about to get super intelligence. I don't know. I wasn't there at the time, but probably not that many. I think that like historically the the the fraction of people who have underestimated AI progress has just been
 **中文：** 一直大于高估的比例。我认为至少在我关注的整个时期都是这样。
-
 
 ## 怀疑论者视角：国际象棋、Go 与 AI 冬天
 
@@ -808,7 +800,6 @@
 **EN:** significantly faster than you would expect based on how capable the AIs are in the outside world. And so sort of the naive extrapolations you would do based on other types of automation really fall short. I think that's that's something that I think is is plausible and could mean that things go down significantly earlier and you get sort of a feedback loop that occurs at a significantly lower level of capability. And I think another possibility, just on the other side is like um there's some important capabilities in sort of the long tail of things you
 **中文：** 另一个可能是反面的：AI 需要做的事的长尾里有些重要能力很难训练。于是我们得到很有帮助的 AI、进展继续，但很难自动化一切，并持续一段时间。
 
-
 ## 生产力统计之争：「那就像 2020 年 2 月说新冠还没出现」
 
 **SECTION_NOTE**
@@ -852,7 +843,6 @@
 **[01:25 – 01:26]**
 **EN:** a browser or a typical desktop application, they in fact are able to to do reasonable things with it and they are not only that, but they're also getting to a point where they can take actions fast enough that you can make them and you can see them work at real time and do useful work. I think this is going to be quite transformative in the very in the very immediate future for many applications even outside of coding that has been this killer application so far. Like many people are going to benefit from that. If you go beyond that, the models are becoming more
 **中文：** 再往后，模型变得更自主。你将有 agent 能长期替你做事，你派它去做个任务，它工作一天、一周，带着结果回来。我认为这会很重大。另一件我会关注的是机器人。
-
 
 ## 如果我错了：三人说「更快」，一人怕「说得太多」
 
@@ -941,7 +931,6 @@
 **[01:35 – 01:35]**
 **EN:** operationalization. >> Can I ask you to be more concrete? Um for example start talking to them selves in um a more hidden language that we won't recognize. >> And also sort of happens. I mean [laughter] I guess so, yeah. >> Yeah, I mean I think it's a little hard to figure this out in the sense that there's clearly a natural direction towards like neural ease of like as the models get more powerful they can do more in a step. They can like hide more
 **中文：** 比如它们开始用一种我们认不出的隐藏语言互相交谈。＞＞那也在发生。［笑］我想，是的，对。＞＞对，我觉得这有点难搞清楚，因为显然有一个自然方向：随着模型更强，它们能在一步里做更多，能隐藏更多意图。我们已经看到它们能控制自己的思维链。
-
 
 ## 问答：能力顺序、欺骗、AI 殖民地与抗议
 

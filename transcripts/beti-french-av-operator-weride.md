@@ -1,4 +1,3 @@
-
 ## 开场片段：领先梯队的差距正在收窄
 
 **SECTION_NOTE**
@@ -19,7 +18,6 @@
 **[00:43 – 00:58]**
 **EN:** than conventional service with with the driver. So the real value is not simply replacing a driver, but it's the ability to provide more hours of service or days per week with a different operating infrastructure.
 **中文：** 而不是司机的传统服务。因此，真正的价值不仅仅是替代司机，而是能够通过不同的运营基础设施提供更多的服务时间或每周的服务天数。
-
 
 ## 主持人引言：一个没人拍照的服务层
 
@@ -42,7 +40,6 @@
 **EN:** a French operator of automated mobility networks. And beti is a spin-off from Bertolami, a family coach business that has been moving people around rural France from more than 70 years. So Benjamin, welcome to Autonomy Insiders. Thank you. And I want to start somewhere slightly
 **中文：** 一家法国的自动化出行网络运营商。beti是Bertolami的衍生产品， Bertolami是一家家族客运公司， 70多年来一直在法国农村地区运送人们。Benjamin ，欢迎来到Autonomy Insiders。谢谢。我想稍微从某个地方开始
 
-
 ## 用一句话说清 beti 卖什么
 
 **SECTION_NOTE**
@@ -58,7 +55,6 @@
 **[02:14 – 02:33]**
 **EN:** provide the digital and human services needed to operate automated mobility transport system for passengers and goods across Europe. And beti did not start as a technology company as I said. So it started inside Bertolami, a family coach operator. This has been running buses and rural front
 **中文：** 为欧洲各地的乘客和货物提供运营自动化交通运输系统所需的数字和人力服务。而且beti并不像我说的那样是一家科技公司。因此，它始于家族客运运营商Bertolami。这里一直在运营公交车和法国乡村
-
 
 ## 为什么一家家族客运公司要做自动驾驶
 
@@ -76,7 +72,6 @@
 **[02:56 – 03:18]**
 **EN:** could already see that digitalization alongside the energy transition is very important for our traditional business. So um given our background and our DNA as a family company and transport operator, we feel very well positioned to explore this new segment of automotive mobility in rural area. And 7
 **中文：** 已经可以看到，数字化和能源转型对我们的传统业务非常重要。因此，鉴于我们的背景以及我们作为家族企业和运输运营商的DNA ，我们觉得非常有能力在农村地区探索这一新的汽车出行细分市场。7
-
 
 ## 421 项与驾驶无关的任务
 
@@ -104,7 +99,6 @@
 **EN:** task which are made with our conductors every day but are not driving task. So when we discuss these issues with autonomous driving technology providers, it became clear that quite rightly the focus was on the driving technology and only driving technology and not operating this kind of services. That's
 **中文：** 每天与我们的运营人员一起完成的任务，但不是驾驶任务。因此，当我们与自动驾驶技术提供商讨论这些问题时，很明白的是，重点（这很合理）落在驾驶技术上——只落在驾驶技术上，而不是运营这类服务。
 
-
 ## 从 75 年客运业务迁移过来的能力
 
 **SECTION_NOTE**
@@ -125,7 +119,6 @@
 **[05:26 – 05:52]**
 **EN:** source of agility for an operation like Roland-Garros for example we can mobilize around 10 experiences transport drivers for more than a month. So it's easy to find people from around the year to be ready for this event. And we think that with more than 20 people actually expert of operation on ground situation, it's
 **中文：** 例如，我们可以动员大约10名有经验的运输司机一个多月。因此，很容易找到一年四季的人来为这次活动做好准备。我们认为，有20多人实际上是地面情况的操作专家，
-
 
 ## 交钥匙方案：人 + 两套自研软件
 
@@ -156,7 +149,6 @@
 **EN:** running digital development companies. So from the beginning I strongly believe that this software layer was strategic for the company for beti and uh that we needed to own our our development. So we have field team human competencies but also software that we develop. And you use the word hypervision rather than
 **中文：** 运营数字开发公司。所以从一开始我就坚信这个软件层对公司来说是战略性的，我们需要拥有我们的开发。因此，我们有现场团队的人力资源能力，也有我们开发的软件。你使用“HyperVision”这个词，而不是
 
-
 ## HyperVision vs 远程接管：谁拥有「驾驶」
 
 **SECTION_NOTE**
@@ -183,7 +175,6 @@
 **EN:** they are American or Chinese are inclusive recognize that and uh they also recognize that in Europe we have very strong expertise in operating complex public transportation service. We have big company around that. So it's natural for us to propose these kind of services.
 **中文：** 他们是美国人或中国人，他们认识到这一点，他们也认识到，在欧洲，我们在运营复杂的公共交通服务方面拥有非常强大的专业知识。我们周围有大公司。因此，我们自然会提供此类服务。
 
-
 ## 控制中心必须与车在同一个国家
 
 **SECTION_NOTE**
@@ -198,7 +189,6 @@
 **[09:10 – 09:28]**
 **EN:** the HyperVision is in Belgium and when it's in Switzerland the in Switzerland makes sense your pitch to operators is also that you train them to run the network themselves so that sounds also like you're building a business where customer eventually does not need you that much. So is that a is that really
 **中文：** HyperVision位于比利时，当它位于瑞士时，您在瑞士对运营商的推销也是有意义的，即您培训他们自己运行网络，这听起来也像您正在建立一个最终客户不需要您的业务。所以，这是一个真正的
-
 
 ## 把客户训练到「不再需要你」
 
@@ -216,7 +206,6 @@
 **[09:47 – 10:08]**
 **EN:** expertise to support them when they need it. uh but we do not we don't want them to depend on us for daytoday operation. What remains over time is the software layer OperaVision and HyperVision and they are the common trade that connect us to the operator to the life of the service. So yes we deliberating helped
 **中文：** 专业知识，在他们需要时为他们提供支持。呃，但我们不希望他们依赖我们进行日常运营。随着时间的推移，剩下的是软件层OperaVision和HyperVision ，它们是将我们与运营商连接到服务生命周期的公共纽带。所以是的，我们有意识地帮助了
-
 
 ## 运营商最容易低估的是什么
 
@@ -239,7 +228,6 @@
 **EN:** their complexity is precisely why they come to us and why they ask beti to work with them. We are still see a learning curve around the the autonomous driving technology side but they they begin also to understand that they have they have to work with us they have to create some API some solutions to to
 **中文：** 他们的复杂性正是他们来找我们的原因，也是他们要求beti与他们合作的原因。我们仍然看到自动驾驶技术方面的学习曲线，但他们也开始明白，他们必须与我们合作，他们必须创建一些API一些解决方案，
 
-
 ## 四层价值链，以及 beti 拒绝进入的两层
 
 **SECTION_NOTE**
@@ -260,7 +248,6 @@
 **[11:43 – 12:04]**
 **EN:** in four main four four main ones, the autonomous driving technology, the physical vehicle, the physical infrastructure required to operate the service, and finally the digital infrastructure required to operate it. and beti we have made a very good choice. We didn't
 **中文：** 在四个主要的四个主要方面，自动驾驶技术，物理车辆，运营服务所需的物理基础设施，最后是运营服务所需的数字基础设施。我们做出了一个非常好的选择。我们没有
-
 
 ## 一个 hypervisor 能带几辆车
 
@@ -288,7 +275,6 @@
 **EN:** their status and whether they require human attention. So it's very interesting to see the boss at this stage. I don't think anyone can say which certainly which model is the best the most efficient at scale. As fleets grow from a few vehicles, it's easy to have four to one. But when we will have
 **中文：** 他们的状态以及他们是否需要人类的关注。所以在这个阶段见到老板非常有趣。我认为没有人能确定哪种型号在规模上是最有效的。随着车队从几辆车发展壮大，很容易拥有四对一的车辆。但是，当我们将有
 
-
 ## 真正卡住比例的是人的注意力
 
 **SECTION_NOTE**
@@ -304,7 +290,6 @@
 **[13:43 – 14:06]**
 **EN:** vehicle or the tooling regulation or also the human attention span or actually we we follow human attention and to be sure that they can manage pro vehicles at the at the same time we have make big works with some French university around this asset to be sure that uh they could follow that and we
 **中文：** 车辆或工具法规或人类的注意力，或者实际上我们是跟随人的注意力，并确保他们可以同时管理多辆车，同时我们与一些法国大学围绕这一资产进行了大量合作，以确保他们可以遵循这一点，我们
-
 
 ## 地勤团队：约 20% 的运营投入
 
@@ -322,7 +307,6 @@
 **[14:26 – 14:46]**
 **EN:** something like that. So what share of your um real operating cost is the part nobody puts into a press release. We are actually quite close to the ratio we already know from our traditional transport industry. um around 20% I think for the operating effort dedicated to this kind of activities that you
 **中文：** 那么， um实际运营成本的份额是没有人放入新闻稿的部分。我们实际上已经非常接近我们在传统运输业中已经知道的比例。嗯，我认为对于您致力于此类活动的运营投入，
-
 
 ## 为什么 WeRide 或 Renault 不自己做
 
@@ -346,7 +330,6 @@
 **EN:** authorities and political decision makers it's not easy and uh I don't think they they they they are ready to to take this job. So maybe one part of the answer is that it's really not the most shining job to do and maybe not the way that to create a lot of values that they need for their finance man or
 **中文：** 当局和政治决策者，这并不容易，嗯，我不认为他们他们他们已经准备好接受这份工作。因此，也许答案的一部分是，这真的不是最出色的工作，也许不是为他们的财务人员或
 
-
 ## Valence 2025：与 WeRide 的合作怎么谈成
 
 **SECTION_NOTE**
@@ -367,7 +350,6 @@
 **[16:25 – 16:47]**
 **EN:** market not too big not too small with a lot of experiences. uh that's experiences we had already build uh up autonomous mobility and combined with the expertise of of our team with an international environment because a lot of part of my team speak better English than me. So uh it will be easier to to
 **中文：** 市场不要太大，不要太小，有很多经验。嗯，这就是我们已经建立了自动驾驶出行的经验，并与我们团队在国际环境中的专业知识相结合，因为我的团队中的很多人都比我更好地说英语。因此，呃，这将更容易
-
 
 ## 为什么是这条线路，以及成为「代言人」的乘客
 
@@ -403,7 +385,6 @@
 **EN:** win the the business. Absolutely. So they had more or less the same experience than like people in Waymo. So I often read in reports that if you once drive a Waymo then you are like this is amazing. I never want to drive another vehicle again. It's like the same for your bus route.
 **中文：** 赢得业务。当然。所以他们的体验与Waymo中的人大致相同。所以我经常在报告中读到，如果你曾经驾驶过Waymo ，那么你就会觉得这太棒了。我再也不想开车了。您的巴士路线也是如此。
 
-
 ## 三个月拿到无人驾驶许可
 
 **SECTION_NOTE**
@@ -424,7 +405,6 @@
 **[19:26 – 19:46]**
 **EN:** that they ask us. Uh we prepare uh the the good application. So it's easier to to to discuss and to obtain the authorization if you are ready and you have really experimented of this kind of part of the process. So for us it was not a shortcut. It was really the result of several years of experience and
 **中文：** 他们问我们。呃，我们准备好了呃，好的应用程序。因此，如果您已经做好准备，并且您已经真正尝试了流程中的此类部分，则更容易讨论和获得授权。所以对我们来说，这不是一条捷径。这确实是多年经验的结果，
-
 
 ## 把一台「中国产」robobus 改造成欧洲版
 
@@ -460,7 +440,6 @@
 **EN:** ride in Europe and we have very fast for this new operation because we have accumulate a lot of experiences for the first deployment and I think that the solution is both solution between beti and WeRide is very clear for the European market. Yeah. So it's super interesting. Can you
 **中文：** 在欧洲，我们对这项新业务的速度非常快，因为我们在第一次部署时积累了很多经验，我认为解决方案是beti和WeRide之间的解决方案，对欧洲市场来说非常清楚。是啊，所以非常有趣，你能
 
-
 ## Navya、EasyMile、WeRide：20 项指标的操作方框架
 
 **SECTION_NOTE**
@@ -491,7 +470,6 @@
 **EN:** different criteria more than 20 and after we have a lot of question a lot of test to uh to assess the technology. But um we we are moving away from simply question which technology drive best to real question for us is which technology is the easiest safest and most efficient to operate that's we search actually we
 **中文：** 不同的标准超过20个，在我们有很多问题之后，需要进行很多测试来评估这项技术。但是，我们正在摆脱简单的问题，即哪种技术最适合我们，真正的问题是哪种技术是最简单、最安全、最有效的操作，我们实际上是在搜索
 
-
 ## Roland-Garros 2026：100% beti 运营
 
 **SECTION_NOTE**
@@ -518,7 +496,6 @@
 **EN:** beti as an operating partner and second it shows that our technology is genuinely portable. It can be deployed in Europe and operated locally by European partner without rolling a lot of WeRide teams for day-to-day operation and services. So I think it's a good issue for us and also for them
 **中文：** beti作为运营合作伙伴，其次它表明我们的技术是真正可移植的。它可以在欧洲部署，并由欧洲合作伙伴在当地运营，而无需大量WeRide团队进行日常运营和服务。所以我认为这对我们和他们来说都是个好问题
 
-
 ## 客户是谁、谁付钱
 
 **SECTION_NOTE**
@@ -544,7 +521,6 @@
 **EN:** but not for operations. So I think it's very important to separate the bus. Our operation increasingly driven by commercial demand while public innovation funding still helps us to accelerate of some of technology development for example around cybersecurity because we have a
 **中文：** 但不适用于运营。因此，我认为将巴士分开非常重要。我们的运营越来越受到商业需求的推动，而公共创新资金仍然有助于我们加速一些技术开发，例如围绕网络安全的技术开发，因为我们有一个
 
-
 ## 比有人驾驶便宜约 30%，但有前提
 
 **SECTION_NOTE**
@@ -565,7 +541,6 @@
 **[26:46 – 27:07]**
 **EN:** you move from 5 days a week to 7 days a week the economics can improve very quickly when uh when there is no safety operator on board. I think that um with this kind of condition believe the operator the operating cost can be around 30% lower than a conventional service with a with a driver. So the
 **中文：** 您从每周5天改为每周7天，当车上没有安全员时，经济可以很快得到改善。我认为，在这种情况下，运营商的运营成本可以比有司机的传统服务低30%左右。所以
-
 
 ## 当你的供应商倒下
 
@@ -598,7 +573,6 @@
 **EN:** American technology other other origin that is also part of what makes beti technology agnostic I used very several times this time agnostic technology provider and suppliers because I think that we will have success with different partner not only with one and uh it will be very important for us also because we
 **中文：** 美国技术的其他来源也是使 beti 「技术无关」的一部分我这次使用了几次技术无关的供应商和供应商，因为我认为我们将与不同的合作伙伴取得成功，不仅仅是一个合作伙伴，呃，这对我们来说也非常重要，因为我们
 
-
 ## 欧洲大型运营商：是客户，不是竞争对手
 
 **SECTION_NOTE**
@@ -623,7 +597,6 @@
 **[29:44 – 30:09]**
 **EN:** they will have more opportunity than than us. So rather to speculate today about who might compete with whom and other things. I think that uh it we will need to see and wait for the the first large scale deployment and uh after that uh I think that we will have a place on the on the market and our respective
 **中文：** 他们将比我们有更多的机会。因此，今天我们来猜测谁可能与谁以及其他事物竞争。我认为，呃，我们需要看到并等待第一次大规模部署，呃，在那之后，我认为我们将在市场上占有一席之地，我们各自的
-
 
 ## 2030 目标：2,000 个 HyperVision 许可
 

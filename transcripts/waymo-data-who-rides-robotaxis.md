@@ -1,13 +1,10 @@
-
 ## Introduction: unlocking real-world insights in autonomous driving
 
 **[00:00 – 00:33]**
 **EN:** Welcome to Autonomy Insiders, the show where global industry leaders in autonomous driving impact their real world insights. Today with William Riggs. It doesn't take traditional venture capital, and we see people at conferences, we see people on podcasts, et cetera, that I wish would take my finance class, because they need to understand that venture capital serves a specific purpose in market scaling.
 **中文：** 欢迎来到 Autonomy Insiders，该节目将展示自动驾驶领域的全球行业领导者影响他们对现实世界的见解。今天和威廉·里格斯一起。它不需要传统的风险投资，我们在会议上看到人们，我们在播客上看到人们等等，我希望他们能够参加我的金融课程，因为他们需要了解风险投资在市场扩展中服务于特定目的。
 
-
 ## William Riggs's background and unique perspective
-
 
 ## The true challenge of autonomous mobility: systems integration & political economy
 
@@ -19,7 +16,6 @@
 **EN:** He has spent time inside companies, agencies, and city halls on both sides of the Atlantic. William Riggs, or Billy, as most people in the industry know him, has been asking a question that most people in autonomous mobility would rather avoid. Not when will the technology work, but what happens once it does, and we have to fit it into a city that wasn't built for it. So I want to unpack three pieces of his recent work today.
 **中文：** 他曾在大西洋两岸的公司、机构和市政厅工作过。威廉·里格斯（William Riggs），或者业内大多数人都知道的比利（Billy），一直在问一个大多数自动驾驶汽车领域的人都宁愿回避的问题。不是技术何时发挥作用，而是一旦发挥作用后会发生什么，我们必须将其融入到一个并非为此而建造的城市中。所以今天我想解开他最近的三件作品。
 
-
 ## Fitting AVs into urban systems beyond software
 
 **[01:31 – 01:57]**
@@ -30,13 +26,11 @@
 **EN:** And Billy, welcome to Autonomy Insiders, and I'm so happy to have you on the show today. It's really a pleasure. Thanks so much. So before we get into any one project, I want to start with the thesis that runs underneath all of them. So your working paper opens with a claim that cuts against 10 years of industry narrative.
 **中文：** 比利，欢迎来到 Autonomy Insiders，我很高兴您今天参加节目。真是一种享受。非常感谢。因此，在我们开始任何一个项目之前，我想从所有这些项目背后的论文开始。因此，你的工作论文一开始就提出了一个与 10 年行业叙述相悖的主张。
 
-
 ## How AVs scale through infrastructure, street, and money
 
 **[02:18 – 02:35]**
 **EN:** You say autonomous ability isn't primarily a technology problem. It's a systems integration and political economy problem. So AVs behave less like software and more like infrastructure. So could you make the case for us in plain terms and why is that one distinction to hold ballgame? Yeah.
 **中文：** 你说自主能力主要不是技术问题。这是一个系统整合和政治经济问题。因此，自动驾驶汽车的行为不太像软件，而更像基础设施。那么您能否用简单的语言为我们解释一下为什么这是举办球赛的一个区别？是的。
-
 
 ## Why vehicle technology alone isn't enough for scaling
 
@@ -52,7 +46,6 @@
 **EN:** institutions. But there are still questions when it comes down to the street, when it comes down to the business model, and figuring out those questions will help the scaling process evolve quicker. And that's really the theory in terms of the city interface that I've been talking about, this idea that AVs are a piece of infrastructure, not necessarily software.
 **中文：** 机构。但当涉及到商业模式时，仍然存在一些问题，而弄清楚这些问题将有助于扩展过程更快地发展。这确实是我一直在谈论的城市界面的理论，即自动驾驶汽车是基础设施的一部分，不一定是软件。
 
-
 ## Institutions, city policies, and the vehicle-infrastructure relationship
 
 **[04:02 – 04:24]**
@@ -63,7 +56,6 @@
 **EN:** What type of streets and how do we frame the streets that these vehicles are allowed to ride on? And to a certain degree, the vehicle may change over time. There's nothing that guarantees that Waymo in five years would be operating the same vehicle, let alone Wave, let alone Zoox, let alone Pony. To summarize, I don't think it has as much to do with pushing code.
 **中文：** 什么类型的街道以及我们如何设计允许这些车辆行驶的街道？在某种程度上，车辆可能会随着时间的推移而发生变化。没有任何东西可以保证 Waymo 在五年内会运行同样的车辆，更不用说 Wave，更不用说 Zoox，更不用说 Pony了。总而言之，我认为这与推送代码没有太大关系。
 
-
 ## Vehicles as infrastructure components, not just software
 
 **[04:45 – 05:08]**
@@ -73,7 +65,6 @@
 **[05:08 – 05:28]**
 **EN:** But if that's true, then the venture capital thesis that funded this entire industry was built maybe on a wrong mental model. Is that what you're saying? Well, I think the venture capital had to start somewhere. So as a part of our work, we really make a point to emphasize that capital has many different types.
 **中文：** 但如果这是真的，那么为整个行业提供资金的风险投资论文可能是建立在错误的思维模型之上的。你是这么说的吗？嗯，我认为风险投资必须从某个地方开始。因此，作为我们工作的一部分，我们确实强调资本有许多不同的类型。
-
 
 ## Rethinking venture capital: from core tech to systemic support
 
@@ -97,7 +88,6 @@
 **EN:** And as a result, didn't expect that this was going to require a longer period to achieve a return than traditional venture capital would require. So because there was a little bit of a fantasy that this would be a frictionless process. And that's just not the case. It's driving in complex urban environments in malls more than just the colony. So that's also why you wrote operations is the true bottleneck and not the AI.
 **中文：** 结果，没想到这需要比传统风险投资更长的时间才能获得回报。因为有一点幻想，这将是一个无摩擦的过程。但事实并非如此。它在复杂的城市环境中行驶，在商场中行驶，而不仅仅是在殖民地。所以这也是为什么你写的操作才是真正的瓶颈，而不是人工智能。
 
-
 ## Operations over AI: fleet management, maintenance, edge-case handling
 
 **[07:50 – 08:11]**
@@ -111,7 +101,6 @@
 **[08:44 – 09:24]**
 **EN:** The pinch points are when the vehicle encounters a situation that it had not encountered before and makes the appropriate decision to disengage from its operational design domain, the ODD. And it goes to these issues of the car, quote unquote, freezing, maybe a media depiction, but in reality, we don't know the full situation. And the issue there is that public perception is not many times the reality of an automated vehicle doing the best it can to deliver a safe and we could argue arguably sustainable
 **中文：** 关键点是当车辆遇到以前从未遇到过的情况并做出适当的决定以脱离其操作设计域（ODD）时。这涉及到汽车的这些问题，引用不引用，冻结，也许是媒体的描述，但实际上，我们不知道完整的情况。问题在于，公众的看法并不符合自动驾驶汽车尽最大努力提供安全保障的现实，我们可以说这是可持续的
-
 
 ## The misperception about safety and real user motivations
 
@@ -134,7 +123,6 @@
 **[11:03 – 11:25]**
 **EN:** So maybe start with the cruise one. So in the cruise pilot, you found 56% of AV rides substituted for a rideshare with Waymo transit credit program, 50% of recipients told you they would have otherwise taken Uber or Lyft. So I think that's a quite remarkable, stable substitution pattern here across the two different operators.
 **中文：** 所以也许可以从游轮开始。因此，在邮轮试点中，您发现 56% 的 AV 乘车服务取代了 Waymo 交通信用计划的共享乘车服务，50% 的接受者告诉您，否则他们会选择 Uber 或 Lyft。所以我认为这是两个不同运营商之间非常显着、稳定的替代模式。
-
 
 ## Demand and mode shift findings from Cruise and Waymo studies
 
@@ -162,7 +150,6 @@
 **EN:** efficiently, you listen to select customers. And this is again, kind of one of Christensen's theories. Now, back to your question that this idea that people had long been thrown out that, that people, as they adopted automated vehicles, these would be, these would just be new trips. These would be trips that wouldn't, that would take on new customers, whether
 **中文：** 您可以有效地倾听精选客户的意见。这又是克里斯滕森的理论之一。现在，回到你的问题，人们早已抛弃了这种想法，当人们采用自动驾驶汽车时，这些将只是新的旅行。这些旅行不会，但会吸引新客户，无论
 
-
 ## AVs in reducing car ownership and expanding transit
 
 **[13:55 – 14:25]**
@@ -188,7 +175,6 @@
 **[16:04 – 16:30]**
 **EN:** the surface of that, it's, it's the idea of convenience, wait time, safety. Some of these other factors that an automated vehicle provides and particularly in this cruise study was interesting because it was in nighttime hours and we know from our work now that our, our female passengers, the women in the study really responded to automated driving as opposed to human driving, just because of all the issues
 **中文：** 从表面上看，这是便利、等待时间、安全的理念。自动驾驶汽车提供的其他一些因素，特别是在这项巡航研究中，很有趣，因为当时是在夜间，我们从我们的工作中知道，我们的女性乘客，研究中的女性确实对自动驾驶做出了反应，而不是人类驾驶，只是因为所有问题
-
 
 ## How AVs serve underserved populations and fill transit gaps
 
@@ -256,7 +242,6 @@
 **EN:** better accessibility or something? Yeah. I'm very cautious with the term induced demand because it's a phrase that people throw around without thinking through the populations that are being served and what the purpose of that service is.
 **中文：** 更好的可访问性还是什么？是的。我对诱导需求这个词非常谨慎，因为人们在使用这个词时没有考虑到所服务的人群以及该服务的目的是什么。
 
-
 ## Induced demand versus latent demand in AV mobility
 
 **[21:48 – 22:10]**
@@ -310,7 +295,6 @@
 **[25:17 – 25:30]**
 **EN:** And that in itself works against this induced demand theory. In my club sense, and you also mentioned that it's maybe latent demand serving something on the outside. And what I found interesting in your
 **中文：** 这本身就违背了诱导需求理论。在我的俱乐部意识中，你也提到可能是潜在的需求，为外部服务。我发现你的有趣之处
-
 
 ## Passenger safety perceptions and industry narratives
 
@@ -401,7 +385,6 @@
 **[30:32 – 30:44]**
 **EN:** it was $3 per ride that was then designed to mimic the Bay Area transit fare. And what is your opinion? So why did Waymo do this? Is it this kind of a goodwill PR exercise, or is it
 **中文：** 每次乘车费用为 3 美元，当时是为了模仿湾区的交通票价而设计的。您有何看法？那么 Waymo 为何要这么做呢？这是一种善意的公关活动，还是
-
 
 ## The Waymo Transit Credit pilot and city collaboration
 
@@ -548,7 +531,6 @@
 **[36:42 – 36:50]**
 **EN:** transit credit model translate over there as well? Or is it more solving a uniquely American problem? Well, I have to
 **中文：** 交通信贷模式也翻译在那里吗？或者它更多的是解决美国特有的问题？好吧，我必须
-
 
 ## Urban curb management's political and infrastructural dimensions
 
@@ -719,7 +701,6 @@
 **[42:36 – 42:43]**
 **EN:** park car maintains its stronghold on a curb. So why has the curb proven so politically immovable? And when almost every player
 **中文：** 公园车在路边维持其据点。那么，为什么这一限制在政治上如此不可动摇呢？而当几乎每个玩家
-
 
 ## The curb as infrastructure and governance challenge
 
@@ -899,7 +880,6 @@
 **EN:** where to compete is the consumer facing robot taxi app than already a losing position. Yeah, this is interesting. There's a
 **中文：** 面对消费者的机器人出租车应用程序的竞争方向已经处于劣势。是的，这很有趣。有一个
 
-
 ## The capital landscape: from venture to private and public investment
 
 **[49:19 – 49:30]**
@@ -1025,7 +1005,6 @@
 **[53:34 – 53:42]**
 **EN:** your opinion? Yeah, arguing this is basically like also matching kind of where in the value stack you sit. And one of the
 **中文：** 你的意见？是的，争论这基本上就像匹配你在价值堆栈中的位置。而其中之一
-
 
 ## Market timing: where industry and government strategies misalign
 
@@ -1177,7 +1156,6 @@
 **EN:** So right now, which dimension is the furthest ahead? And which one is the real binding constraint on scaling?
 **中文：** 那么现在哪个维度最靠前呢？哪一项才是对扩展的真正约束力？
 
-
 ## Scaling challenges: integration, business models, operational maturity
 
 **[59:23 – 59:34]**
@@ -1268,7 +1246,6 @@
 **EN:** faster. And if you look five years from now, we look back at 2026 as one of the pivotal years for autonomous mobility. What's the one decision
 **中文：** 快点。如果你展望五年后，我们会发现 2026 年是自动驾驶出行的关键年份之一。唯一的决定是什么
 
-
 ## European vs. American models: hybrid approaches
 
 **[63:02 – 63:11]**
@@ -1315,7 +1292,6 @@
 **EN:** infrastructure capital, your operational capital. They're using a different kind of capital. It's a high risk capital and they may fail.
 **中文：** 基础设施资本，您的运营资本。他们使用的是不同类型的资本。这是高风险资本，他们可能会失败。
 
-
 ## Critical decisions for 2026+: infrastructure, regulation, public-private roles
 
 **[64:49 – 64:58]**
@@ -1329,7 +1305,6 @@
 **[65:06 – 65:13]**
 **EN:** to thank you for all your insights that you shared with us today, that you took the time to come on the show. And yeah, I think we definitely need
 **中文：** 感谢您今天与我们分享的所有见解，感谢您花时间参加节目。是的，我认为我们绝对需要
-
 
 ## Final thoughts: the future of trusted, scalable autonomous mobility
 

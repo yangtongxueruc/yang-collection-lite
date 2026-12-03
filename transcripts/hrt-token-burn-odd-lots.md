@@ -1,4 +1,3 @@
-
 ## 开场：现场秀与「两集连播」计划
 
 **SECTION_NOTE**
@@ -47,7 +46,6 @@
 **EN:** Talked about all things implementing AI, GPUs, all that stuff within the context of a trading shop. Take a listen. -Joe, This is your dream, right? You finally get to do a two-part episode. This is the thing I always think about, which is that after every episode we do, I'm like, ‘Oh, there's a question I wish I had.’ So we had Iain on sometime last year. So the last round was easy and this one will be tough. That's I'm a little worried about what's going to start first before we, you know, talk about what you do etc..
 **中文：** 谈论了所有实现人工智能、GPU 的事情，以及贸易商店背景下的所有东西。听听。 -乔，这是你的梦想，对吗？你终于可以制作两部分的剧集了。这是我一直在思考的事情，那就是，在我们完成每一集之后，我都会想，“哦，有一个问题我希望我有。”所以去年的某个时候我们让伊恩出演。所以上一轮很容易，这一轮会很艰难。我有点担心在我们谈论你所做的事情之前首先要开始什么。
 
-
 ## 遗留问题：HRT 能否推出自己的大模型
 
 **SECTION_NOTE**
@@ -71,7 +69,6 @@
 **[05:07 – 05:31]**
 **EN:** So fast. I don't know how you keep up with that, but many people believe that it's possible. I I'm not so sure I'm one of those people there. Okay, so speaking of things moving so fast, my first question is slightly different. I looked up your Twitter feed. Oh no. Before you came on the show, your last tweet before today was, and I quote, feel this every day worry at some sort of AI induced delirium.
 **中文：** 这么快。我不知道你是如何坚持下来的，但很多人相信这是可能的。我不太确定我是那里的人之一。好吧，说到事情进展如此之快，我的第一个问题略有不同。我查了你的推特。哦不。在你参加节目之前，我引用你今天之前的最后一条推文，每天都对某种人工智能引起的精神错乱感到担忧。
-
 
 ## 「AI 引发的谵妄」与指数级进展
 
@@ -97,7 +94,6 @@
 **EN:** Well, give us delirium, probably. But you must give us an example then, because, you know, obviously those of us using just the regular models, obviously the improvements in capabilities from one year to another are mind blowing. But from the perspective of like, okay, the application of AI within the trading context, what is something that you can do in 2026 that and say 2024 you would not have been able to anticipate? I think it's one way.
 **中文：** 好吧，也许让我们陷入谵妄。但你必须给我们举一个例子，因为，你知道，显然我们这些只使用常规模型的人，显然一年到另一年的功能改进是令人兴奋的。但从人工智能在交易环境中的应用的角度来看，有哪些事情是你在 2026 年可以做而在 2024 年却无法预料到的呢？我认为这是一种方式。
 
-
 ## 统一模型横跨所有市场：2026 vs 2024
 
 **SECTION_NOTE**
@@ -122,7 +118,6 @@
 **EN:** There can only be one thing because there were already two. They could just coexist, right? Anyway, sorry, I'm just picking apart your analogy. You mentioned a new model released. When a new model gets released, like, what is the first thing you do at Hudson River trading to evaluate it? And how do you actually compare them to the existing ones?
 **中文：** 只能有一件事，因为已经有两件事了。他们可以共存，对吗？不管怎样，抱歉，我只是在驳斥你的比喻。您提到了发布的新型号。当一个新模型发布时，你在哈德逊河交易公司做的第一件事是评估它？您如何将它们与现有的进行比较？
 
-
 ## 如何评估新模型：从「假启动」到 Opus 4.5
 
 **SECTION_NOTE**
@@ -143,7 +138,6 @@
 **[10:20 – 10:51]**
 **EN:** Why not ask AI agents to, to do that and compare them against humans, like a little sort of battle and, it's it's they're like, I don't know, intern intern level AI perhaps. I would be the thing is, like, would I would I think it'll be in a year and I would not want to make a bold claim, but it would still be internal level. Yeah. So when we think about investing in general, even within sort of like classical quant trading going back decades, there's often it might be quant but there's some intuition behind it.
 **中文：** 为什么不要求人工智能代理这样做，并将它们与人类进行比较，就像一场小小的战斗，它们就像，我不知道，也许是实习生级别的人工智能。我会的事情是，我会认为这会在一年内完成，我不想做出大胆的声明，但这仍然是内部层面的。是的。因此，当我们考虑一般投资时，即使是在几十年前的经典量化交易中，通常它可能是量化的，但背后有一些直觉。
-
 
 ## 还需要人类直觉故事吗？纯回测世界的到来
 
@@ -174,7 +168,6 @@
 **EN:** Although it sounds crazy right. It sounds like I delirium when I say it, but I feel like there's some sense that that could be true. But at some point I can't predict. So at the very short timescale, people accept this already, right? Like I can't tell you the price of like a stock in a minute, and no one would really reasonably expect any human to do so, even if they had the order book and spent all the time in the road staring at it.
 **中文：** 虽然这听起来很疯狂。当我这么说的时候，听起来像是我在胡言乱语，但我觉得有某种感觉这可能是真的。但在某些时候我无法预测。所以在很短的时间内，人们已经接受了这一点，对吗？就像我无法在一分钟内告诉你一只股票的价格一样，没有人会真正合理地期望任何人这样做，即使他们有订单簿并且花了所有时间在路上盯着它。
 
-
 ## 短周期与长周期：为什么模型可理解性不重要
 
 **SECTION_NOTE**
@@ -204,7 +197,6 @@
 **EN:** And you can if you're only taking slices through it and to understand aspects of it. You know, we had this emergent phenomenon. We saw where it felt like the model kind of understood meme stocks from first principles. Say more about it. Well, you know, like quantum stocks, and crypto stocks, being kind of adjacent in stock space. And of course, from a fundamentals perspective, this has no right.
 **中文：** 如果你只是剖析它并理解它的各个方面，你就可以做到。你知道，我们有这种新兴现象。我们看到了模型从第一原理中理解模因股票的感觉。多说一点吧。嗯，你知道，就像量子股票和加密股票一样，在股票空间上是相邻的。当然，从基本面的角度来看，这是没有权利的。
 
-
 ## 「魔法模型」的可解释性：meme 股票聚类
 
 **SECTION_NOTE**
@@ -229,7 +221,6 @@
 **[16:07 – 16:34]**
 **EN:** That's a that was was a risk management story on the AI. If you just give up all control to just the magic prediction. So you said something until the last time we interviewed you, which is very important. First of all, I feel like in the quote, AI trade unquote, people are obsessed with like, what's the bottleneck now? Right? And because whatever the bottleneck is, you probably sell for a lot more money. You said on the last time we talked to you, the chips themselves are were not actually a major constraint for you, and that it was more like
 **中文：** 这是一个关于人工智能的风险管理故事。如果你只是放弃所有控制权，只专注于魔法预测。所以直到我们上次采访你之前你都说了一些话，这非常重要。首先，我觉得在报价方面，人工智能贸易取消报价，人们痴迷于这样的问题，现在的瓶颈是什么？正确的？因为无论瓶颈是什么，你都可能卖得更多钱。上次我们与您交谈时您说过，芯片本身实际上并不是您的主要限制，而更像是
-
 
 ## 瓶颈转移：芯片 → 电力与数据中心
 
@@ -259,7 +250,6 @@
 **[18:13 – 18:33]**
 **EN:** And then as they're hungry and hungry for more compute, they had to go out and find it wherever they could. And, I would say we are in exactly the same boat. You just can't be picky. It's like you've got, like, a megawatt there. I'll take it. And it could be, you know, not in terms that are super favorable to you, because we'll say more about that. How are you actually going out and sourcing this stuff?
 **中文：** 然后，当他们渴望更多的计算时，他们不得不出去尽可能地找到它。而且，我想说我们在同一条船上。你就是不能挑剔。就像你有一兆瓦一样。我要买它。你知道，这可能不是对你非常有利的术语，因为我们会对此进行更多讨论。您实际上是如何出去采购这些东西的？
-
 
 ## 采购算力：新云、对手方风险与 CDS
 
@@ -302,7 +292,6 @@
 **EN:** We weren't there asking for it, and, they didn't exist to sell it. And so the only rock is Nvidia, I guess, extremely well-capitalized entity who, is not going anywhere and is making, like, GPUs. And, we have a very positive relationship with them. And I think that is also a material factor. How much optionality do you actually have on GPUs now? Like if you say you want to prioritize latency or throughput, like, can you get the chips that you need to specify on one of those things?
 **中文：** 我们没有去那里索要它，而且他们的存在也不是为了出售它。因此，我猜，唯一的基石是英伟达，这是一家资本极其雄厚的实体，它不会去任何地方，而是在制造 GPU 等产品。而且，我们与他们有着非常积极的关系。我认为这也是一个物质因素。现在 GPU 实际上有多少选择余地？例如，如果您说要优先考虑延迟或吞吐量，例如，您可以获得需要在其中一项上指定的芯片吗？
 
-
 ## GPU 可选性与自研芯片
 
 **SECTION_NOTE**
@@ -331,7 +320,6 @@
 **[23:09 – 23:33]**
 **EN:** But you know, if you are using TPUs, you're also kind of entering a very close relationship with Google. So I'm feeling a vendor lock in. It's it's a complicated thing if you go down that path. But if you're compute hungry like the Neo labs I mean I the labs you'll take what you can get. I think anthropic takes TPUs, Trainium and GPUs. You know they need them all. Maybe we'll create a little bit of controversy here, because later on, in a little bit,
 **中文：** 但你知道，如果你使用 TPU，你也就与 Google 建立了非常密切的关系。所以我感觉供应商锁定了。如果你走这条路，那就是一件复杂的事情。但如果你像 Neo 实验室一样渴望计算，我的意思是我的实验室你会得到你能得到的东西。我认为人类需要 TPU、Trainium 和 GPU。你知道他们都需要它们。也许我们会在这里制造一点争议，因为稍后，过一会儿，
-
 
 ## 算力期货：Compute Exchange 与对冲需求
 
@@ -366,7 +354,6 @@
 **EN:** like, the type of compute you need from a specific data center that has like literally, I think dozens if not hundreds of parameters at the moment. So maybe we can get a demonstration from Carmen. What is your token spend? Yeah, at the moment, is it bigger than Joe's, I hope. So I, I struggle I, I, I think I what is my average. I think it's on the order of 100, $200 a day, per employee, per person on my team.
 **中文：** 就像，您需要从特定数据中心获得的计算类型，从字面上看，我认为目前有数十个甚至数百个参数。所以也许我们可以从卡门那里得到一个示范。您的代币支出是多少？是的，目前，我希望它比乔的大。所以我，我挣扎我，我，我想我的平均水平是多少。我认为我团队中每名员工每天的花费约为 100 至 200 美元。
 
-
 ## Token 支出：每人每天 100-200 美元
 
 **SECTION_NOTE**
@@ -396,7 +383,6 @@
 **EN:** And that's like the original seed of the mind virus was AI. So there's a little stuff, stuff like that. But our token spending is going to go up. I mean, that's almost guaranteed. And yeah, we're getting value out of it. Maybe not to productivity, but I talked to someone who said that team is 50% more productive.
 **中文：** 这就像心灵病毒的原始种子就是人工智能一样。所以有一些小东西，诸如此类的东西。但我们的代币支出将会增加。我的意思是，这几乎是肯定的。是的，我们正在从中获得价值。也许不是生产力，但我和某人交谈过，他说团队的生产力提高了 50%。
 
-
 ## Token 贫富分化：加速的复利效应
 
 **SECTION_NOTE**
@@ -412,7 +398,6 @@
 **[28:53 – 29:17]**
 **EN:** As you have more success, you make more money, you're more willing to eat. Now $1,000 a day per person for token spend, you go even faster. And this feeling again of compounding acceleration, which might be delirium, but you could make an argument for why it's it could be a real effect instead of more winner take all contexts where speed of improvement is is like the key thing. There's a story there, I think. Or delirium I don't know.
 **中文：** 当你取得更大的成功，你赚更多的钱，你就更愿意吃饭。现在每人每天 1,000 美元的代币消费，您的速度更快。这种复合加速的感觉可能是疯狂的，但你可以争论为什么它可能是一个真正的效果，而不是更多赢家通吃的所有情况，其中改进速度是关键。我想这里面有一个故事。或者我不知道是谵妄。
-
 
 ## 人才竞争：万亿实验室与 HRT 的处境
 
@@ -455,7 +440,6 @@
 **[32:17 – 32:38]**
 **EN:** want clearly and without confounding factors. And that is a skill that can be learned. And there's not evenly distributed in the population. And I would argue that it's shot up in value simply because of AI. So I like to think of myself as one of these people though. So that could be the delirium talking, I don't know. All right. Iain Dunning, we could talk for like, two more hours.
 **中文：** 想要清楚并且没有混淆因素。这是一项可以学习的技能。而且人口分布不均匀。我认为它的价值仅仅因为人工智能而飙升。所以我喜欢将自己视为这些人中的一员。所以这可能是谵妄之言，我不知道。好的。伊恩·邓宁（Iain Dunning），我们还可以再聊两个小时。
-
 
 ## 尾声与致谢
 

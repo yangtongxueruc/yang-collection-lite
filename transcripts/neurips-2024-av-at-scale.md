@@ -1,6 +1,4 @@
-
-**SLIDE** slides/7gXa6my61sSOk2yh.webp || Title slide: AI for Autonomous Driving at Scale (Waymo, Distinguished Engineer, Announcer) || 标题：AI for Autonomous Driving at Scale（Waymo 杰出工程师）
-
+![标题：AI for Autonomous Driving at Scale（Waymo 杰出工程师）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/7gXa6my61sSOk2yh.webp)
 
 ## 开场与 Waymo 使命
 
@@ -22,11 +20,9 @@
 **EN:** I've only been at Waymo for the past six months or so, so none of this work is my work. I'm really the spokesperson. All the credit goes to the wonderful team that has been toiling at this research for many, many years and really pushing the state of the art
 **中文：** 我只在 Way Mo 工作了六个月左右，所以这些工作都不是我的工作。我确实是代言人。所有的功劳都归功于这个出色的团队，他们多年来一直致力于这项研究，并真正推动了最先进的技术发展
 
+![AI for Autonomous Driving at Scale（Waymo，车辆图）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/B4O3gHLENpHhUqUJ.webp)
 
-**SLIDE** slides/B4O3gHLENpHhUqUJ.webp || AI for Autonomous Driving at Scale (Waymo logo, car) || AI for Autonomous Driving at Scale（Waymo，车辆图）
-
-
-**SLIDE** slides/QCgIofMHGNCV6IZJ.webp || AI for Autonomous Driving at Scale || AI for Autonomous Driving at Scale
+![AI for Autonomous Driving at Scale](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/QCgIofMHGNCV6IZJ.webp)
 
 **[01:26 – 02:00]**
 **EN:** and driving the performance of those systems to the place it is today. So, our goal at Waymo is to be the world's most trusted driver. And trust is something that you have to earn. It's a very important core value of our work. We're not just in the business of autonomy for the sake of convenience. We want to really build trust and improve the lives of people,
@@ -44,8 +40,7 @@
 **EN:** it can guarantee you that it will strongly impact the way you think about autonomy in general, to really experience it, makes a huge difference. We are serving now 150,000, more than 150,000 paid trip per week. Our expansions are a number of miles driven and customers served that's been expanding very,
 **中文：** 它可以向您保证，它将强烈影响您对自治的总体看法，真正体验它会产生巨大的变化。我们现在为 150,000 人次提供服务，每周超过 150,000 次付费旅行。我们的扩张是行驶了数英里，服务的客户数量一直在不断扩大，
 
-
-**SLIDE** slides/MuMUnJ5ivQGXs7gb.webp || Be the world's most trusted driver. || 成为世界上最值得信赖的司机
+![成为世界上最值得信赖的司机](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/MuMUnJ5ivQGXs7gb.webp)
 
 **[03:18 – 03:53]**
 **EN:** very rapidly in this past year. The feedback we're getting from customers is really good. Our goal is to be trusted, and that goes through being extremely safe and also being extremely transparent about how safety is really guiding the way we think about driving. So, we report very carefully any incidents that might happen,
@@ -59,9 +54,7 @@
 **EN:** where there is a lot of other drivers, and we try to mitigate the risks of other drivers behaving badly, but this is also an environment that's very dynamic and where we don't control all the factors. Next up, we're going to be expanding and bringing online new cars. So, this is a next generation car.
 **中文：** 这里有很多其他司机，我们试图降低其他司机行为不当的风险，但这也是一个非常动态的环境，我们无法控制所有因素。接下来，我们将扩大规模并推出在线新车。所以，这是下一代汽车。
 
-
-**SLIDE** slides/2C0F6KCzUMZw1TWi.webp || Now serving over 15,000,000 paid trips per week || 每周完成超过 1500 万次付费出行
-
+![每周完成超过 1500 万次付费出行](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/2C0F6KCzUMZw1TWi.webp)
 
 ## 规模化成果：每周 1500 万次付费出行
 
@@ -74,8 +67,7 @@
 **EN:** It's got better sensor, better compute, much lower cost, and it's really designed to really improve the rider experience in the context of a rider-hailing business. So, large doors, electric doors that can open automatically, lots of space inside, room for a lot of displays for people to see what's going on.
 **中文：** 它拥有更好的传感器、更好的计算能力、更低的成本，而且它的设计目的是真正改善网约车业务中的乘客体验。所以，大门很大，可以自动打开的电动门，里面有很多空间，可以放置很多显示器，让人们看到发生了什么。
 
-
-**SLIDE** slides/cDpySwfFrHp26Goq.webp || Waymo One is now safer for all, today — 81% fewer injury crashes, 72% fewer police-reported crashes, 57% fewer airbag crashes || Waymo One 现在对所有人更安全——伤害事故减少 81%、警方报告事故减少 72%、安全气囊弹出事故减少 57%
+![Waymo One 现在对所有人更安全——伤害事故减少 81%、警方报告事故减少 72%、安全气囊弹出事故减少 57%](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/cDpySwfFrHp26Goq.webp)
 
 **[05:14 – 05:33]**
 **EN:** It's a really nice car. So, let's talk about the tech. So, autonomous driving at the core is, you know, the simple formulation is really simple, right? You have a lot of sensors, you have LIDAR systems, you have vision systems, you have radar system,
@@ -89,9 +81,7 @@
 **EN:** but at the core, it's really about a two degrees of freedom system. And you may wonder why that is a hard problem. There are very few degrees of freedom. Well, all of it is about the sensing and understanding of the world. So, what makes it so challenging?
 **中文：** 但从本质上讲，它实际上是一个二自由度系统。您可能想知道为什么这是一个难题。自由度很少。嗯，所有这一切都是关于对世界的感知和理解。那么，是什么让它如此具有挑战性呢？
 
-
-**SLIDE** slides/UeIFPIBUNl3GVICq.webp || Introducing the Robot Experience Center — The Robot Generation Waymo Driver (Geely Zeekr vehicle) || 全新机器人体验中心——机器人世代 Waymo Driver（吉利 Zeekr 车辆）
-
+![全新机器人体验中心——机器人世代 Waymo Driver（吉利 Zeekr 车辆）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/UeIFPIBUNl3GVICq.webp)
 
 ## 机器人体验中心与下一代车辆
 
@@ -104,16 +94,13 @@
 **EN:** We have to deal with a very complex environment, right? The real world is unforgiving. You have a variety of weather conditions, you have very high multidimensional inputs, and a lot of agents on the roads that don't necessarily follow the rules,
 **中文：** 我们必须应对非常复杂的环境，对吗？现实世界是无情的。你有各种各样的天气条件，你有非常高的多维输入，路上有很多不一定遵守规则的代理，
 
-
-**SLIDE** slides/hxETklPLo0rMsfGi.webp || Interior of the next-generation Waymo vehicle || 下一代 Waymo 车辆内部
+![下一代 Waymo 车辆内部](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/hxETklPLo0rMsfGi.webp)
 
 **[06:35 – 06:56]**
 **EN:** and we have to adapt to any condition that can happen on the road, the nominal ones and the non-nominal ones, the things that, when things go wrong. We have very high performance requirements, right? It's obviously a safety-critical operation,
 **中文：** 我们必须适应路上可能发生的任何情况，名义上的和非名义上的，以及出问题时的情况。我们对性能的要求非常高，对吗？这显然是一个安全关键的操作
 
-
-**SLIDE** slides/VUyeDyC7vOKvkMPO.webp || Driving Agent drives the car; Protection is the always-on safety layer (cameras, lidar, radar) || 驾驶智能体负责开车；保护层作为全时安全兜底（相机、激光雷达、雷达）
-
+![驾驶智能体负责开车；保护层作为全时安全兜底（相机、激光雷达、雷达）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/VUyeDyC7vOKvkMPO.webp)
 
 ## 双子系统架构：驾驶智能体 + 保护层
 
@@ -135,8 +122,7 @@
 **EN:** So, here's just to frame things, a few examples of what you have to think about, right? This is, for example, a construction zone, you have cones, you have a difficult merge where you have to weave into the traffic and understand how to assert yourself in the lane.
 **中文：** 所以，这只是为了框架，举几个你必须考虑的例子，对吧？例如，这是一个建筑区，你有锥体，你有一个困难的合并，你必须融入交通并了解如何在车道上维护自己。
 
-
-**SLIDE** slides/YtumBX2Pyw7yLz3X.webp || Driving Agent: Learn from rich sensor data, understand and predict the environment, learn from human driver demonstrations || 驾驶智能体：从丰富的传感器数据学习，理解与预测环境，向人类司机示范学习
+![驾驶智能体：从丰富的传感器数据学习，理解与预测环境，向人类司机示范学习](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/YtumBX2Pyw7yLz3X.webp)
 
 **[07:53 – 08:10]**
 **EN:** You may have emergency vehicles that are blocking the roads that you need to go around. Here's a fun one. This is a truck that is going the other way, and you have to know that you have to back up and you have a car right behind that also needs to be nudged
@@ -174,8 +160,7 @@
 **EN:** as a general AI problem, right? You have a lot of sensors. You want to use this rich sensor input to understand and predict the environment you're in. You have a lot of human driver demonstrations that are generally very good.
 **中文：** 作为一个一般的人工智能问题，对吧？你有很多传感器。您希望使用这种丰富的传感器输入来理解和预测您所处的环境。您有很多人类驾驶员的演示，这些演示通常都非常好。
 
-
-**SLIDE** slides/WmoM3tinS8SXqMTR.webp || Transition slide (black with red dot) || 过渡页（黑底红点）
+![过渡页（黑底红点）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/WmoM3tinS8SXqMTR.webp)
 
 **[10:26 – 10:43]**
 **EN:** Humans are really good at driving. You want to learn from them. You don't want to learn bad practices if humans actually don't react in the right way in some circumstances, and that all can also happen. But in general, sort of being able to imitate humans
@@ -193,16 +178,13 @@
 **EN:** and then you hand it off to controls. And there are different ways to approach this. The way we look at perception is we aggregate everything into a bird's eye view map. It's a map centered around the autonomous vehicle that has a representation of all the agents on the scene
 **中文：** 然后将其交给控制人员。有不同的方法可以解决这个问题。我们看待感知的方式是将所有内容聚合成鸟瞰图。这是一张以自动驾驶汽车为中心的地图，代表了现场的所有代理
 
-
-**SLIDE** slides/MpkuLVHwLe1dZVlN.webp || Sensors feed both Driving and Protection subsystems (camera, lidar, radar) || 传感器同时服务于驾驶与保护两个子系统（相机、激光雷达、雷达）
+![传感器同时服务于驾驶与保护两个子系统（相机、激光雷达、雷达）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/MpkuLVHwLe1dZVlN.webp)
 
 **[11:34 – 11:51]**
 **EN:** and that enables us to do planning through intermediate outputs that describe the scenes. So it can be 3D object boxes, various attributes of the different agents, and occupancy grades and things like that. There are some pros and cons to having
 **中文：** 这使我们能够通过描述场景的中间输出进行规划。因此它可以是 3D 对象框、不同代理的各种属性以及占用等级等。有一些优点和缺点
 
-
-**SLIDE** slides/2f9wkjhKwaYUQ4TR.webp || Learn from the rich sensor data the world collects — understand & predict the environment, learn from human driver demonstrations || 从世界收集的海量传感器数据中学习——理解与预测环境，向人类司机示范学习
-
+![从世界收集的海量传感器数据中学习——理解与预测环境，向人类司机示范学习](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/2f9wkjhKwaYUQ4TR.webp)
 
 ## 感知模块：如何从数据中学习
 
@@ -220,32 +202,27 @@
 **EN:** this, in our experience, generalizes very well. You can validate things because you have a very succinct representation, and so you can simulate and do testing and do counterfactuals and do experiments with that data by just changing things
 **中文：** 根据我们的经验，这一点很好地概括了。您可以验证事物，因为您有一个非常简洁的表示，因此您可以模拟并进行测试，进行反事实，并通过更改事物来使用该数据进行实验
 
-
-**SLIDE** slides/8aTXD4vKlVgpEcRH.webp || Challenge: Generalization — need to learn much more than what one vehicle sees || 挑战：泛化——需要学习的内容远超过单车视角所见
+![挑战：泛化——需要学习的内容远超过单车视角所见](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/8aTXD4vKlVgpEcRH.webp)
 
 **[12:26 – 12:48]**
 **EN:** and asking questions about the data. And it's a really powerful feature to have. It really compresses the data in a way that enables us to change how we... the data mix between what is the responsibility of a perception subsystem
 **中文：** 并询问有关数据的问题。这是一个非常强大的功能。它确实以一种使我们能够改变感知子系统职责之间的数据混合的方式压缩数据
 
+![驾驶栈总览：传感器 → 感知 → 预测与规划 → 控制](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/wxOKU5XTJrlTtXFJ.webp)
 
-**SLIDE** slides/wxOKU5XTJrlTtXFJ.webp || Driving stack overview: Sensors → Perception → Prediction and Planning → Controls || 驾驶栈总览：传感器 → 感知 → 预测与规划 → 控制
-
-
-**SLIDE** slides/yip8NZyEHiRlEyw6.webp || Approach to learn from data (Perception highlighted) || 从数据中学习的方法（感知模块被高亮）
+![从数据中学习的方法（感知模块被高亮）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/yip8NZyEHiRlEyw6.webp)
 
 **[12:48 – 13:06]**
 **EN:** and the responsibility of a behavior modeling subsystem. Now, the cons of something like this is that obviously it can become more complicated. You have a lot of feature design. You need to design this representation. It's a lot more opinionated
 **中文：** 以及行为建模子系统的职责。现在，这样的事情的缺点是显然它会变得更加复杂。你有很多功能设计。您需要设计这个表示。更有主见
 
-
-**SLIDE** slides/tsmgWqf4H5Nau7nM.webp || Approach to learn from data: Intermediate Outputs — pose, velocities, intent, controls || 从数据中学习的方法：中间输出——位姿、速度、意图与控制信号
+![从数据中学习的方法：中间输出——位姿、速度、意图与控制信号](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/tsmgWqf4H5Nau7nM.webp)
 
 **[13:06 – 13:23]**
 **EN:** than if you didn't have these intermediate representations, and you need labels. So labels are kind of a... you need to be able to sort of label all the agents and all the interactions in the scene. It's a double-edged sword, right?
 **中文：** 如果你没有这些中间表示，并且你需要标签。所以标签有点......你需要能够对场景中的所有代理和所有交互进行分类。这是一把双刃剑，对吧？
 
-
-**SLIDE** slides/J2jB8f28V6CVTnpr.webp || How: imitation, representation learning, simulation testing, adversarial/synthetic data || 如何做：模仿学习、表征学习、仿真测试、对抗/合成数据
+![如何做：模仿学习、表征学习、仿真测试、对抗/合成数据](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/J2jB8f28V6CVTnpr.webp)
 
 **[13:23 – 13:38]**
 **EN:** So labeling can be expensive. On the other hand, once you have labels, you have a lot of signal, and you've got a lot of supervision that you can use to improve your system. So example of labels can be, for example,
@@ -263,15 +240,13 @@
 **EN:** And so having a representation enables us to learn those semantics is an important thing. So let's talk about sort of what are the various ingredients that make this kind of AI driving stack possible at scale. So first, model architectures. One of the big challenges with this problem setting
 **中文：** 因此，拥有表示使我们能够学习这些语义是一件重要的事情。那么让我们来谈谈使这种人工智能驾驶堆栈大规模成为可能的各种要素是什么。首先，模型架构。这个问题设置的一大挑战
 
-
-**SLIDE** slides/vlEMygnox08KCvgV.webp || Recap of how Perception learns from data || 感知模块如何从数据中学习的总结
+![感知模块如何从数据中学习的总结](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/vlEMygnox08KCvgV.webp)
 
 **[14:34 – 14:59]**
 **EN:** that we have with this taking lots of inputs, lighter and camera, and then compressing it into this bird's eye view representation is that the typical computer vision architectures, like confidence, are not really suited for those. The dense convolution, it's quadratic in the space
 **中文：** 我们需要大量输入、打火机和相机，然后将其压缩成鸟瞰图表示，典型的计算机视觉架构（例如信心）并不真正适合这些。密集卷积，在空间中是二次的
 
-
-**SLIDE** slides/byoQ79VzMPD8eUHg.webp || Section transition: Architect and Approach || 章节过渡：架构与方法
+![章节过渡：架构与方法](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/byoQ79VzMPD8eUHg.webp)
 
 **[14:59 – 15:18]**
 **EN:** that you have to cover. And we want to be able to cover really long distances at a very fine level of granularity. We want to have centimeter or millimeter level precision, but also cover hundreds of meters in terms of span. And then sparsity can help, but it's also a double-edged sword.
@@ -285,15 +260,11 @@
 **EN:** it's very hard to communicate between the different sparse entities, and you have to sort of do extra work for this. So we've kind of opted for those two are terrible. Let's do both and try to see if we can get the best of both worlds in some ways. So this swformer is a version of transformer architecture,
 **中文：** 不同稀疏实体之间的通信非常困难，您必须为此做一些额外的工作。所以我们选择了这两个，这两个都很糟糕。让我们两者都做，看看是否可以在某些方面两全其美。所以这个swformer是transformer架构的一个版本，
 
+![预测：关键点](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/lxJxUPcJ2sK9UsIu.webp)
 
-**SLIDE** slides/lxJxUPcJ2sK9UsIu.webp || Prediction: Keypoints || 预测：关键点
+![可扩展 AI 驾驶栈的基础——模型架构](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/mUFYqtND5u2JQTY1.webp)
 
-
-**SLIDE** slides/mUFYqtND5u2JQTY1.webp || The foundations for a Scalable AI Driving Stack — Model Architectures || 可扩展 AI 驾驶栈的基础——模型架构
-
-
-**SLIDE** slides/VEiPc3AudbhSU4gk.webp || Transformer architecture for Bird's-Eye-View processing? Scene generation, understanding, simulation || 用于鸟瞰视角处理的 Transformer 架构？场景生成、场景理解、场景仿真
-
+![用于鸟瞰视角处理的 Transformer 架构？场景生成、场景理解、场景仿真](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/VEiPc3AudbhSU4gk.webp)
 
 ## 预测：关键点
 
@@ -318,16 +289,13 @@
 **EN:** As you can see, the detections are extremely long range and have a lot of entities. I'm trying to see if I can replay it because that was short. You have a lot of entities in the scene, and the system is able to track them with very high degrees of fidelity.
 **中文：** 正如您所看到的，检测范围非常远并且有很多实体。我想看看是否可以重播，因为时间很短。场景中有很多实体，系统能够以非常高的保真度跟踪它们。
 
-
-**SLIDE** slides/79UEaivjciDEqkFD.webp || Transformer architecture for Bird's-Eye-View processing — scenarios || 用于鸟瞰视角处理的 Transformer 架构——应用场景
+![用于鸟瞰视角处理的 Transformer 架构——应用场景](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/79UEaivjciDEqkFD.webp)
 
 **[17:23 – 17:42]**
 **EN:** It's even more important at night. At night, lidars are extremely powerful, extremely low-light environment. You see there is an accident right in front of us there, and the system is able to identify that there are two cars that are right next to each other
 **中文：** 晚上就更重要了。在夜间，激光雷达的威力极其强大，光线极其微弱的环境下。你看我们前面发生了一起事故，系统能够识别出有两辆车紧挨着
 
-
-**SLIDE** slides/kJjgmUFxotPI3zrk.webp || Data scaling: Scale 0.1 → 0.5 → 1.0 → 2.0 → 5.0 (charts) || 数据规模：0.1 → 0.5 → 1.0 → 2.0 → 5.0（图表）
-
+![数据规模：0.1 → 0.5 → 1.0 → 2.0 → 5.0（图表）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/kJjgmUFxotPI3zrk.webp)
 
 ## 基础：模型架构——用于 BEV 的 Transformer
 
@@ -336,7 +304,6 @@
 - 同时支撑场景生成、场景理解、场景仿真
 - 潜在替代复杂的传统多阶段流水线
 **END_SECTION_NOTE**
-
 
 ## 数据与模型规模化缩放曲线
 
@@ -353,40 +320,33 @@
 **EN:** That would be lovely to be able to reason about stoppages and accidents or just traffic jams and things like this. This is really a superpower. Another aspect of the modeling problem is behaviors. Beyond perception, we want to understand
 **中文：** 如果能够推理出停车和事故或者交通堵塞之类的事情，那就太好了。这确实是一种超能力。建模问题的另一个方面是行为。除了感知之外，我们还想理解
 
+![模型性能对比表（架构消融）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/UMOv3holaripmMRF.webp)
 
-**SLIDE** slides/UMOv3holaripmMRF.webp || Model performance table (architecture ablation) || 模型性能对比表（架构消融）
-
-
-**SLIDE** slides/W5uElNif4Nn9ifkn.webp || Sample reasoning stage 1a — simulation only || 推理阶段 1a 示例（仅仿真）
+![推理阶段 1a 示例（仅仿真）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/W5uElNif4Nn9ifkn.webp)
 
 **[18:21 – 18:43]**
 **EN:** how cars and agents in general behave in the real world. We can give it the deep-running treatment. It's a problem of inputs with state of the world, agent history, traffic lights, the road network. You feed that to a neural network, and it can output for all the agents in the scene
 **中文：** 汽车和代理在现实世界中的一般行为如何。我们可以对其进行深度处理。这是一个关于世界状况、代理历史、交通信号灯、道路网络的输入问题。您将其输入神经网络，它可以为场景中的所有代理输出
 
-
-**SLIDE** slides/K8qJHXguvgPlMQGg.webp || Sample reasoning stage 1b — simulation only || 推理阶段 1b 示例（仅仿真）
+![推理阶段 1b 示例（仅仿真）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/K8qJHXguvgPlMQGg.webp)
 
 **[18:43 – 18:59]**
 **EN:** or for a number of agents in the scene a number of trajectories with both their likelihoods and the uncertainty around them. This is slightly all the work, but it sets the framing for the problem. You have a bird's eye view representation with agents
 **中文：** 或者对于场景中的许多代理来说，有许多轨迹及其可能性和周围的不确定性。这只是全部工作，但它为问题设定了框架。您可以与代理进行鸟瞰图展示
 
-
-**SLIDE** slides/ScwufFxTCU2Z4K8z.webp || Sample reasoning stage 2 of this Waymo run || 本次 Waymo 行程的推理阶段 2 示例
+![本次 Waymo 行程的推理阶段 2 示例](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/ScwufFxTCU2Z4K8z.webp)
 
 **[18:59 – 19:23]**
 **EN:** and you try to estimate what kind of possible futures can exist based on those agents. Obviously, we've upgraded to the modern transformer architectures. Since then, you express it as a self-attention encoder and then a GMM predictor to model
 **中文：** 然后你尝试根据这些代理来估计可能存在的未来类型。显然，我们已经升级到现代变压器架构。从那时起，您将其表示为自注意力编码器，然后将其表示为 GMM 预测器来建模
 
+![本次 Waymo 行程的推理阶段 3a 示例](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/yXnxQJWgod2khjhm.webp)
 
-**SLIDE** slides/yXnxQJWgod2khjhm.webp || Sample reasoning stage 3a of this Waymo run || 本次 Waymo 行程的推理阶段 3a 示例
-
-
-**SLIDE** slides/9ITpr9NxlNzKoLpG.webp || Sample reasoning stage 3b of this Waymo run || 本次 Waymo 行程的推理阶段 3b 示例
+![本次 Waymo 行程的推理阶段 3b 示例](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/9ITpr9NxlNzKoLpG.webp)
 
 **[19:23 – 19:41]**
 **EN:** the various trajectories of the agents in the scene. There is a slight issue with this, which is that if you're only modeling all the trajectories independently, you're going to end up with non-physical outputs. This is an example of a scene
 **中文：** 场景中特工的各种轨迹。这有一个小问题，那就是如果您只是独立地对所有轨迹进行建模，那么您最终将得到非物理输出。这是一个场景的例子
-
 
 ## 推理阶段可视化（仿真 only → 真车 run）
 
@@ -415,9 +375,7 @@
 **EN:** are being generated autoregressively and that basically represent the relative motion of different agents. It's again a transformer encoder, and then the decoder is also a causal cross-attention transformer that basically models all the different possible directions
 **中文：** 是自回归生成的，基本上代表了不同主体的相对运动。它又是一个 Transformer 编码器，然后解码器也是一个因果交叉注意力 Transformer，基本上对所有不同的可能方向进行建模
 
-
-**SLIDE** slides/S2T2lBPk5zByFjyz.webp || Prediction as evidence in a new language — predictive control of static & within-lane motion || 把预测当作一种新语言中的「证据」——用于控制静止与同车道运动
-
+![把预测当作一种新语言中的「证据」——用于控制静止与同车道运动](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/S2T2lBPk5zByFjyz.webp)
 
 ## 预测即「新语言」中的证据
 
@@ -439,24 +397,19 @@
 **EN:** One of the nice things about this architecture is that it's very flexible at test time. You basically generate and sample possible trajectories. You can also generate various interaction patterns between the different agents and pick which agents that you want to model jointly
 **中文：** 该架构的优点之一是它在测试时非常灵活。您基本上生成并采样可能的轨迹。您还可以在不同代理之间生成各种交互模式，并选择要联合建模的代理
 
-
-**SLIDE** slides/sXyOnsTnG1bXVMWW.webp || Motion token sequence diagrams || 运动令牌序列示意
+![运动令牌序列示意](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/sXyOnsTnG1bXVMWW.webp)
 
 **[22:27 – 22:48]**
 **EN:** or which ones can be modeled independently. You can basically use a lot of inference time compute and use your budget of inference time compute to tune basically how well you want to be doing against what you can afford in terms of the overall system.
 **中文：** 或者哪些可以独立建模。您基本上可以使用大量的推理时间计算，并使用推理时间计算的预算来根据整个系统的承受能力来调整您想要的效果。
 
+![运动令牌序列——预测控制器可在任意时刻被调用](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/BeEkfwhSpmiiMf7b.webp)
 
-**SLIDE** slides/BeEkfwhSpmiiMf7b.webp || Motion token sequence — predictive controllers can be invoked at any time || 运动令牌序列——预测控制器可在任意时刻被调用
+![运动令牌序列——最终序列](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/8oh7Nd8KZiNTiK93.webp)
 
+![运动令牌序列——变体](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/kGzRnFjv7hmIWnxD.webp)
 
-**SLIDE** slides/8oh7Nd8KZiNTiK93.webp || Motion token sequence — final sequence || 运动令牌序列——最终序列
-
-
-**SLIDE** slides/kGzRnFjv7hmIWnxD.webp || Motion token sequence — variants || 运动令牌序列——变体
-
-
-**SLIDE** slides/2V2sNAjVnIQZeT82.webp || Motion token sequence — additional variant || 运动令牌序列——另一种变体
+![运动令牌序列——另一种变体](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/2V2sNAjVnIQZeT82.webp)
 
 **[22:52 – 23:07]**
 **EN:** More recently, and this is something that will be presented later at NERPS, we've been using diffusion model as another approach to generating trajectories. This is work called scene diffuser. I won't go over it too much, but please go to the poster.
@@ -466,8 +419,7 @@
 **EN:** It's this Friday at 4.30. The idea is that you can use diffusion to initialize scenes for simulation environment, and then you can use it also to roll things out. You generate initial setups that is consistent with the constraints of the simulation that you want to run,
 **中文：** 今天是周五 4.30。这个想法是，您可以使用扩散来初始化模拟环境的场景，然后您也可以使用它来推出东西。您生成与要运行的模拟的约束一致的初始设置，
 
-
-**SLIDE** slides/zQ2zZ2NjWluo4E3C.webp || Closed-loop agent model: Scene Encoder → Memory Self-Attention → Transformer Decoder Cross-Attention → Actions || 闭环智能体：场景编码器 → 记忆自注意力 → Transformer 解码器交叉注意力 → 动作
+![闭环智能体：场景编码器 → 记忆自注意力 → Transformer 解码器交叉注意力 → 动作](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/zQ2zZ2NjWluo4E3C.webp)
 
 **[23:29 – 23:53]**
 **EN:** and then you can play forward the different instantiations of that scenes as they happen in the real world. The way we do this is using diffusion models, but in a way that is interesting because we can actually roll out the trajectories as we diffuse through the diffusion process.
@@ -481,8 +433,7 @@
 **EN:** of that particular trajectory, and the denoising process is basically amortized as you generate the trajectories over time. Okay, so let's talk about scaling. Scaling laws are very much in fashion these days. A lot of attention is being paid to
 **中文：** 当你随着时间的推移生成轨迹时，去噪过程基本上会被摊销。好吧，我们来谈谈缩放。如今，缩放法则非常流行。受到很多关注
 
-
-**SLIDE** slides/WrZfkRavCngWU8eA.webp || Sampling study: number of heads/layers vs. inference cost || 采样研究：头数/层数与推理开销
+![采样研究：头数/层数与推理开销](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/WrZfkRavCngWU8eA.webp)
 
 **[24:33 – 24:51]**
 **EN:** how do we scale and what are the right strategies to scale and how do we predict future scaling. For us, it's no different. This is an example of the motion LM model where we can estimate essentially with a different number of parameters,
@@ -500,9 +451,7 @@
 **EN:** If you have a language that is a Zipfian in nature, motion is not quite the same. As a result, this change in the distributional properties of data you're trying to model makes a big difference. You shouldn't be taking your scaling laws for granted if you're in a different space than the traditional LLM space.
 **中文：** 如果你有一种本质上是 Zipfian 的语言，那么运动就不太一样了。因此，您尝试建模的数据的分布属性的这种变化会产生很大的差异。如果您所处的空间与传统的法学硕士空间不同，您不应该将缩放法则视为理所当然。
 
-
-**SLIDE** slides/varbOztBiRworaSb.webp || Scene rollout (two panels) || 场景推演（两幅图）
-
+![场景推演（两幅图）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/varbOztBiRworaSb.webp)
 
 ## 行为时域与序列长度缩放
 
@@ -516,8 +465,7 @@
 **EN:** We also confirm that our scaling laws actually matter not just in terms of perplexity, but also translate to the actual metrics that we care about that measure the performance. Those are two examples, a mean AD and an AD,
 **中文：** 我们还确认，我们的缩放法则实际上不仅在困惑度方面很重要，而且还转化为我们关心的衡量性能的实际指标。这是两个例子，平均 AD 和 AD，
 
-
-**SLIDE** slides/oBt4U2iYJQ7fvbV5.webp || The foundations for a Scalable AI Driving Stack — Model Architectures || 可扩展 AI 驾驶栈的基础——模型架构
+![可扩展 AI 驾驶栈的基础——模型架构](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/oBt4U2iYJQ7fvbV5.webp)
 
 **[26:16 – 26:24]**
 **EN:** examples of things that are much closer to the actual outcome that we are looking for.
@@ -527,11 +475,9 @@
 **EN:** Then, as I mentioned, for motion LLM, we can also spend more compute at inference time because it's a sampling process. There is also scaling laws at inference time, which actually suggests that depending on where you want to spend your budget at inference time,
 **中文：** 然后，正如我提到的，对于运动 LLM，我们还可以在推理时花费更多计算，因为它是一个采样过程。推理时也存在缩放定律，这实际上表明，根据您想在推理时将预算花在哪里，
 
+![行为时域图表](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/KkffJJKWZJOl7VjC.webp)
 
-**SLIDE** slides/KkffJJKWZJOl7VjC.webp || Behavior horizon charts || 行为时域图表
-
-
-**SLIDE** slides/anCJK7JNPyiPxmOK.webp || Length 1 / 2 / 4 sequence scaling charts || 长度 1 / 2 / 4 序列规模图表
+![长度 1 / 2 / 4 序列规模图表](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/anCJK7JNPyiPxmOK.webp)
 
 **[26:46 – 27:05]**
 **EN:** you may want to use a smaller or a bigger model and sample more or sample less. It's actually a trade-off that is subtle and there is not one model that wins. It really depends on how much compute you want to spend. Scaling really matters.
@@ -541,8 +487,7 @@
 **EN:** This is an example of a simple trajectory where there is an obstructed intersection here and the car is already nudged to the right and the future prediction for that car is pretty sure that it's going to turn right. Then the other samples that it's going after,
 **中文：** 这是一个简单轨迹的示例，其中有一个受阻的交叉路口，并且汽车已经向右移动，并且对该汽车的未来预测非常肯定它将向右转。然后是它正在寻找的其他样本，
 
-
-**SLIDE** slides/aQH4EXX9ByNzOgi5.webp || Length 1 / 2 / 4 sequence scaling charts (continued) || 长度 1 / 2 / 4 序列规模图表（续）
+![长度 1 / 2 / 4 序列规模图表（续）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/aQH4EXX9ByNzOgi5.webp)
 
 **[27:25 – 27:42]**
 **EN:** if you have a small model, it still tries to go right but then tries to do something weird. If you have a bigger model, it will say either I'm doing right or I'm choosing a completely different mode of nudging and then actually going forward or nudging and actually turning left.
@@ -552,8 +497,7 @@
 **EN:** Those extremely multimodal behaviors require a significant amount of capacity to be modeled accurately. I mentioned one of the big problems with having this intermediate representation is that we need a lot of labels.
 **中文：** 这些极其多模态的行为需要大量的能力才能准确建模。我提到过这种中间表示的一个大问题是我们需要很多标签。
 
-
-**SLIDE** slides/l5jG7ZPt91OabdDA.webp || Token PerM and Inference Time/Input & Time/Step charts || 每百万令牌数与推理时间/输入、时间/步 图表
+![每百万令牌数与推理时间/输入、时间/步 图表](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/l5jG7ZPt91OabdDA.webp)
 
 **[28:00 – 28:17]**
 **EN:** The good news is that we can do a lot of autolabeling given the structure of our data. This is a very simple thing to do. We have data over time. We can aggregate the 3D bounding boxes that we get at every time step
@@ -563,8 +507,7 @@
 **EN:** and reason about them jointly and be able to use those sequences to improve the labels of any specific bounding boxes. We have a lot of bounding boxes. We can do better. There is an interesting aspect here
 **中文：** 并联合推理它们，并能够使用这些序列来改进任何特定边界框的标签。我们有很多边界框。我们可以做得更好。这里有一个有趣的方面
 
-
-**SLIDE** slides/O8S5grnJX03aQssR.webp || TFLOPs/model charts for different sequence lengths || 不同序列长度的 TFLOPs/模型 图表
+![不同序列长度的 TFLOPs/模型 图表](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/O8S5grnJX03aQssR.webp)
 
 **[28:39 – 28:56]**
 **EN:** that we have very good motion prediction models. We are doing a lot of work forecasting where the different agents will be. We can use those models to actually predict where the different points in the point cloud may end up as a result of this.
@@ -578,25 +521,21 @@
 **EN:** They are only virtual, but they actually may inform where an agent may be in the future. If you train your model to reason about those, you may be able to get a lot better performance. This is an example where adding this concept
 **中文：** 它们只是虚拟的，但它们实际上可以告知特工未来可能在哪里。如果你训练你的模型来推理这些，你可能会获得更好的性能。这是添加这个概念的示例
 
+![可扩展 AI 驾驶栈的基础——模型架构 / 模型规模化 / 自动标注感知](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/x0WuZFhRvDHhFQMF.webp)
 
-**SLIDE** slides/x0WuZFhRvDHhFQMF.webp || The foundations for a Scalable AI Driving Stack — Model Architectures / Model Scaling / Auto-labeling Perception || 可扩展 AI 驾驶栈的基础——模型架构 / 模型规模化 / 自动标注感知
-
-
-**SLIDE** slides/AqFoe4QYTIONwsx0.webp || Section transition || 章节过渡
+![章节过渡](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/AqFoe4QYTIONwsx0.webp)
 
 **[29:34 – 29:50]**
 **EN:** of motion forecasting, we call that MODAR, to the system really improves the recall of the difference of the system. Again, you have a point cloud sequence. You look at the past.
 **中文：** 运动预测，我们称之为MODAR，对系统确实提高了系统差异的召回率。同样，您有一个点云序列。你看看过去。
 
-
-**SLIDE** slides/gTdIEBc59he1Ws5R.webp || Section transition || 章节过渡
+![章节过渡](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/gTdIEBc59he1Ws5R.webp)
 
 **[29:50 – 30:03]**
 **EN:** You look at the future. You teleport your points, and then you run it through a tracker or motion forecasting. You teleport your points. You add them to the entire system,
 **中文：** 你看看未来。您传送您的点，然后通过跟踪器或运动预测来运行它。你传送你的点。您将它们添加到整个系统中，
 
-
-**SLIDE** slides/AbcniNC1XSo63ZGb.webp || How to improve detection? (point cloud scene) || 如何提升检测？（点云场景）
+![如何提升检测？（点云场景）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/AbcniNC1XSo63ZGb.webp)
 
 **[30:03 – 30:19]**
 **EN:** and then you train a model that detects from both of them. That works extremely well. This is an example on multiple different backbones that are meant to be doing 3D bounding box detection.
@@ -622,15 +561,11 @@
 **EN:** We can also use the fusion of LIDAR and cameras to do auto-labeling, very complementary information, lots of semantics coming from the camera, lots of geometry coming from the LIDAR. It's extremely powerful as a combination.
 **中文：** 我们还可以利用激光雷达和相机的融合来进行自动标记，非常互补的信息，来自相机的大量语义，来自激光雷达的大量几何图形。作为一个组合，它的威力非常强大。
 
+![多镜头序列：多镜头生成架构](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/AjPVrlZ2qpiCxkn1.webp)
 
-**SLIDE** slides/AjPVrlZ2qpiCxkn1.webp || Multi-shot sequence: Multi-shot generation architecture || 多镜头序列：多镜头生成架构
+![车头时距运动双字模型——车辆轨迹 + GPS](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/0f85JX6NleOUzMG1.webp)
 
-
-**SLIDE** slides/0f85JX6NleOUzMG1.webp || Headway Motion Bigram Model — vehicle trajectory + GPS || 车头时距运动双字模型——车辆轨迹 + GPS
-
-
-**SLIDE** slides/fBO2FlZd36tmq53N.webp || Extended pipeline with detection & simulation modules || 加入检测与仿真模块的扩展流水线
-
+![加入检测与仿真模块的扩展流水线](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/fBO2FlZd36tmq53N.webp)
 
 ## 自动标注感知：如何提升 3D 检测
 
@@ -644,8 +579,7 @@
 **EN:** You end up with scenes that are completely automatically annotated and labeled that basically combine what you can see and the identity of the objects and very precise geometry.
 **中文：** 您最终会得到完全自动注释和标记的场景，这些场景基本上结合了您所看到的内容以及对象的身份和非常精确的几何形状。
 
-
-**SLIDE** slides/xpNY6NbJhqbTNNDX.webp || At-every-frame Vision Encoder bar chart || 每帧视觉编码器柱状图
+![每帧视觉编码器柱状图](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/xpNY6NbJhqbTNNDX.webp)
 
 **[31:55 – 32:05]**
 **EN:** Another really nice feature of having an agent that operates in the real world is that you can start thinking about closed-loop training and actually doing some reinforcement learning.
@@ -659,15 +593,13 @@
 **EN:** you don't need to do any fancy reward design. The challenge is that it's not very good at understanding counterfactuals, things that you never see in practice or that you haven't seen yet or are reasoning about unexpected events,
 **中文：** 你不需要做任何花哨的奖励设计。挑战在于它不太擅长理解反事实，即你在实践中从未见过的东西，或者你还没有见过的东西，或者正在推理意外事件的东西，
 
-
-**SLIDE** slides/Jt4HNmRx9nmTXuwU.webp || Constraint: vehicle target → Sequence 3D detector || 约束：车辆目标 → 序列 3D 检测器
+![约束：车辆目标 → 序列 3D 检测器](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/Jt4HNmRx9nmTXuwU.webp)
 
 **[32:37 – 32:59]**
 **EN:** the unknown unknowns. The reinforcement learning on the flip side, you always have the challenge of designing the right reward function, but then you can get those kind of closed-loop feedback. We've been working on basically doing both,
 **中文：** 未知的未知数。另一方面，在强化学习中，你总是面临着设计正确的奖励函数的挑战，但随后你可以获得那种闭环反馈。我们基本上一直在努力做到这两点，
 
-
-**SLIDE** slides/gbDh4xoWaJzxTKQi.webp || Section transition || 章节过渡
+![章节过渡](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/gbDh4xoWaJzxTKQi.webp)
 
 **[32:59 – 33:17]**
 **EN:** and the very simple setup where you can do both is you can imagine when you're in distribution you want to be essentially doing behavior cloning and as soon as you identify that you're out of distribution you can use a reinforcement learning method like an actocratic method.
@@ -677,11 +609,9 @@
 **EN:** It's a very simple setup, but it's surprisingly effective. This is an example of comparing a behavior clone model with these BCSAC models. In a very simple scenario, you have a person getting out of their car. In the first case, the autonomous vehicle
 **中文：** 这是一个非常简单的设置，但效果却出奇的好。这是将行为克隆模型与这些 BCSAC 模型进行比较的示例。在一个非常简单的场景中，一个人下了车。在第一种情况下，自动驾驶汽车
 
+![可扩展 AI 驾驶栈的基础——模型架构 / 模型规模化 / 自动标注感知 / 闭环智能体训练](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/I715BpEP2ZCEJAut.webp)
 
-**SLIDE** slides/I715BpEP2ZCEJAut.webp || The foundations for a Scalable AI Driving Stack — Model Architectures / Model Scaling / Auto-labeling Perception / Closed-Loop Agent Training || 可扩展 AI 驾驶栈的基础——模型架构 / 模型规模化 / 自动标注感知 / 闭环智能体训练
-
-
-**SLIDE** slides/JgcFZCA7cvRFTffS.webp || Behavior unreproducibility at high level — difficult closed-design problem; closed-loop validation; no reference to detector in CLOSED cases || 高层级上的「行为难以复现」——闭环设计难题；闭环验证；在闭环场景中缺少对检测器的参照
+![高层级上的「行为难以复现」——闭环设计难题；闭环验证；在闭环场景中缺少对检测器的参照](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/JgcFZCA7cvRFTffS.webp)
 
 **[33:37 – 33:50]**
 **EN:** will nudge very close to it and not really reason about the fact that there is a person getting out their car there. With the reinforcement learning system we can actually nudge away from the person.
@@ -699,8 +629,7 @@
 **EN:** This is a meme by now, but this is exactly the kind of questions that we would want an autonomous vehicle to be able to answer. Where can you go? What can you do in a world that has been...
 **中文：** 现在这已经是一个模因了，但这正是我们希望自动驾驶汽车能够回答的问题。你能去哪里？在一个已经...的世界里，你能做什么？
 
-
-**SLIDE** slides/zHPMZOuWKBTIqRXy.webp || Wasserstein-loss style formula || Wasserstein 损失公式
+![Wasserstein 损失公式](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/zHPMZOuWKBTIqRXy.webp)
 
 **[34:28 – 34:43]**
 **EN:** I want to say designed for humans, but sometimes you wonder if it's really been designed for humans. You also want to be able to understand more generally scenes and environments and context. VLMs are actually very good at this.
@@ -718,9 +647,7 @@
 **EN:** We can do lots of things. Again, the very simple thing is using VLMs for zero shots, labeling and label distillation. You're able to identify very precise things like this is a Jeep,
 **中文：** 我们可以做很多事情。同样，非常简单的事情是使用 VLM 进行零次注射、贴标和标签蒸馏。你能够识别非常精确的东西，比如这是一辆吉普车，
 
-
-**SLIDE** slides/eFpJlh2iPqOWPhLg.webp || The foundations for a Scalable AI Driving Stack — Model Architectures / Model Scaling / Auto-labeling Perception / Closed-Loop Agent Training / S2K LLAMs/Settings || 可扩展 AI 驾驶栈的基础——模型架构 / 模型规模化 / 自动标注感知 / 闭环智能体训练 / S2K 大模型设置
-
+![可扩展 AI 驾驶栈的基础——模型架构 / 模型规模化 / 自动标注感知 / 闭环智能体训练 / S2K 大模型设置](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/eFpJlh2iPqOWPhLg.webp)
 
 ## 闭环智能体训练与行为复现性
 
@@ -729,7 +656,6 @@
 - 闭环验证 + Wasserstein 风格损失约束
 - S2K 大模型设置用于闭环策略学习
 **END_SECTION_NOTE**
-
 
 ## 真值完备性与城市驾驶评测
 
@@ -743,18 +669,15 @@
 **EN:** this is a bulldozer, and map it onto the various points in your LiDAR outputs. We can do motion prediction using multimodal inputs. This is work that we've done using a Gemini model that we've fine-tuningd on autonomous driving data.
 **中文：** 这是一台推土机，并将其映射到激光雷达输出中的各个点。我们可以使用多模态输入进行运动预测。这是我们使用 Gemini 模型完成的工作，我们已根据自动驾驶数据对该模型进行了微调。
 
+![如何衡量真值的完备性？](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/cWi1P9NuqfRFyUSM.webp)
 
-**SLIDE** slides/cWi1P9NuqfRFyUSM.webp || How to measure the ground truth completeness? || 如何衡量真值的完备性？
-
-
-**SLIDE** slides/d5RZn1bgNF7xODzx.webp || Urban street scene for evaluation || 用于评估的城市街道场景
+![用于评估的城市街道场景](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/d5RZn1bgNF7xODzx.webp)
 
 **[35:49 – 36:03]**
 **EN:** We input high-level commands. We input the context, the ego status of the car. We input the camera views and send that to a large vision language model to predict future waypoints.
 **中文：** 我们输入高级命令。我们输入上下文，即汽车的自我状态。我们输入摄像机视图并将其发送到大型视觉语言模型以预测未来的航路点。
 
-
-**SLIDE** slides/0FNI4ySXEpxXjnJb.webp || Aligning notes (NLP/Annotation guidance) with dense overlaps of detection annotation || 让标注说明与密集检测标注在重叠区域对齐
+![让标注说明与密集检测标注在重叠区域对齐](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/0FNI4ySXEpxXjnJb.webp)
 
 **[36:05 – 36:20]**
 **EN:** This works amazingly well. This is a slightly old benchmark so take it with a grain of salt, but we show that we're at least no worse than any of the hand-tuned and very bespoke systems out there.
@@ -768,9 +691,7 @@
 **EN:** One thing we can do with those models is chain of thought reasoning. In the context of driving, being able to reason about the critical objects in the scene, attend to them, reflect on them,
 **中文：** 我们可以用这些模型做的一件事是思想推理链。在驾驶过程中，能够推理场景中的关键物体，关注它们，反思它们，
 
-
-**SLIDE** slides/bMkCnypfayjDhIzo.webp || City-Cars data domain overview || City-Cars 数据域概览
-
+![City-Cars 数据域概览](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/bMkCnypfayjDhIzo.webp)
 
 ## City-Cars 数据域与多镜头检测增益
 
@@ -784,8 +705,7 @@
 **EN:** understanding the behavior of the agents in the scene, having a bit of a meta-decision about what you're going to do, like not just say, okay, I'm just going to try to show you to point X, Y on the scene,
 **中文：** 了解场景中代理的行为，对要做什么进行一些元决策，就像不只是说，好吧，我只是尝试向您展示场景中的 X、Y 点，
 
-
-**SLIDE** slides/PaQf3iXMcddYOlLj.webp || Multi-shot detection gains (model variants table) || 多镜头检测增益（模型变体表）
+![多镜头检测增益（模型变体表）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/PaQf3iXMcddYOlLj.webp)
 
 **[37:07 – 37:22]**
 **EN:** but say, hey, here I'm going to wait or here I'm going to nudge or here I'm going to drive forward. Having this kind of high-level answer to the context and the situation and then use that as a basis for execution
@@ -795,8 +715,7 @@
 **EN:** is that's how we reason about difficult scenarios. We have an intent that we express very concisely that is not expressed just as a trajectory. Being able to do this kind of high-level chain of thoughts to actually produce behaviors can be very powerful. We've actually shown that if you do incorporate
 **中文：** 这就是我们推理困难场景的方式。我们有一个非常简洁地表达的意图，而不仅仅是以轨迹的形式表达。能够通过这种高层次的思想链来实际产生行为是非常强大的。我们实际上已经证明，如果你确实合并了
 
-
-**SLIDE** slides/x74Ld1IVe4J8UOWm.webp || Critical-edge / mean-decrease / behavior-decrease / behavior-improvement summary || 关键边 / 平均下降 / 行为下降 / 行为改进 汇总
+![关键边 / 平均下降 / 行为下降 / 行为改进 汇总](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/x74Ld1IVe4J8UOWm.webp)
 
 **[37:42 – 37:59]**
 **EN:** these pieces of information into the prompt and reflect on it, you get relative improvements over just issuing trajectories directly. I think that's a really interesting direction to be exploring more.
@@ -806,8 +725,7 @@
 **EN:** Those models are large. They can support a lot of multitask reasoning. Just predicting trajectories is one thing, but we can detect objects, put three bounding blocks around things, understanding lane and producing lane information.
 **中文：** 那些模型很大。它们可以支持很多多任务推理。仅仅预测轨迹是一回事，但我们可以检测物体，在物体周围放置三个边界块，理解车道并生成车道信息。
 
-
-**SLIDE** slides/46JdO2cdJv5FC5sa.webp || Improving detection via random masking, behavior improvement, detection re-anchoring, sequential flashboard || 通过随机掩码、行为改进、检测重新锚定、序列看板提升检测
+![通过随机掩码、行为改进、检测重新锚定、序列看板提升检测](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/46JdO2cdJv5FC5sa.webp)
 
 **[38:15 – 38:38]**
 **EN:** There's a ton of tasks that can fall out of this. He can train them jointly. They basically interfere with each other positively in the sense that they provide additional supervision to a common problem. These are simple examples of what the EMA model produces.
@@ -821,15 +739,13 @@
 **EN:** to recognize with a precise label, but it's able to reason that this is an environment where you should be proceeding forward. Here's another example of driving in Chinatown with some people doing crazy wheelies around the car, and it's also able to reason that,
 **中文：** 用精确的标签来识别，但它能够推断出这是一个你应该继续前进的环境。这是在唐人街开车的另一个​​例子，有些人在车周围做疯狂的前轮特技，它也可以推理出，
 
-
-**SLIDE** slides/Z0O87X5Otii8I0yB.webp || Section transition (black with red dot) || 章节过渡（黑底红点）
+![章节过渡（黑底红点）](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/Z0O87X5Otii8I0yB.webp)
 
 **[39:16 – 39:35]**
 **EN:** okay, if there's something going on here, I should probably slow down and let them pass and get out of the way. Of course, just VLMs stand alone. There's a lot of work that needs to happen to be able to really take full advantage
 **中文：** 好吧，如果这里出了什么事，我也许应该放慢速度，让他们过去，让开。当然，只有 VLM 是独立的。需要做很多工作才能真正充分利用
 
-
-**SLIDE** slides/giaTQeQG0CFtE7oT.webp || Section transition || 章节过渡
+![章节过渡](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/giaTQeQG0CFtE7oT.webp)
 
 **[39:35 – 39:52]**
 **EN:** of those kinds of architectures. You need to include all the sensors. They need to really get better at spatial reasoning. A lot of the large multimodal models have been trained on really semantic information and visual Q&A is really geared towards improving the semantics,
@@ -839,19 +755,15 @@
 **EN:** not necessarily the geometry, and we want to really do better at spatial reasoning. We want to incorporate long-term memory, because if we're going to do chain-of-thought reasoning and planning, we want the full context of what's been happening,
 **中文：** 不一定是几何学，我们希望在空间推理方面做得更好。我们想要纳入长期记忆，因为如果我们要进行思维链推理和规划，我们需要了解正在发生的事情的完整背景，
 
-
-**SLIDE** slides/McPGJkJy72dxrQD7.webp || Section transition || 章节过渡
+![章节过渡](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/McPGJkJy72dxrQD7.webp)
 
 **[40:06 – 40:23]**
 **EN:** and then we want to scale them and compute in terms of scaling efficiency so that they can be used fast in real time. So lots of work in that space. I think it's a really very greenfield area to be exploring.
 **中文：** 然后我们想要扩展它们并根据扩展效率进行计算，以便它们可以实时快速使用。在这个领域有很多工作。我认为这确实是一个值得探索的全新领域。
 
+![章节过渡](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/gFwhQWSBlUVFRKx7.webp)
 
-**SLIDE** slides/gFwhQWSBlUVFRKx7.webp || Section transition || 章节过渡
-
-
-**SLIDE** slides/9en91cfN97srRjEe.webp || Section transition || 章节过渡
-
+![章节过渡](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/9en91cfN97srRjEe.webp)
 
 ## 展望：改进视觉-语言模型的方向
 
@@ -866,21 +778,17 @@
 **EN:** So we've been working on this foundation model for Waymo where we bring together all the different sensors and perception and decode them into all the different tasks that we care about. This is an ongoing project that I'm particularly excited about
 **中文：** 因此，我们一直在为 Way Mo 开发这个基础模型，我们将所有不同的传感器和感知结合在一起，并将它们解码为我们关心的所有不同任务。这是一个正在进行的项目，我对此感到特别兴奋
 
+![章节过渡](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/wUP3Rdl54UKge7h2.webp)
 
-**SLIDE** slides/wUP3Rdl54UKge7h2.webp || Section transition || 章节过渡
-
-
-**SLIDE** slides/TZnDp6Uu7y19QbFw.webp || Section transition || 章节过渡
+![章节过渡](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/TZnDp6Uu7y19QbFw.webp)
 
 **[40:43 – 41:07]**
 **EN:** and that will enable us to distill all the knowledge from the driver into a system that has basically the core of what Waymo knows about the world and what it means to drive built into a system that is very flexible and can be used to supervise all of our system components.
 **中文：** 这将使我们能够将驾驶员的所有知识提炼到一个系统中，该系统基本上具有 Way Mo 了解世界的核心知识，以及将驾驶构建到一个非常灵活且可用于监督我们所有系统组件的系统中意味着什么。
 
+![章节过渡](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/pnar2KJzJheRGCyw.webp)
 
-**SLIDE** slides/pnar2KJzJheRGCyw.webp || Section transition || 章节过渡
-
-
-**SLIDE** slides/JLCVrXNf9JnWA1JC.webp || Section transition || 章节过渡
+![章节过渡](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/JLCVrXNf9JnWA1JC.webp)
 
 **[41:08 – 41:29]**
 **EN:** But at the end of the day, this is all about users. It's fun to think about the AI and the technology, but really it's a technology for a purpose. I often tell people, the reason I'm at Waymo today is that there aren't many AI products out there that people really love,
@@ -890,9 +798,7 @@
 **EN:** and this is one of them. Every user is really delighted by the system. We get real-time feedback, we get lots of data as well to be able to sort of train at scale and understand the world at scale. So it's been a fun environment to really engage with.
 **中文：** 这就是其中之一。每个用户都对该系统感到非常满意。我们获得实时反馈，我们还获得大量数据，以便能够进行大规模训练并大规模了解世界。所以这是一个真正值得参与的有趣环境。
 
-
-**SLIDE** slides/VpoFnqkEUTNTUEI7.webp || Ways to improve Vision-Language Models: multi-modal sensor support, accurate spatial reasoning, long-term memory, compute & scaling efficiency || 改进视觉-语言模型的方向：多模态传感器支持、精准空间推理、长期记忆、算力与规模化效率
-
+![改进视觉-语言模型的方向：多模态传感器支持、精准空间推理、长期记忆、算力与规模化效率](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/VpoFnqkEUTNTUEI7.webp)
 
 ## 总结与展望
 
@@ -914,11 +820,9 @@
 **EN:** We are hiring at all levels on problems of perception, behavior, engineering, infrastructure, and yeah, feel free to reach out and talk to me later, and I'll be happy to take in questions. Thank you. Thanks, Vincent.
 **中文：** 我们正在就感知、行为、工程、基础设施等问题进行各个级别的招聘，是的，请随时与我联系，稍后与我交谈，我很乐意回答问题。谢谢。谢谢，文森特。
 
+![章节过渡](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/RuJ0jtQaeriWpxkL.webp)
 
-**SLIDE** slides/RuJ0jtQaeriWpxkL.webp || Section transition || 章节过渡
-
-
-**SLIDE** slides/E6urvhuPbI7ZKnhV.webp || Neural Information Processing Systems — December 10–15, 2024, Vancouver (closing) || NeurIPS 2024 闭幕页——2024 年 12 月 10–15 日，温哥华
+![NeurIPS 2024 闭幕页——2024 年 12 月 10–15 日，温哥华](https://yangtongxueruc.github.io/yang-collection/ep/neurips-2024-av-at-scale/slides/E6urvhuPbI7ZKnhV.webp)
 
 **[42:52 – 43:10]**
 **EN:** That was a wonderful talk and full of a lot of content. I imagine that was a lot to absorb in your six months at Waymo, so very cool. My question is pretty detailed. I'm curious about motion LM, and I think I understood it as a way to use tokens

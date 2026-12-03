@@ -78,6 +78,9 @@
   .article code{background:#f1efe9;padding:1px 6px;border-radius:5px;font-size:13px}
   .article p{margin:.5em 0}
   .article pre{background:#f1efe9;padding:12px;border-radius:10px;overflow:auto;font-size:13px}
+  .article figure.slide{margin:.9em 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+  .article figure.slide img{display:block;width:100%;height:auto}
+  .article figure.slide figcaption{padding:8px 12px;font-size:12.5px;line-height:1.5;color:var(--muted);border-top:1px solid var(--line)}
   .mdtable{border-collapse:collapse;width:100%;margin:.6em 0;font-size:13.5px}
   .mdtable th,.mdtable td{border:1px solid var(--line);padding:6px 10px;text-align:left}
   .mdtable th{background:var(--sage-soft);color:#3f5a44}
@@ -204,7 +207,16 @@ function md(text){
     if(/^(\s*[-*]\s+)/.test(line)){let buf=[];while(i<lines.length&&/^(\s*[-*]\s+)/.test(lines[i])){buf.push(lines[i].replace(/^\s*[-*]\s+/,""));i++;}out.push("<ul>"+buf.map(b=>"<li>"+inline(esc(b))+"</li>").join("")+"</ul>");continue;}
     if(/^(\s*\d+\.\s+)/.test(line)){let buf=[];while(i<lines.length&&/^(\s*\d+\.\s+)/.test(lines[i])){buf.push(lines[i].replace(/^\s*\d+\.\s+/,""));i++;}out.push("<ol>"+buf.map(b=>"<li>"+inline(esc(b))+"</li>").join("")+"</ol>");continue;}
     if(/^\s*$/.test(line)){i++;continue;}
-    let buf=[];while(i<lines.length&&!/^(#|>|\s*[-*]\s+|\s*\d+\.\s+|```|\s*$)/.test(lines[i])){buf.push(lines[i]);i++;}
+    const mi=line.match(/^!\[([^\]]*)\]\(([^)\s]+)\)\s*$/);
+    if(mi){
+      const src=mi[2], alt=mi[1];
+      i++;
+      let cap=[];
+      while(i<lines.length&&/^\s*$/.test(lines[i]))i++;
+      out.push('<figure class="slide"><img loading="lazy" src="'+esc(src)+'" alt="'+esc(alt)+'">'+(alt?'<figcaption>'+inline(esc(alt))+'</figcaption>':'')+'</figure>');
+      continue;
+    }
+    let buf=[];while(i<lines.length&&!/^(#|>|\s*[-*]\s+|\s*\d+\.\s+|!\[|```|\s*$)/.test(lines[i])){buf.push(lines[i]);i++;}
     out.push("<p>"+inline(esc(buf.join("\n"))).replace(/\n/g,"<br>")+"</p>");
   }
   return out.join("");

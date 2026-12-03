@@ -1,10 +1,8 @@
-
 ## Why public readiness is the AV story that gets no airtime
 
 **[00:02 – 00:39]**
 **EN:** Welcome to Autonomy Insiders, the show where global industry leaders in autonomous driving unpack their real world insights. The objective of PAVE Europe is to provide clear and transparent and factual information. We are not biased for representing the voice of a specific category, but really acting as a neutral voice for the potential of this technology. Our success will be measured if we at some point shut down this PAVE Europe, because it means
 **中文：** 欢迎收看 Autonomy Insiders，该节目将向全球自动驾驶行业领导者展示他们对现实世界的见解。 PAVE Europe 的目标是提供清晰、透明和真实的信息。我们并不偏向于代表特定类别的声音，而是真正为这项技术的潜力充当中立的声音。如果我们在某个时候关闭欧洲铺路计划，我们的成功将得到衡量，因为这意味着
-
 
 ## What PAVE Europe is, and what it deliberately is not
 
@@ -24,7 +22,6 @@
 **EN:** to prepare the market basically for autonomous vehicles. The objective of PAVE Europe is to provide clear and transparent and factual information to these target groups so that we are not biased or representing the voice of a specific category, but really acting as a neutral voice for the potential of this technology, of the autonomous mobility technology, they can take informed decisions. So now what is not PAVE Europe, and this is very clear since day one, it's not a lobby
 **中文：** 为自动驾驶汽车的市场做好基本准备。 PAVE Europe 的目标是向这些目标群体提供清晰、透明和真实的信息，以便我们不带偏见或代表特定类别的声音，而是真正作为这项技术、自动驾驶技术潜力的中立声音，让他们能够做出明智的决定。所以现在什么不是 PAVE Europe，这一点从第一天起就非常清楚，它不是一个大厅
 
-
 ## The neutrality question: the members pay the bills
 
 **[02:48 – 03:21]**
@@ -38,7 +35,6 @@
 **[03:49 – 04:14]**
 **EN:** and expertise. So I would say the real value here is the diversity. As I said before, we are not representing one single category, but we have the whole value chain. So the AV developers, the insurers, the testing validators, and we have public transport operators, dry daily operators, even authorities, and some consultancy firms.
 **中文：** 和专业知识。所以我想说这里的真正价值是多样性。正如我之前所说，我们并不代表某一单一类别，而是拥有整个价值链。因此，自动驾驶开发商、保险公司、测试验证者，还有公共交通运营商、日常运营商，甚至当局和一些咨询公司。
-
 
 ## What “education” actually looks like month to month
 
@@ -66,7 +62,6 @@
 **EN:** We have organized ourselves in working groups, so the way we create the content and generate the knowledge is done through the members and through our working groups working on public transport and shared mobility, on goods transportation, on insurance, or in general on public understanding. So it's a way to bring the members together to work on key messages. And we also organize courses, trainings, capacity building.
 **中文：** 我们以工作组的形式组织起来，因此我们创建内容和生成知识的方式是通过成员以及我们致力于公共交通和共享出行、货物运输、保险或一般公众理解的工作组来完成的。因此，这是将成员聚集在一起讨论关键信息的一种方式。我们还组织课程、培训、能力建设。
 
-
 ## Why PAVE Europe was founded by insurers and TÜV, not carmakers
 
 **[07:10 – 07:47]**
@@ -80,7 +75,6 @@
 **[08:17 – 08:40]**
 **EN:** where they focus also their educational activities on others. And if you see the founding members, we have a sustainable validation organization like TÜV Rheinland. We have insurance companies from one side. But we also have level four AV companies from the other side. So I think this says a lot about the nature of Europe,
 **中文：** 他们也将教育活动的重点放在他人身上。如果您看到创始成员，就会发现我们有一个像 TÜV Rheinland 这样的可持续验证组织。我们一方面有保险公司。但我们也有来自对方的四级AV公司。所以我认为这充分说明了欧洲的本质
-
 
 ## Policymakers now, citizens later: where the energy goes
 
@@ -99,7 +93,6 @@
 **[10:11 – 10:41]**
 **EN:** they failed and then they changed type of solutions. But also we have few countries quite advanced like Germany, Britain, Poland, France, the UK and others that are waiting for the others to lead. So we decided to focus mainly on policymakers, let's say, because they will be the ones that will enable then education towards the citizens because they are the ones working on regulation, for example,
 **中文：** 他们失败了，然后他们改变了解决方案的类型。但我们也没有几个国家像德国、英国、波兰、法国、英国和其他国家那样非常先进，正在等待其他国家的领导。因此，我们决定主要关注政策制定者，因为他们将能够对公民进行教育，因为他们是致力于监管的人，例如，
-
 
 ## The study visit that changed a national regulation
 
@@ -122,7 +115,6 @@
 **[12:25 – 12:58]**
 **EN:** So they had an opinion that this technology could not serve their policy goals or their needs. We organized delegations to visit autonomous vehicles in the U.S. They could sit, try to listen to the tech providers and also to their peers that they had the same problems. And when they came back, actually they disinfluenced the national regulation and also the speed for the legislation.
 **中文：** 因此他们认为这项技术无法满足他们的政策目标或需求。我们组织代表团参观美国的自动驾驶汽车。他们可以坐下来，尝试倾听技术提供商以及同行的意见，了解他们遇到了同样的问题。而他们回来后，实际上影响了国家的监管，也影响了立法的速度。
-
 
 ## What Europeans actually fear, and what they get wrong
 
@@ -154,7 +146,6 @@
 **EN:** So these are the studies. So I would say that at the moment in Europe, because we don't have these vehicles around, we stay at the level of perception. And what people hear from US or from China, or what they can see from Instagram or social media, or what they can hear from some press or media.
 **中文：** 这些就是研究。所以我想说，目前在欧洲，因为我们没有这些车辆，所以我们停留在感知水平。人们从美国或中国听到了什么，或者他们可以从 Instagram 或社交媒体上看到什么，或者他们可以从一些新闻媒体或媒体上听到什么。
 
-
 ## The chicken and egg problem: trust requires trying
 
 **[16:00 – 16:23]**
@@ -176,7 +167,6 @@
 **[17:36 – 18:00]**
 **EN:** And I hope that 26 and 27 will be pivotal years where we will have beyond the announcements, we will have real deployment so that people can really start seeing that without forgetting that we will have to engage with the press and the media, maybe before the common people or before all of us. But I'm sure if you speak with your friend,
 **中文：** 我希望 26 和 27 年将是关键的一年，我们将超越公告，进行真正的部署，以便人们能够真正开始看到这一点，同时不要忘记我们必须与新闻界和媒体接触，也许是在普通民众或我们所有人面前。但我确信如果你和你的朋友交谈
-
 
 ## Accessibility: repairing the mistakes of the old mobility system
 
@@ -204,7 +194,6 @@
 **EN:** because all of us will have mobility issues in our day, not in a period, even during the day. So it's very important that it is co-designed to hold this. All of the mobility systems with autonomous vehicles are co-designed, thinking about or designed, thinking about accessibility and co-designed with those who know this problem. We had a very interesting conference last year where we really discussed this and we had testimonials of how blind, for example, live mobility.
 **中文：** 因为我们所有人在一天中都会遇到行动不便的问题，而不是在一段时间内，甚至是在白天。因此，共同设计以保持这一点非常重要。所有自动驾驶汽车的移动系统都是共同设计的，考虑或设计的，考虑可达性并与那些知道这个问题的人共同设计。去年我们举行了一次非常有趣的会议，我们在会上真正讨论了这个问题，并且我们对实时移动性等盲目性进行了见证。
 
-
 ## Is European acceptance uniform? Exposure vs. acceptance
 
 **[20:58 – 21:20]**
@@ -223,7 +212,6 @@
 **EN:** So there are differences in cultures. But at the moment, if you look at, I don't know if it is acceptance, it's more exposure, probably. In countries like the UK, they are more and more getting exposed to this because there are several announcements. They can already see Waymo and Wayve, and they can hear that Uber is coming. There are some that hear that from the media and the press.
 **中文：** 所以文化上是有差异的。但目前，如果你看的话，我不知道这是否是接受，可能是更多的曝光。在英国等国家，他们越来越多地接触到这一点，因为有几项公告。他们已经可以看到 Waymo 和 Wayve，并且可以听到 Uber 即将到来。有些人是从媒体和新闻界听到的。
 
-
 ## Europe’s real and defensible edge
 
 **[22:48 – 23:14]**
@@ -237,7 +225,6 @@
 **[23:48 – 24:29]**
 **EN:** But I think that our strength in Europe is this collaboration framework, which is not only talking. This can be confused with just, okay, Europe, you just talk and the others do. But it's really trying to make it right and to make it in a way that all the systems are integrated. I mean, the system of systems and making sure that autonomous vehicles, when they are deployed, they are deployed thinking about how they will be integrated into public transport and not simply doing their job independently.
 **中文：** 但我认为我们在欧洲的优势在于这个合作框架，这不仅仅是说说而已。这可能会与欧洲混淆，你只是说说而已，其他人却这么做。但它确实在努力使其正确并以所有系统集成的方式实现。我的意思是，系统的系统，并确保自动驾驶车辆在部署时考虑如何集成到公共交通中，而不是简单地独立完成工作。
-
 
 ## The single biggest thing Europe is missing
 
@@ -257,9 +244,7 @@
 **EN:** Then, of course, we have this fragmentation in the regulation. It's true that we have the type EU type approval, but still 27 member states with different local regulation for deployment or for operation. And if this fragmentation remains, it will be difficult for companies to scale. So that's that's what is missing. For sure, we are not missing talents, we are not missing engineers and we are not missing very good universities. But probably we we miss an ecosystem or something that makes this talents and research and universities linked to the industry.
 **中文：** 当然，我们的监管也存在这种碎片化的情况。确实，我们已经获得了欧盟型式认证，但仍有 27 个成员国对部署或运营有不同的当地法规。如果这种碎片化现象持续存在，公司将很难扩大规模。所以这就是所缺少的。当然，我们不缺少人才，我们不缺少工程师，我们不缺少非常好的大学。但我们可能错过了一个生态系统或某种使人才、研究和大学与行业联系起来的东西。
 
-
 ## The talent Europe educates and then exports
-
 
 ## Regulate first vs. deploy first: strength or excuse?
 
@@ -275,7 +260,6 @@
 **EN:** Regulating regulate first means that as I said before, we tend to make it right. So it's safety first and we want to be sure that everything is done as it should be. And as we know, on the other side, the development of the technology is faster because they can validate and they can test on the road so they can get data and be faster in the development. And this is what we cannot do in Europe. But on the other side, if you have clear rules, also the industry appreciate that because then they know that these rules are definitive. And they can then deploy.
 **中文：** 监管第一意味着正如我之前所说，我们倾向于把事情做对。因此，安全第一，我们希望确保一切都按照应有的方式完成。正如我们所知，另一方面，技术的开发速度更快，因为他们可以验证并可以在路上进行测试，这样他们就可以获得数据并加快开发速度。这是我们在欧洲做不到的。但另一方面，如果你有明确的规则，业界也会欣赏这一点，因为这样他们就知道这些规则是明确的。然后他们就可以进行部署。
 
-
 ## What Europe can learn from China, and what it cannot copy
 
 **[28:37 – 29:13]**
@@ -289,7 +273,6 @@
 **[29:45 – 30:27]**
 **EN:** They have a speed that in Europe we don't have. I don't know how to learn that. I mean, we should learn to be faster for sure. Oh, I don't know. It's probably the governments, as we said, and this regulation should help to be faster, but also capitals can help to be to be faster. So we can learn from the from China for sure how to scale because they have massive deployment. If I compare it with Europe and this deployment, then enable learnings and accelerate all these aspects of how to learn and how to adjust.
 **中文：** 他们的速度是我们欧洲所没有的。我不知道如何学习这个。我的意思是，我们确实应该学会更快。哦，我不知道。正如我们所说，可能是政府，这种监管应该有助于加快速度，但资本也可以帮助加快速度。因此，我们可以向中国学习如何扩展，因为他们有大规模的部署。如果我将其与欧洲和这种部署进行比较，那么就可以实现学习并加速如何学习和如何调整的所有这些方面。
-
 
 ## Should Europe restrict Chinese AV players?
 
@@ -305,13 +288,11 @@
 **EN:** so that we could actually have educational campaigns that are close to the reality, but also give the possibility to, for example, I mentioned before, Leuven, they have a Chinese provider. It's for them is key because they couldn't find alternatives. They have a Chinese provider, but thanks to that, they can learn how the behavior of the vehicles, how to put the vehicles in the streets, how the other road users react, how to train their staff in supervising the vehicles.
 **中文：** 这样我们实际上就可以开展接近现实的教育活动，同时也提供了可能性，例如，我之前提到过，鲁汶，他们有一个中国提供者。这对他们来说很关键，因为他们找不到替代方案。他们有一个中国供应商，但多亏了这个，他们可以了解车辆的行为，如何将车辆停放在街道上，其他道路使用者如何反应，如何培训员工监督车辆。
 
-
 ## Setting standards instead of building walls
 
 **[32:22 – 33:00]**
 **EN:** And starting with this, addressing the driver shortage, which is a real issue. It's not like something that will happen in the far future. So there is a lot to gain. And at the same time, we wait for the European technology to raise. And then if we set, let's say, our standards, for example, for data sovereignty or considering these vehicles as critical infrastructures, we set our standards. So we say these are our rules. If you want to deploy in Europe, you have to comply with this rule.
 **中文：** 首先，解决司机短缺的问题，这是一个现实问题。这不像是在遥远的未来才会发生的事情。所以有很多收获。同时我们也在等待欧洲技术的提高。然后，如果我们制定我们的标准，例如数据主权或将这些车辆视为关键基础设施，我们就会制定我们的标准。所以我们说这些是我们的规则。如果你想在欧洲部署，就必须遵守这个规则。
-
 
 ## Europe in 2030: what meaningful deployment looks like
 
@@ -327,9 +308,7 @@
 **EN:** where this technology is satisfying their policy goals. So I could expect more robot taxis in some European cities, more shuttles or putting integrated with public transport. And we already have deployment in gated areas. So I think this is already a reality. So I expect that this will strengthen and we will add this more and more. And also some cases in logistics as freight, because we don't talk about this enough, but there you really have the business case. I hope that we will see more long distance trucks that are autonomous also in Europe. We can see them all in the US now, but how do we can see that in where it can work?
 **中文：** 这项技术正在满足他们的政策目标。因此，我预计欧洲一些城市将出现更多机器人出租车、更多班车或与公共交通相结合。我们已经在封闭区域进行了部署。所以我认为这已经是现实了。所以我预计这种情况会加强，我们会越来越多地增加这种情况。还有一些物流中的货运案例，因为我们对此讨论得不够多，但确实有商业案例。我希望我们能在欧洲看到更多自动驾驶的长途卡车。我们现在可以在美国看到它们，但是我们如何才能看到它在哪里可以发挥作用呢？
 
-
 ## The missing players: where are the OEMs and Tier 1s?
-
 
 ## Closing thoughts
 

@@ -6,7 +6,6 @@
 **EN:** operating zone. What the vehicles need is a very dense, very widely on-demand available network directly in the pockets of demand such that you cannot just offer pit stops in the center of the city on demand. You can do micro resets because this is where the real economic outlook is.
 **中文：** 操作区。车辆需要的是一个非常密集、非常广泛的按需可用网络，直接在需求范围内，这样你就不能只在城市中心按需提供停车站。你可以进行微观重置，因为这才是真正的经济前景所在。
 
-
 ## Introduction · 介绍
 
 **[00:49 – 01:04]**
@@ -21,13 +20,11 @@
 **EN:** welcome on the show and I'm so happy to have you on today. Thanks, Daniel. Thanks so much for inviting me. So, before we go anywhere, maybe in plain terms, so what is Aseon and what does a fleet operator
 **中文：** 欢迎来到这个节目，我很高兴今天有你参加。谢谢，丹尼尔。非常感谢你邀请我。所以，在我们去任何地方之前，也许简单地说，什么是 Aseon 以及车队运营商是什么
 
-
 ## What Aseon is, and what an operator actually buys · Aseon 是什么以及运营商实际购买什么
 
 **[01:32 – 01:52]**
 **EN:** actually get from you? Yeah. So, Aseon would build robotic pit stops for self-driving cars. Effectively, this is distributed depot footprint directly within the heart of the operating zone. So, an AV operator gets from us powered ground and fully robotic operations as a service.
 **中文：** 真的从你那里得到吗？是的。因此，Aeon 将为自动驾驶汽车建造机器人维修站。实际上，这是直接位于操作区域中心的分布式仓库占地面积。因此，自动驾驶操作员可以从我们那里获得动力地面和完全机器人操作作为服务。
-
 
 ## Inside the box: one bay, two robotic arms · 箱内：一个托架，两个机械臂
 
@@ -42,7 +39,6 @@
 **[02:26 – 02:41]**
 **EN:** in Menlo Park, California. It's going to be great in October. You can peer from the inside and you'll see our robotic system which uses two robotic arms with six degrees of freedom that pick from a range of casted tooling to do a bunch of interesting things on the autonomous vehicles.
 **中文：** 在加利福尼亚州门洛帕克。十月份会很棒。您可以从内部观察，您会看到我们的机器人系统，该系统使用两个具有六个自由度的机械臂，可以从一系列铸造工具中挑选出来，在自动驾驶车辆上执行一系列有趣的操作。
-
 
 ## A 20-30 minute reset, bounded by charge rate · 20-30 分钟重置，受充电率限制
 
@@ -61,7 +57,6 @@
 **[03:27 – 03:44]**
 **EN:** yeah, this is the core. So, now we have a good picture and now I want to understand what that replaces. Maybe walk me through what happens today without you and your product. So, a robot taxi, for example, in San Francisco needs a reset, a two in the afternoon. So,
 **中文：** 是的，这就是核心。所以，现在我们有了一个很好的图片，现在我想了解它取代了什么。也许让我了解一下如果没有你和你的产品今天会发生什么。例如，旧金山的一辆机器人出租车需要在下午两点重置。所以，
-
 
 ## What it replaces: two hours out of service, several times a day · 替代内容：停运两小时，每天数次
 
@@ -85,7 +80,6 @@
 **EN:** Makes sense. And you and also, I think, your co-founder, you visited also AV depots while researching all of this. So, what did you see there that you did not expect? Yeah, we did. I don't think we saw anything that we did not expect. They ran efficiently,
 **中文：** 有道理。我认为您和您的联合创始人在研究所有这些内容时也访问了 AV 仓库。那么，你在那里看到了什么是你没有想到的呢？是的，我们做到了。我认为我们没有看到任何我们没有预料到的东西。他们高效地奔跑，
 
-
 ## What they found inside real AV depots · 他们在真实的 AV 仓库中发现了什么
 
 **[05:06 – 05:26]**
@@ -95,7 +89,6 @@
 **[05:26 – 05:44]**
 **EN:** this effectively kicked off a lot of inspiration for why we are now building with robotics. And I think you said also that roughly a third of a fleet is offline at any given time. So, is that also a number operators recognize and accept or is it also more number that
 **中文：** 这有效地激发了我们为什么现在使用机器人技术进行构建的很多灵感。我想你也说过，在任何特定时间，大约有三分之一的机队处于离线状态。那么，这也是运营商认可和接受的一个数字，还是也是更多的数字？
-
 
 ## A third of the fleet offline at any given time · 在任何给定时间，三分之一的机队处于离线状态
 
@@ -114,7 +107,6 @@
 **[06:30 – 06:44]**
 **EN:** which is very human-centric, it's all about high throughput and turning the fleet around and trying to compress as much of the servicing in the late hours of the day, whereas a fleet pretty much just needs to be constantly operating utilizing and capturing rides.
 **中文：** 这是非常以人为中心的，这一切都是为了高吞吐量和扭转车队并试图在一天的晚些时候压缩尽可能多的服务，而车队几乎只需要不断地利用和捕获乘车服务即可。
-
 
 ## Four years at Tier, and who you can actually incentivise · 在 Tier 工作四年，您可以真正激励谁
 
@@ -137,7 +129,6 @@
 **[07:46 – 08:00]**
 **EN:** I think that was really the key learning in terms of cost. Interesting. And maybe now let's open the box. So, I want to know which parts of this are solved and which was maybe also are still hard right now. So, there's charging, there's
 **中文：** 我认为这确实是成本方面的关键学习。有趣的。也许现在让我们打开盒子。所以，我想知道哪些部分已经解决，哪些部分现在可能仍然很困难。所以，有充电，有
-
 
 ## Which jobs version one does, and which it refuses · 第一版执行哪些工作，拒绝哪些工作
 
@@ -165,7 +156,6 @@
 **EN:** lost and found, we're simply going to have a runner, a driver that takes a lost wallet, a forgotten wallet back to the depot, and we can effectively release the vehicle back into operation right in the central city. So, this is V1. Super interesting. I think
 **中文：** 失物招领时，我们只需派一名跑步者、一名司机将丢失的钱包、遗忘的钱包带回停车场，然后我们就可以在市中心有效地让车辆重新投入运行。所以，这是V1。超级有趣。我认为
 
-
 ## Interior resets: the 90% a robot can close out · 内部重置：机器人可以关闭的 90%
 
 **[09:49 – 10:06]**
@@ -184,7 +174,6 @@
 **EN:** vehicle comes in, if it's a biohazard, as you say, somebody's been sick in the back of the vehicle. It's going to be extremely difficult for robotics to ever tackle this unless the robotaxi is built specifically for really ease of cleaning. So, these cases go back to the depot.
 **中文：** 车辆开进来，如果是生物危害，就像你说的，车后座有人生病了。对于机器人来说，解决这个问题将非常困难，除非机器人出租车是专门为真正易于清洁而制造的。因此，这些箱子会返回仓库。
 
-
 ## Getting power into a dense-city parking bay · 为人口稠密的城市停车场提供电力
 
 **[10:55 – 11:11]**
@@ -202,7 +191,6 @@
 **[11:48 – 12:00]**
 **EN:** constellation and bring off-grid power in, again via partnership. So, it would be renewable property and generator, or it would be even hydrogen, battery and historic system. There is a whole host of options.
 **中文：** 星座并再次通过合作伙伴关系引入离网电力。因此，它将是可再生财产和发电机，或者甚至是氢、电池和历史系统。有很多选择。
-
 
 ## One pod, many platforms: ID Buzz down to Cybercab · 一个 Pod，多个平台：ID Buzz 到 Cyber​​cab
 
@@ -238,7 +226,6 @@
 **EN:** vehicle as good as a human can. Super interesting. And another question that came up in my mind is like, you have one part, one parking space, and maybe there are three cars in that zone that all need a reset at the same time. So, how does that get orchestrated,
 **中文：** 车辆与人类一样好。超级有趣。我脑海中出现的另一个问题是，你有一个零件，一个停车位，也许该区域有三辆车都需要同时重置。那么，这是如何精心策划的，
 
-
 ## Orchestration: no queuing, just-in-time only · 编排：无需排队，只需即时
 
 **[14:08 – 14:20]**
@@ -257,7 +244,6 @@
 **EN:** And what happens when the pod itself fails, maybe, with a car inside? So, driverless vehicle is stuck in a robot on a public adjacent land, so how do you handle that? Yeah, the initial deployments are going to be manned, so we're going to have somebody to
 **中文：** 当吊舱本身发生故障时，也许里面有一辆车，会发生什么？那么，无人驾驶汽车被困在邻近公共土地上的机器人中，那么你该如何处理呢？是的，最初的部署将是有人值守的，所以我们会派人来
 
-
 ## When the pod fails with a vehicle inside · 当 Pod 发生故障且内部有车辆时
 
 **[15:04 – 15:20]**
@@ -275,7 +261,6 @@
 **[15:50 – 16:09]**
 **EN:** into the depot. Is it sold? Right, and you also made a deliberate choice not to sell this as a product to speak, and I would like to understand why. So, you operate the pod as a network, rather than selling it as a hardware to fleet. So, why take on that capital burden instead of
 **中文：** 进入仓库。卖了吗？对了，而且你也刻意选择不把这个作为产品来销售，我想了解为什么。因此，您可以将 Pod 作为网络进行操作，而不是将其作为硬件出售给车队。那么，为什么要承担资本负担而不是
-
 
 ## Why Aseon runs a network instead of selling boxes · 为什么Aeon运营网络而不是卖盒子
 
@@ -311,7 +296,6 @@
 **EN:** who sells and who makes what. Yeah, super interesting. Thanks for taking this apart. And when we think about like the concrete offering, so how do you then charge a fleet operators? Then per reset, is it per subscription or guaranteed capacity commitment or something like that?
 **中文：** 谁卖什么，谁生产什么。是的，超级有趣。谢谢你把这个拆开。当我们考虑具体的产品时，如何向车队运营商收费？那么每次重置，是每次订阅还是保证容量承诺或类似的东西？
 
-
 ## How operators pay, and what makes it bankable · 运营商如何付款，以及什么因素使其有利可图
 
 **[18:23 – 18:43]**
@@ -325,7 +309,6 @@
 **[19:02 – 19:20]**
 **EN:** and as long as there is equity buy-in from everybody involved, is my answer. And if we look at maybe at one part, so how many resets a day or in a specific time frame, does it need to work economically? So, what is the payback period, so to speak, for such a unit?
 **中文：** 我的答案是，只要每个参与者都有股权参与。如果我们看看其中一个部分，那么每天或在特定时间范围内重置多少次，它是否需要经济地运作？那么，这样一个单位的投资回收期是多少？
-
 
 ## Five resets a day: the utilisation math · 一天五次重置：利用率数学
 
@@ -357,7 +340,6 @@
 **EN:** That makes sense. And maybe one more question related to the care. So I mentioned in the intro that you raised 10 million. So what is the plan for this 10 million that you raised? Yeah. So all of the money is going to engineering, proving that the product
 **中文：** 这是有道理的。也许还有一个与护理相关的问题。所以我在介绍中提到你筹集了1000万。那么你们筹集的这1000万有什么计划呢？是的。所以所有的钱都将用于工程设计，证明产品
 
-
 ## Where the $10M goes, and what 2027 has to prove · 1000 万美元的去向以及 2027 年必须证明什么
 
 **[21:17 – 21:35]**
@@ -367,7 +349,6 @@
 **[21:35 – 21:49]**
 **EN:** a third iteration of our products by the end of 2020. And if we then think about a city scale network, so this was probably a very, very different number. So I don't know if you can gauge your number, but what does the capital stack look
 **中文：** 到 2020 年底我们的产品将进行第三次迭代。如果我们考虑城市规模的网络，那么这可能是一个非常非常不同的数字。所以我不知道你是否可以衡量你的数字，但资本堆栈看起来怎么样
-
 
 ## $50M a metro: from venture equity to asset-backed debt · 一座地铁 5000 万美元：从风险投资到资产担保债务
 
@@ -386,7 +367,6 @@
 **[22:35 – 22:48]**
 **EN:** some asset companies that are going to be JVs with the regional partners that are going to make this happen. They're going to bring the ground, they're going to bring the power, they're going to consume the product and bring the operations. So it's a two-tiered approach.
 **中文：** 一些资产公司将与区域合作伙伴建立合资企业，以实现这一目标。他们将带来基础，他们将带来电力，他们将消费产品并带来运营。所以这是一个两层的方法。
-
 
 ## Movable, permittable, live in eight weeks · 可移动、可许可、八周内可居住
 
@@ -410,7 +390,6 @@
 **EN:** itself is designed that way. And I think also there's currently a lot of focus on this layer, to be honest. So quite a lot of interest. And I want to place you inside it. So you have, for example, players like Lyft,
 **中文：** 本身就是这样设计的。老实说，我认为目前人们对这一层也有很多关注。所以非常有兴趣。我想把你放进去。例如，像 Lyft 这样的玩家，
 
-
 ## Lyft, Avis, Move: why route into a third-party network · Lyft、Avis、Move：为何路由至第三方网络
 
 **[24:08 – 24:26]**
@@ -433,7 +412,6 @@
 **EN:** center of the city, stuff with humans. One more question related to also your partnerships, because you mentioned, for example, charging, you have partners and stuff like that. But robotics inside this box, this is wholly developed from Aseon or do you also have
 **中文：** 城市中心，人烟稀少。还有一个问题也与您的合作伙伴关系有关，因为您提到，例如，收费，您有合作伙伴之类的东西。但是这个盒子里面的机器人，这是完全由 Aseon 开发的，或者你也有
 
-
 ## What stays in-house · 内部保留的内容
 
 **[25:32 – 25:46]**
@@ -447,7 +425,6 @@
 **[26:01 – 26:19]**
 **EN:** So what we're optimizing for here is the speed with which we can deploy the stable solution. Right? So yeah, this part of the stack remains very much in-house. And this is what we've hired for. Maybe now let's zoom out a bit, talk a bit more about the layer you're also betting on. So I think
 **中文：** 因此，我们在这里优化的是部署稳定解决方案的速度。正确的？所以，是的，这部分堆栈仍然在内部。这就是我们聘请的目的。也许现在让我们缩小一点，更多地讨论一下您也押注的层。所以我认为
-
 
 ## Are AV depots the new data centres? · AV 仓库是新的数据中心吗？
 
@@ -471,7 +448,6 @@
 **EN:** the AV operators are on top. You're going to see some companies like what we do take a more product-first approach to infrastructure. And I think this very much changes what's possible in terms of owning more of that vertical stack when you're deploying the product record hours.
 **中文：** AV 运营商处于领先地位。你会看到一些像我们这样的公司对基础设施采取更多产品优先的方法。我认为这极大地改变了在部署产品创纪录时间时拥有更多垂直堆栈的可能性。
 
-
 ## Is the cost really decided off the road? · 成本真的是由道路决定的吗？
 
 **[27:39 – 27:58]**
@@ -493,7 +469,6 @@
 **[28:52 – 29:05]**
 **EN:** we'll need to innovate on the operating model, I'd say. Another point is that cities also probably have a say in this. So you're placing your robots in the parking space. And I think the curb space in general is also
 **中文：** 我想说，我们需要对运营模式进行创新。另一点是，城市在这方面也可能有发言权。所以你要把你的机器人放在停车位上。我认为路边空间总体上也是
-
 
 ## Curb space, cities and the traffic externality · 遏制空间、城市与交通外部性
 
@@ -525,7 +500,6 @@
 **EN:** be statics, et cetera, basically remain the same. Other almost vehicles reduce traffic, but every time we gave people a better and a cheaper way to move around, they just move more. So traffic will inevitably increase. For the last stretch, let's look forward. And
 **中文：** 静力学等基本保持不变。其他车辆几乎可以减少交通流量，但每当我们为人们提供更好、更便宜的出行方式时，他们就会移动得更多。那么流量必然会增加。最后一段时间，让我们拭目以待。和
 
-
 ## Europe: why build in the US, and when Aseon arrives here · 欧洲：为什么在美国建设，以及 Aseon 何时到达这里
 
 **[30:56 – 31:12]**
@@ -555,7 +529,6 @@
 **[32:43 – 32:59]**
 **EN:** the rest of the West. And Europe is still a major portion of the global robot tax rollout. So I actually can't wait to deploy European city. Yeah, absolutely. When I heard about your brother, I also immediately thought this is perfect for the dense European cities. So really
 **中文：** 其余的西方国家。欧洲仍然是全球机器人税推出的主要部分。所以我其实已经迫不及待地想部署欧洲城市了。是的，绝对是。当我听说你兄弟时，我也立即想到这非常适合密集的欧洲城市。所以真的
-
 
 ## The one metric for the next twelve months · 未来十二个月的唯一指标
 

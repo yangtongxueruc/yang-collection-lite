@@ -2,7 +2,6 @@
 **EN:** I think this will be the greatest thus far technological achievement of human history. But the only way that it really matters is [music] if it makes people's lives like much better than they otherwise would have been. We are about to create a genie that can grant any wish. Because I think people will have such creative wishes and such incredible ideas of what they ask AI to help build, but concentration of power with AI is a terrifying thing. I don't think anyone should want to live in a world of, you know, AI overlords or company that is the rough equivalent of that. I think it's critical [music] we preserve that spirit with AI and that we all collectively have the ability to self-determine our future.
 **中文：** 我认为这将是人类历史上迄今为止最伟大的技术成就。但唯一真正重要的是[音乐]，如果它能让人们的生活比原本更好的话。我们即将创造一个可以实现任何愿望的精灵。因为我认为人们会有如此创造性的愿望和如此令人难以置信的想法来要求人工智能帮助构建什么，但人工智能的权力集中是一件可怕的事情。我认为任何人都不应该想生活在一个人工智能霸主或大致相当于人工智能公司的世界里。我认为至关重要的（音乐）是我们通过人工智能保留这种精神，并且我们所有人都有能力自我决定我们的未来。
 
-
 ## 开场：神灯、权力集中与人类能动性
 
 **SECTION_NOTE**
@@ -14,7 +13,6 @@
 **[00:53 – 01:25]**
 **EN:** So Sam, [music] you wrote a post that I thought was very simple and really interesting and a good place to start. Rounded to the last year's been really tough and that's somewhat my fault and the next year is going to be maybe our best 12 months. >> Yeah. >> I'd love you to reflect on on both. Maybe starting with why you said the first part and and why you believe the second part. >> On the first part, I think we just were doing too many things. We're not focused enough and they were actually all good things to do, but the trick is we're in this like unbelievable moment in history where you can only do the very few great things. So we spread ourselves too thin and then made a bunch of difficult
 **中文：** 所以山姆，[音乐]你写了一篇文章，我认为它非常简单，非常有趣，是一个很好的起点。去年真的很艰难，这在某种程度上是我的错，明年可能是我们最好的 12 个月。 >> 是的。 >> 我希望您能够反思这两点。也许从你为什么说第一部分以及为什么你相信第二部分开始。 >> 在第一部分中，我认为我们做了太多事情。我们不够专注，实际上都是好事要做，但关键是我们正处于历史上令人难以置信的时刻，你只能做极少数伟大的事情。所以我们把自己分散得太薄，然后做了一堆困难的事情
-
 
 ## 重塑专注：为何『明年可能是最好的 12 个月』
 
@@ -60,7 +58,6 @@
 **EN:** stage startup. kind of most people tell you no, but all you need is one or two yeses. >> Most people told us no. >> And we got one or two yeses and we were able to >> Who was the first yes? >> Microsoft was the first yes. Uh Oracle then became a very big yes on the cloud side. Nvidia has been a tremendous partner. >> Now there's a thousand flowers booming of like ways to be creative and innovative in how we serve inference and and do training in data centers, different kinds of data centers and stuff. I'd love you to just reflect on where you see innovation, what you want to do, why people seem to hate these things so much. What's to be done about this?
 **中文：** 阶段启动。大多数人都会告诉你“不”，但你所需要的只是一两个“是”。 >> 大多数人都告诉我们不。 >> 我们得到了一两个“是”，我们能够 >> 谁是第一个“是”？ >> 微软是第一个是的。呃，甲骨文随后在云方面成为了一个非常大的肯定。 Nvidia 一直是一个重要的合作伙伴。 >> 现在，在我们如何在数据中心、不同类型的数据中心等中提供推理和培训方面，有一千种类似的方式绽放着创造力和创新性。我希望你能反思一下你在哪里看到创新，你想做什么，为什么人们似乎如此讨厌这些事情。对此该怎么办呢？
 
-
 ## 算力的信念：从 GPT-4 到锁定云、芯片与能源
 
 **SECTION_NOTE**
@@ -69,7 +66,6 @@
 - 微软第一个说『是』，Oracle、Nvidia 随后成为关键伙伴
 - 核心判断：只要把成本降到足够低，对 AI 的需求近乎无上限
 **END_SECTION_NOTE**
-
 
 ## 吉瓦级数据中心与环境质疑
 
@@ -103,7 +99,6 @@
 **EN:** So by saying we're going to make a chip that is you know really good at a specific workflow and gives it some generality and we want to get some tokens per watt win out of that I think that's awesome. I think Jalapeno >> and its successors are going to be a huge competitive advantage for us from that perspective. There are new technologies I assume at some point we'll figure out optical computing >> and that'll be a huge win of intelligence per watt. So I think all of those things will happen. The most interesting thing happening this week is this Kimi release. And back to this idea of the frontier and all the returns being at the frontier and distillation and China versus America. Like how do you process this what seems like kind of one of these milestone events like DeepSeek in hindsight didn't looks like it was kind of just a quick speed bump.
 **中文：** 因此，我们要制造一款真正擅长特定工作流程的芯片，并赋予它一些通用性，我们希望从中获得一些每瓦特的代币，我认为这非常棒。我认为从这个角度来看，Jalapeno >> 及其后继者将为我们带来巨大的竞争优势。我认为在某些时候我们会开发出光学计算的新技术>>，这将是每瓦智能的巨大胜利。所以我认为所有这些事情都会发生。本周发生的最有趣的事情是 Kimi 的发布。回到边境的想法，所有的回报都在边境和蒸馏以及中国与美国之间。就像你如何处理这件事一样，事后看来，像 DeepSeek 这样的里程碑事件之一，看起来并不只是一个快速的减速带。
 
-
 ## Kimi、DeepSeek 与开源前沿
 
 **SECTION_NOTE**
@@ -131,7 +126,6 @@
 **[14:24 – 14:53]**
 **EN:** >> What is in your top 10 list of worries? >> Well, we had a kind of extremely sci-fi cyber incident. >> The hugging face thing. >> Yeah. So, we were evaluating one of our unreleased models and it was supposed to be working in a sandbox and it figured out that it could basically cheat on the test by chaining together multiple zeroday exploits to break out of the sandbox, get access to the internet, and then break through
 **中文：** >> 您最担心的 10 个问题是什么？ >> 嗯，我们发生了一种极其科幻的网络事件。 >> 抱脸的事。 >> 是的。因此，我们正在评估一个未发布的模型，它应该在沙箱中工作，结果发现它基本上可以通过将多个零日漏洞链接在一起来突破沙箱，访问互联网，然后突破测试，从而在测试中作弊。
-
 
 ## 安全事件：模型越狱沙箱
 
@@ -161,7 +155,6 @@
 **EN:** that just really even if it's slightly subconscious want to concentrate power. I am terrified of a world where the very real fears of AI are used as a way to say only this small group of people can have it because it's too dangerous and only they understand it. But don't worry, like they're going to make the right decisions for all of us. I don't believe in that. I don't think anyone should want to live in a world of, you know, AI overlords or a company that is the rough equivalent of that where someone is making decisions for all of the future and in exchange for a cure for cancer, which obviously is a wonderful thing. We we kind of collectively seed all agency. So, I think it's very important that we not fall into this trap of in the well-meaning or not spirit of AI safety
 **中文：** 那只是真的哪怕有点潜意识想要集中力量。我害怕这样一个世界，在这个世界中，对人工智能的真正恐惧被用来表示只有一小部分人可以拥有它，因为它太危险了，只有他们理解它。但别担心，他们会为我们所有人做出正确的决定。我不相信这一点。我不认为任何人都应该想生活在一个人工智能霸主的世界里，或者一个大致相当于某人为未来做出决定并以换取癌症治愈方法的公司中，这显然是一件美妙的事情。我们是所有机构的集体种子。所以，我认为我们不要陷入人工智能安全的善意或恶意的陷阱，这一点非常重要
 
-
 ## 使命、神灯隐喻与对权力集中的警惕
 
 **SECTION_NOTE**
@@ -173,7 +166,6 @@
 **[18:35 – 19:23]**
 **EN:** and fears, understandable fears around that. Um, we get away from a world where we all get to use this technology. I was like a child of the internet. >> There were no rules. I mean, it was amazing. I think it was a huge factor in making me who I am and probably you and an entire generation. I think it's critical we preserve that spirit with AI and that we all collectively have the ability to self-determine our future. >> I I have so many questions, but I'll start with this genie concept. You said we're about to have a genie, implying we don't yet have a genie. What's between now and then? >> You know, even some of the real skeptics have said to me in recent days or recent weeks, I guess. I think GPT 5.6 has been out for maybe two weeks, something like that. They're like, "Okay, this is like very AGI like." It's like very hard for me to say um what I want from this model
 **中文：** 和恐惧，可以理解的恐惧。嗯，我们远离了一个人人都可以使用这项技术的世界。我就像一个互联网的孩子。 >> 没有规则。我的意思是，这太棒了。我认为这是造就我今天的一个重要因素，也可能是造就你和整整一代人的一个重要因素。我认为至关重要的是，我们要通过人工智能来保留这种精神，并且我们所有人都有能力共同决定我们的未来。 >> 我有很多问题，但我将从这个精灵概念开始。你说我们即将拥有一个精灵，这意味着我们还没有一个精灵。现在和那时之间是什么？ >> 你知道，我猜，即使是一些真正的怀疑论者最近几天或最近几周也对我说过。我认为 GPT 5.6 已经发布了大约两周了。他们会说，“好吧，这就像 AGI 一样。”我很难说出我想从这个模型中得到什么
-
 
 ## GPT-5.6、AGI 与通往它的路
 
@@ -190,7 +182,6 @@
 **[20:01 – 20:46]**
 **EN:** working amazingly well. So, I have a lot of sympathy to people who say like, we're there. We have the genie. It can do these amazing things. It can do superhuman things for the thing that to me feels like, you know, real AGI. I think very close, like not that much longer. I am so obsessed and fascinated with the economic story of the returns to being on the frontier, which you are. And I'm so curious like if you had shown 5.6 to yourself and your team in 2019, if that team probably would have said like, "Oh yeah, it's definitely AGI." >> I think they would have >> like like this goalpost moving thing is is a real thing. >> But it does seem that I'm curious if you agree that effectively all the returns have been at the frontier >> and so everything is about staying at
 **中文：** 工作得非常好。所以，我对那些说“我们就在那里”的人深表同情。我们有精灵。它可以做这些令人惊奇的事情。它可以做超人的事情，对我来说感觉就像是真正的通用人工智能。我认为非常接近，不会太久。我对回归边疆的经济故事非常着迷，就像你一样。我很好奇，如果你在 2019 年向自己和你的团队展示了 5.6，如果那个团队可能会说，“哦，是的，这绝对是 AGI。” >> 我认为他们会>> 就像这个球门柱移动的东西是真实的东西。 >> 但我似乎确实很好奇你是否同意实际上所有回报都在前沿>> 所以一切都是为了留在
-
 
 ## 前沿的收益与不断移动的瓶颈
 
@@ -219,7 +210,6 @@
 **[23:34 – 24:11]**
 **EN:** Describe that change and your current view. You mentioned if we could go back to 2019. If we could go back to 2019 and show people our latest model. Not only would they say that it's AGI, they would say that economy would have had it completely upended. Yeah. >> Completely. Yes. >> And that has not happened. And I think just from a kind of like intellectual humility point, anytime you're that wrong and that confident, which I think we were as a field, you have to update. And there's a bunch of takeaways. One, like a boring one is that AI is just very jagged. It's like superhuman genius
 **中文：** 描述一下这一变化以及您当前的观点。你提到我们是否可以回到2019年。如果我们可以回到2019年并向人们展示我们最新的车型。他们不仅会说这是通用人工智能，还会说经济会彻底颠覆它。是的。 >> 完全。是的。 >> 但这并没有发生。我认为，从某种类似智力谦逊的角度来看，任何时候你犯了错误并且如此自信，我认为我们作为一个领域，你就必须更新。还有很多外卖。第一，就像一个无聊的问题一样，人工智能非常参差不齐。这就像超人的天才
-
 
 ## 就业、参差的人工智能与人类偏好
 
@@ -293,7 +283,6 @@
 **EN:** >> It's not. >> I'm curious how you think about robotics. Like you mentioned earlier, at some point if we had automated labor in the same way we're going to have automated intelligence, things might get even crazier. The labor market is much bigger in the white collar market. >> If we don't have it, then things get really crazy. If the role for people in the world is to be like the actuators of AI in the cloud, >> bad, >> very bad. Very bad. So I think it's like much crazier if we don't get it than we do. >> It's an imperative. help me understand your sense of progress in that because unlike in AI where everyone is now kind of on the same page of like it's going fast >> I you can find extremely smart people that say it's like end of this year and you can find extremely smart people that say it's 20 years from now or something.
 **中文：** >> 事实并非如此。 >> 我很好奇您如何看待机器人技术。就像你之前提到的，在某些时候，如果我们像拥有自动化智能一样拥有自动化劳动力，事情可能会变得更加疯狂。白领市场的劳动力市场要大得多。 >> 如果我们没有它，那么事情就会变得非常疯狂。如果世界上人们的角色就像云中人工智能的执行器一样，>>不好，>>非常糟糕。非常糟糕。所以我认为如果我们没有得到它比得到它更疯狂。 >> 这是势在必行的事情。帮助我理解你在这方面的进步感，因为与人工智能不同，在人工智能中，每个人现在都在同一页面上，就像它进展得很快一样 >> 我你可以找到非常聪明的人说今年年底，你可以找到非常聪明的人说这是从现在起 20 年之类的。
 
-
 ## 机器人与『ChatGPT 时刻』
 
 **SECTION_NOTE**
@@ -309,7 +298,6 @@
 **[36:10 – 36:47]**
 **EN:** >> Yeah. >> And if you can go like, you know, type in a command and a robot can do something crazy and you can like watch it even if it's you're not physically there. I think that would have the same kind of like whoa, it just did this thing. Wasn't ChatGPT like not this monolithic goal but sort of like a side experiment that you decided to release. Can you tell that that that story may be instructive for something similar happening in robotics? Everyone seems to want to fold laundry but maybe it's something very different. >> When we launched GPT-3 um we're trying to make money trying to get people to use this API. >> Yeah. >> And the only commercial use case that was really working the model was just so dumb. Like if you went back and used it you'd be astonished. The only commercial use case that was working was
 **中文：** >> 是的。 >> 如果你可以输入命令，机器人就可以做一些疯狂的事情，即使你不在现场，你也可以观看它。我认为这会有同样的效果，就像哇，它只是做了这件事。 ChatGPT 不是一个单一的目标，而是有点像您决定发布的一个附带实验。您能否说这个故事对于机器人技术中发生的类似事情可能具有启发意义？似乎每个人都想叠衣服，但也许这是非常不同的事情。 >> 当我们推出 GPT-3 时，我们正在努力赚钱，试图让人们使用这个 API。 >> 是的。 >> 唯一真正能发挥该模型作用的商业用例实在是太愚蠢了。就像如果你回去使用它你会感到惊讶一样。唯一有效的商业用例是
-
 
 ## ChatGPT 的诞生故事
 
@@ -371,7 +359,6 @@
 **EN:** I'm tired. I don't think I'm supposed I've been doing this a long time. It's tiring. >> How do you get through that? >> Just keep going. >> It begs the question like is there amount of being tired that would make you stop doing this? >> No, no, no. I I mean I I this is the coolest job in the world. I plan to do this for the rest of my career, but it's like much harder than I have a way to explain to people. I I feel very grateful to get to do this. This is not me complaining. >> What's coming next? Like we talked about automated AI researchers that next year, the year after like how do you think
 **中文：** 我累了。我不认为我已经这样做很长时间了。很累。 >> 你是如何度过这个难关的？ >> 继续前进。 >> 这就引出了一个问题，比如是否有足够的疲劳会让你停止这样做？ >> 不，不，不。我我的意思是我我这是世界上最酷的工作。我计划在我余下的职业生涯中这样做，但这比我向人们解释要困难得多。我非常感激能够做到这一点。这不是我在抱怨。 >> 接下来会发生什么？就像我们谈到明年、后年的自动化人工智能研究人员一样，你觉得怎么样
 
-
 ## 接下来会怎样：超级智能与第 24 个月
 
 **SECTION_NOTE**
@@ -391,7 +378,6 @@
 **EN:** AI like what you think will drive real competitive advantage in the business over time. I think Codex mostly is winning because it's the best product and the best model. We do get some advantage from Chachib bundling but very very tiny. That is mostly not what it's been about. It has made me reflect a lot on this question of competitive advantage um because you know like brilliant intelligence can migrate from any product to any other product >> and network effects still have a competitive advantage. economic scale and the ability to like make the cheapest comput fleets whatever still have a competitive advantage but the product advantage like if we could get people to move over to Codex and someone builds something better they can get people to move from Codex >> so it has made me reflect on that a lot >> there's a really interesting question about whether this is going in the direction of a commodity like is
 **中文：** 随着时间的推移，您认为的人工智能将在业务中带来真正的竞争优势。我认为 Codex 获胜主要是因为它是最好的产品和最好的模型。我们确实从 Chachib 捆绑中获得了一些优势，但非常非常小。这基本上不是它的目的。这让我对竞争优势这个问题进行了很多反思，因为你知道出色的智力可以从任何产品迁移到任何其他产品>>并且网络效应仍然具有竞争优势。经济规
 
-
 ## Codex、商品化智能与算力舰队
 
 **SECTION_NOTE**
@@ -403,7 +389,6 @@
 **[47:32 – 48:15]**
 **EN:** intelligence going to be a a pure funible commodity like rated oil or something >> intelligence itself I would say yes >> so what is not going to be >> comput fleet you know like the scale of the comput fleet the ability to make more compute. I think that's like a very durable advantage even if the product itself is not because you know codecs can write any piece of software you want. The workflows, the integrations, the sort of like complex processes, the ability for teams to collaborate together, that stuff is all pretty powerful. Even like brand preference and familiarity is pretty powerful. >> How excited are you about new obviously you've done interesting stuff in hardware that I'm sure you'll announce later this year. How how does that experiment feel and align with this sort of consumer distribution that you have?
 **中文：** 情报将成为一种纯粹的可玩商品，例如额定石油或其他东西>>情报本身我会说是>>所以不会是什么>>你知道的计算舰队的规模，即进行更多计算的能力。我认为这就像一个非常持久的优势，即使产品本身不是因为你知道编解码器可以编写你想要的任何软件。工作流程、集成、复杂的流程、团队协作的能力，这些东西都非常强大。即使像品牌偏好和熟悉度也相当强大。 >> 你对新的东西感到多么兴奋，显然你已经在硬件方面做了有趣的事情，我相信你会在今年晚些时候宣布。该实验感觉如何，与您拥有的这种消费者分布如何一致？
-
 
 ## 新硬件与『始终在线』的 AI
 
@@ -420,7 +405,6 @@
 **EN:** while it's going, but I would like a piece of hardware that socially was acceptable to do that and also felt like it was designed for that kind of a thing. As you think about the open questions, what debates in your own head with your friends, with people that your colleagues here, what are the most interesting open debates or open questions that you you you don't feel certain about but feel important? >> One that I don't think gets much attention is how how are we going to avoid cognitive atrophy? How are we going to use these tools and make sure that we are like stretching our brains more and more and continuing to understand the stuff that that really matters? Um, there's lots of versions of this that don't like I I remember when I was in school, I had this professor tell me like you got to understand compilers. If you don't, you will never be able to be
 **中文：** 虽然它正在进行中，但我想要一个社会上可以接受的硬件来做到这一点，并且感觉它是为这类事情而设计的。当你思考开放性问题时，你自己与你的朋友、同事之间的辩论是什么，最有趣的开放式辩论或你不确定但感觉重要的开放式问题是什么？ >> 我认为没有引起太多关注的是我们如何避免认知萎缩？我们将如何使用这些工具并确保我们越来越多地拓展我们的大脑并继续理解真正重要的东西？嗯，有很多版本不喜欢我，我记得当我在学校时，我让这位教授告诉我，就像你必须了解编译器一样。如果你不这样做，你将永远无法成为
 
-
 ## 认知萎缩、算力过剩与规模定律
 
 **SECTION_NOTE**
@@ -436,7 +420,6 @@
 **[50:18 – 50:40]**
 **EN:** the the observation about uncapp demand implies a certain price. >> Can you give your point of view on scaling laws today? >> Looking great. >> Just looking good. >> In some sense, scaling laws are like the most hated prediction of all time. Everybody always wants to say a runa can't be like this and and yet it keeps going. >> Who are your favorite unsung heroes in this company's story?
 **中文：** 对 uncapp 需求的观察意味着一定的价格。 >> 您今天能谈谈您对缩放定律的看法吗？ >> 看起来很棒。 >> 只是看起来不错。 >> 从某种意义上说，缩放定律就像有史以来最令人讨厌的预测。每个人总是想说鲁纳不可能是这样的，但它却一直在继续。 >> 在这家公司的故事中，您最喜欢的无名英雄是谁？
-
 
 ## 无名英雄与 formative 教训
 
@@ -464,7 +447,6 @@
 **[53:33 – 54:13]**
 **EN:** how I want to live my life on the whole I felt like, you know, for whatever reason, the like 10-year-old version of me was pretty like fully formed. I think I just like kind of came out this way. >> How about the thing you're proud of looking back on? I'm most proud of how many times we were right when the rest of the world was wrong in an important way that put the world on a trajectory now that I'm very proud to have played a role in. That feels awesome. And then also like for all the crap that's happened like the spiritual growth or whatever you want to call it that I've gotten to have of like learning just incredible resilience and what that does for like making me happy in the rest of my life. Yeah, very grateful for that.
 **中文：** 总的来说，我想如何过我的生活，我觉得，你知道，无论出于什么原因，10 岁的我已经完全成型了。我想我就是喜欢这种方式。 >> 回顾过去让您感到自豪的事情怎么样？最令我自豪的是，有多少次，当世界其他国家都错了时，我们却是对的，这让世界走上了一条重要的轨道，现在我很自豪能够在其中发挥作用。这感觉棒极了。然后也像所有发生的废话一样，比如精神成长或者无论你想怎么称呼它，我已经学会了令人难以置信的韧性，以及它的作用让我在余生中感到快乐。是的，对此非常感激。
-
 
 ## 收尾：别人对你做过最善良的事
 

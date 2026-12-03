@@ -611,4 +611,3 @@
 **[36:42 – 36:47]**
 **EN:** with anyone that thinks or even to criticize what is done. It's It's even better.
 **中文：** 任何有想法、甚至想批评现有做法的人讨论。那样更好。
-

@@ -2,7 +2,6 @@
 
 > Dmitri Dolgov（Waymo 联合 CEO）在 Startup School 的演讲。下方为按章节排列的逐段中英对照稿，时间戳依据 YouTube 官方章节线性插值。
 
-
 ## 开场：把 AI 带进物理世界
 *Intro: Bringing AI Into the Physical World*
 
@@ -29,7 +28,6 @@
 **EN:** These moments where the Waymo Driver kept everyone safe are happening daily across our fleet. Today, the Waymo Driver is serving around 500,000 trips per week and driving over four million fully autonomous miles every week in 15 cities across the United States. For comparison, that’s over 300 years every week of an average American driver’s annual mileage. The Waymo Driver is accomplishing that with a superhuman safety record. So what does it take to build and deploy an AI agent in the physical world at scale? In Silicon Valley, there’s a common mantra to move fast and break things. However, when you’re dealing with atoms instead of bits, breaking things is not really okay. So the thing you have to do is move fast and ship safely.
 
 **中文：** Waymo Driver 守护所有人安全的这些瞬间，每天都在整个车队中上演。如今，Waymo Driver 每周在遍布美国的 15 座城市里，完成约 50 万次行程，行驶超过 400 万英里的全自动驾驶里程。做个对比：这相当于普通美国人年驾驶里程的 300 多年，每周都在发生。Waymo Driver 以超人的安全记录达成这一切。那么，要在物理世界里大规模地打造并部署一个 AI 智能体，究竟需要什么？硅谷有句流行口号：快速行动，打破陈规。然而，当你面对的是原子而不是比特时，'打破'就真的不可接受了。所以你要做的，是快速行动，同时安全地交付。
-
 
 ## 为什么物理 AI 截然不同
 *Why Physical AI Is Different*
@@ -70,7 +68,6 @@
 
 **中文：** 但我希望，这些经验扎根于我们的切身实践，加上我所能补充的、关于它们在我们的物理智能体部署与安全扩展过程中如何体现的细微之处，能对在座许多正在打造产品、创立公司的你们有所启发和帮助。
 
-
 ## 经验一：Demo 与产品之间隔着一条鸿沟
 *Lesson 1: The Gap Between a Demo and a Product*
 
@@ -97,7 +94,6 @@
 **EN:** It took us about 10 more years to begin providing a service and then five more years to scale to half a million trips per week. The demo took 18 months; the product took about 15 years, but now we’re scaling exponentially. To date, we’ve served well over 20 million fully autonomous trips and we’ve driven well over 200 million fully autonomous miles. We have rider-only vehicles operating in 15 cities across the United States, and we’re scaling exponentially. It took us 15 years to get to that first hundred million miles and about seven months to drive the next hundred million. It took us about eight years to go from the time when we started our initial rider-only operation to the time when we were serving riders in four cities. Earlier this year, we launched four cities in just one day.
 
 **中文：** 我们又花了大约 10 年才开始提供服务，再花 5 年才扩展到每周 50 万次行程。Demo 用了 18 个月；产品用了约 15 年，而如今我们正以指数级扩展。迄今为止，我们已完成远超 2000 万次全自动驾驶行程，行驶远超 2 亿英里全自动驾驶里程。我们的纯无人车在美国 15 座城市运营，且正指数级扩张。我们花了 15 年才跑完第一个 1 亿英里，而下一个 1 亿英里只用了约 7 个月。从最初开展纯无人运营，到覆盖 4 座城市，我们用了约 8 年；而今年初，我们仅在一天之内就新开 4 座城市。
-
 
 ## 可靠性活在「九」的指数阶梯上
 *Why Reliability Lives on an Exponential Curve*
@@ -126,7 +122,6 @@
 
 **中文：** 话说回来，既然这是创业学校，我最不愿做的事，就是给那些早期日子的魔力与兴奋泼太多冷水。那段时光绝对神奇，令人惊叹。请珍惜它、善用它。但关键在于，要对你正在打造的产品、对它所需的性能与可靠性'九'的数量保持诚实，并且不要抄近道去达成。否则，你日后可能会迎来相当粗暴的觉醒。所以，先数清你的'九'，再去数 demo 的播放量。这就引出第二条经验：一旦你知道产品究竟需要几个'九'，它从根本上决定了你必须追求的架构与核心技术路线。每项技术都有一条'性能—投入'曲线，它们往往先陡峭上升，随后趋于平缓。
 
-
 ## 经验二：选对技术曲线
 *Lesson 2: Pick the Right Technology Curve*
 
@@ -135,7 +130,6 @@
 **EN:** And as I just mentioned, every other nine gets an order of magnitude more difficult. A common failure mode is picking the tech that gives you the fastest early ramp, riding that steep curve, feeling like you’re winning, projecting that steep slope into the future and feeling like the sky is the limit, and then hitting the plateau and discovering that the technology path you picked actually flattens out way before the performance required by your product. You might still choose to be on that steep curve for a while for a variety of practical reasons. Maybe you want to prototype something, demo something, or build something in service of learning, but be honest with yourself about whether you’re building for the purpose of a demo, for the purpose of learning, or towards an actual product.
 
 **中文：** 正如我刚才说的，每多一个'九'都要难上一个数量级。一个常见的失败模式，是选了那条让你早期爬升最快的技术，乘着那道陡坡、感觉自己在赢，把那条陡斜线外推到未来、觉得海阔天空，然后撞上平台期，才发现你选的技术路线，在你的产品所需性能之前很久就早早见顶了。当然，出于各种实际原因，你仍可能选择在那条陡坡上待一阵——也许你想做原型、做 demo，或为了学习而搭建什么。但请对自己诚实：你是为了 demo、为了学习，还是在朝着一个真正的产品前进。
-
 
 ## 为什么 Waymo 用摄像头 + 激光雷达 + 雷达
 *Why Waymo Uses Cameras, LiDAR, and Radar*
@@ -176,7 +170,6 @@
 
 **中文：** 具体而言，在硬件上，不要锚定今天的元器件价格。我们现在已经到了第六代 Waymo Driver、也就是今天的 Waymo 硬件套件。每一代，硬件不仅带来了惊人的能力，我们也得以大幅简化、并从根本上降低硬件成本。所以，把你的公司、你的路线押在今天的硬件价格上，无异于把公司押在一个保质期很短、注定会过期的数字上。硬件会变，许多元器件会被商品化、价格下跌。所以要为那个未来而设计，并随时准备升级。
 
-
 ## 经验三：踏准每一波技术浪潮
 *Lesson 3: Ride Every Technology Wave*
 
@@ -203,7 +196,6 @@
 **EN:** Oftentimes I’ve seen a failure mode where a project, a very difficult technical project, succeeds, and then there’s a dead end. That can be very wasteful, that can be completely deflating. The second bit of advice I have here is when pursuing new tech, again, don’t just ask, what does this new tech give me in terms of capability and performance? Also ask, has it simplified my stack? And has it led to fragmentation or unification? Set your launch bar to demand both breakthrough performance and, at the same time, radical simplification and unification.
 
 **中文：** 我常见一种失败模式：一个非常难的技术项目成功了，然后走进了死胡同。这极其浪费，也令人彻底泄气。我的第二条建议是：在追求新技术时，同样不要只问'这项新技术在能力和性能上给了我什么'，还要问'它简化了我的技术栈吗？它带来的是碎片化还是统一？'把你的上线门槛设为：既要突破性的性能，又要彻底简化与统一，二者缺一不可。
-
 
 ## Waymo 基础模型：架构拆解
 *Inside the Waymo Foundation Model*
@@ -244,7 +236,6 @@
 
 **中文：** 所以这条经验里最重要的肌肉，是让你的公司不只是利用当下的技术，还要具备、并练出反复乘上技术浪潮、把创新成果纳入生产环境的能力——不回退、在部署与扩展上不掉节奏、也不被复杂度淹没。那么，我们进入下一条经验。
 
-
 ## 经验四：苦涩的教训依然成立
 *Lesson 4: The Bitter Lesson Still Wins*
 
@@ -278,7 +269,6 @@
 
 **中文：** 利用这种结构不会限制你的模型，不会约束解空间，却给了你一种极有助于扩展的方式。当然，那只是个玩具例子。任何你要在物理世界里部署的非平凡系统，都不会有这种性质。物理世界中不存在那样简单、干净的工程化表征，这恰恰是我们需要端到端系统、需要学习表征与学习嵌入的全部原因。但在物理世界里，结构确实存在：有物理定律、有道路规则、有以相当可预测方式运动的物体。你可以在学习表征之外，利用这种结构来提升性能、简化验证，并最终获得更优的扩展定律。
 
-
 ## 结构增强端到端
 *Structure-Augmented End-to-End*
 
@@ -299,7 +289,6 @@
 **EN:** So the lesson here is to bet on a system that’s maximally learned and minimally constrained, and leverage structure intentionally to boost performance and scaling laws, both in training and in evaluation.
 
 **中文：** 所以这里的经验是：押注一个最大化学习、最小化约束的系统，并有意识地利用结构，在训练和评估两端都提升性能与扩展定律。
-
 
 ## 经验五：每个物理 AI 公司都需要仿真器
 *Lesson 5: Why Every Physical AI Company Needs a Simulator*
@@ -340,7 +329,6 @@
 
 **中文：** 所以你眼前看到的，不只是生成的视频。这是对 Waymo Driver 在闭环中运行的、完整的生成式仿真。这里我们仿真的是：若它遇到一辆停在高速车道上的车，会发生什么。而你还可以走得更远——这是一架飞机在我们前方的高速上降落，或者你可以仿真一头四处游荡的大象走过路口、金门大桥上的雪、或一只走来走去的恐龙。这里的经验是：闭环仿真对评估是绝对必需的，对训练你的物理 AI 智能体也极有价值。你需要高度真实、大规模的仿真来训练和评估。这就把我们带到第六条经验。当你面对如此复杂的问题，你不能只造个模型就收工。
 
-
 ## 经验六：构建 AI 飞轮
 *Lesson 6: Build an AI Flywheel*
 
@@ -355,7 +343,6 @@
 **EN:** Once you have these three pillars, you can create an incredibly powerful flywheel to accelerate your progress. A deployment of your agent in the real world generates data. That data then grounds the simulator and makes it more realistic. The simulator generates harder edge cases for the critic to score and for the agent to learn from. So the agent gets smarter, gets deployed in the physical world, generates more data, and that powers the flywheel and accelerates progress. But a flywheel, of course, will spin in any direction or in place. In order to make it go in the direction you want, you need to guide it by metrics. That brings us to the final lesson: your model is really table stakes, but eval and metrics, that’s your most important, that’s your strategic moat.
 
 **中文：** 一旦有了这三根支柱，你就能创造一个极其强大的飞轮来加速进展。智能体在真实世界的部署产生数据；数据进而夯实仿真器、让它更真实；仿真器生成更难的边界情况，供批评者打分、供智能体学习。于是智能体变得更聪明，被部署到物理世界，产生更多数据，由此驱动飞轮、加速进展。但飞轮当然可能朝任意方向转、或原地空转。要让它朝你想要的方向转，你需要用指标来引导。这就来到最后一条经验：模型其实只是入场券，而评估与指标，才是你最重要的、才是你的战略护城河。
-
 
 ## 经验七：评测是你的战略护城河
 *Lesson 7: Evals Are Your Competitive Advantage*
@@ -378,7 +365,6 @@
 
 **中文：** 它之所以重要，是因为在物理世界里，信任就是一切。评估与指标，正是你赢得信任的途径。你不能只靠谈论巧妙的技术解法、最先进的模型架构、或做一个炫目的 demo 来赢得信任。你是在现场、日复一日、通过不懈地证明你的系统安全、你的系统有效，逐步赢得它。当然，你不能只在闭门中向自己证明。这正是我们公开发布安全数据和持续安全研究的原因。那份赢得的信任，成为你终极的商业优势。你的模型可能被泄露，算法可以被复制，但依托证据级评估和公开审计证明、在真实世界里跑出的数亿英里全自动驾驶，要复制起来难得多得多。
 
-
 ## Waymo 如何比人类安全 17 倍
 *How Waymo Became 17x Safer Than Human Drivers*
 
@@ -393,7 +379,6 @@
 **EN:** It’s based on over 220 million fully autonomous miles. We’re seeing that in the areas where we operate, the Waymo Driver is about 17 times better than human drivers when it comes to crashes that cause serious injury. That really matters because today, somewhere in the world, every 26 seconds, someone loses their life on a road to a crash event. On the current scale, what that means is that Waymo is preventing a serious injury every eight days. This isn’t just a metric on a dashboard. That means that someone’s loved one got to walk through the front door at the end of the day safe and unharmed. These are just the early safety benefits of AI in the physical world, and they will only grow from there. If you look at the broader landscape, the opportunity here is absolutely massive.
 
 **中文：** 它基于超过 2.2 亿英里的全自动驾驶里程。我们看到，在我们运营的区域，涉及到造成重伤的事故时，Waymo Driver 比人类驾驶员好约 17 倍。这很重要，因为今天，在世界的某个地方，每 26 秒就有人因车祸丧生。以当前规模，这意味着 Waymo 每 8 天就防止一起重伤。这不只是仪表盘上的一个指标。它意味着某人的挚爱，在一天结束时平平安安、毫发无伤地走进了家门。这些都只是物理世界 AI 早期的安全收益，而且只会从此增长。放眼更广阔的版图，这里的机会绝对是巨大的。
-
 
 ## 下一个十年属于物理 AI
 *The Next Decade of AI Will Be Physical*

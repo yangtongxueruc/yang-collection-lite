@@ -1,4 +1,3 @@
-
 ## Cold Open：货运盗窃的荒诞现实
 
 **SECTION_NOTE**
@@ -18,7 +17,6 @@
 **[01:04 – 01:20]**
 **EN:** Hello, and welcome to another episode of the Odd Lots podcast. I'm Joe Weisenthal and I'm Tracy Alloway. It's been too long since we've done a trucking episode. This is just an objective fact that we need to get out of the way. It is time. I mean, to be fair. To be fair, I think we both written about trucking in the slots newsletter shortly.
 **中文：** 您好，欢迎收看 Odd Lot 播客的另一集。我是乔·韦森塔尔，我是特雷西·阿洛韦。我们已经很久没有拍摄卡车运输节目了。这只是一个客观事实，我们需要回避。是时候了。我的意思是，公平地说。公平地说，我认为我们很快就在老虎机时事通讯中写了有关卡车运输的文章。
-
 
 ## 开场：卡车运输反弹真的来了
 
@@ -76,7 +74,6 @@
 **EN:** Why are we talking to you? Yeah, sure. So I'm, my name is Reed Loustalot. I have been in freight my entire career, which at this point is is a feels like a long and short ten years at the same time. Started out of college at a freight brokerage. It was a large, large freight brokerage, top five freight brokerage. Then spent some time at a technology company called Trimble.
 **中文：** 我们为什么要和你说话？是的，当然。所以我，我的名字是里德·劳斯塔洛特。我的整个职业生涯都在从事货运工作，这​​十年感觉既漫长又短暂。大学毕业后在一家货运经纪公司工作。那是一家很大很大的货运经纪公司，排名前五的货运经纪公司。然后在一家名为 Trimble 的科技公司工作了一段时间。
 
-
 ## 嘉宾：Reed Loustalot 与 Truck Parking Club
 
 **SECTION_NOTE**
@@ -117,7 +114,6 @@
 **EN:** Freight, freight rates were through. The roof supply flooded the market because there was indeed a very low barrier to entry. And and a lot, a lot has happened as a result of that. And, and, technology is kind of been, you know, technology has really flooded the market, too, I would say over that same period. Yeah. And so there's a lot there's a lot I mean, there's a lot to talk about. So I guess you guys tell me where you want to start. Yeah.
 **中文：** 运费、运价均通过。屋顶供应充斥市场，因为进入门槛确实很低。结果发生了很多很多事情。我想说，在同一时期，技术也确实充斥了市场。是的。所以有很多东西，我的意思是，有很多东西要谈。所以我想你们告诉我你们想从哪里开始。是的。
 
-
 ## 费率上涨的供给侧驱动
 
 **SECTION_NOTE**
@@ -149,7 +145,6 @@
 **[11:46 – 12:25]**
 **EN:** could bring on as much new capacity, as it did like it did during Covid, because there are, you know, fundamental changes, to, to the barrier to entry. And, and the government is really, really put a lot of, or is working to, I guess I should say, put a lot of kind of, barriers in to prevent, bad actors coming in mostly, if you were to kind of look at it from their perspective. So I want to talk more about the barriers, but just before then, I'm really interested in the supply versus demand question. Are there any empirical things that you can look at to show that capacity is coming out of the market?
 **中文：** 可以像新冠疫情期间一样带来尽可能多的新产能，因为你知道，进入壁垒发生了根本性变化。而且，政府真的、真的设置了很多，或者正在努力，我想我应该说，设置了很多障碍来防止坏人大部分进来，如果你从他们的角度来看的话。所以我想更多地谈论障碍，但在此之前，我对供需问题非常感兴趣。您可以查看哪些经验数据来表明产能正在退出市场？
-
 
 ## 运力约束与非本地 CDL
 
@@ -215,7 +210,6 @@
 **EN:** And and everyone's and and all the while, you know, that all that all happened in years past and nobody really looked at it. But then in the last year, everyone's been like, okay, what's, what's really going on there? And, and so that's kind of what's led to, to, to the scrutiny, if you will. So someone with a non-dom CDL has taken a test in the US that it is a c they, they have, or at least in theory, someone with a non-dom CDL. It's not like they're just like, oh yeah, I took a I took a test back and you.
 **中文：** 每个人，一直以来，你知道，这一切都发生在过去的几年里，没有人真正关注它。但去年，每个人都在想，好吧，到底发生了什么？如果你愿意的话，这就是导致审查的原因。因此，拥有非 dom CDL 的人在美国参加了一项测试，证明他们拥有，或者至少在理论上，拥有非 dom CDL 的人。他们并不是说，哦，是的，我参加了一次测试，而你。
 
-
 ## CDL 学校质量与监管审查
 
 **SECTION_NOTE**
@@ -256,7 +250,6 @@
 **EN:** I mean, and and anyone's guess is as good as good as mine on that. Okay, let's take it on to the next sort of sub question here. And it occurs to me that there are sort of two interlinked things that struck me is strike me as interesting. So let's say, okay, you have the Ukrainian, owned trucking company and a lot of non, Ukrainian drivers. And then to your point, though, you know, they're part of a broader network and they might network with Ukrainian, freight brokers etc., etc.. And now you have the Supreme Court ruling, which for the first time opens the door to the possibility of the broker
 **中文：** 我的意思是，任何人的猜测都和我的一样好。好的，让我们继续讨论下一个子问题。我突然想到有两件相互关联的事情让我印象深刻并且让我觉得很有趣。 So let's say, okay, you have the Ukrainian, owned trucking company and a lot of non, Ukrainian drivers.然后就你的观点而言，你知道，他们是更广泛网络的一部分，他们可能与乌克兰、货运经纪人等建立联系。现在你有了最高法院的裁决，这第一次为经纪人的可能性打开了大门
 
-
 ## 经纪人责任与网络效应
 
 **SECTION_NOTE**
@@ -284,7 +277,6 @@
 **[25:14 – 25:41]**
 **EN:** And so as a results of that, freight brokers have been much more scrutiny of who they're hiring. And now, but, but, you know, safety, which is kind of the element we're talking about here with regard to the Supreme Court ruling, is like, okay, what's a safe carrier? Right. And and so far, brokers have really kind of relied on the FMCSA's. They have a a rating. Right.
 **中文：** 因此，货运经纪人对他们雇用的人进行了更加严格的审查。现在，但是，但是，你知道，安全，这是我们在这里讨论的关于最高法院裁决的要素，就像，好吧，什么是安全的承运人？正确的。到目前为止，经纪商确实有点依赖 FMCSA。他们有一个评级。正确的。
-
 
 ## 有组织犯罪与货运盗窃
 
@@ -330,7 +322,6 @@
 **EN:** It's pretty much the same service, right? Like you expect this stuff to go from one place to another. Yeah, yeah, it's in tradition. It's been viewed as an economy. Commodity. But like, now that there's this kind of extra scrutiny on the brokers vetting process and the hiring process, like there might start to be a kind of strata of carriers where, like, they've got the best ratings they've got,
 **中文：** 服务几乎是一样的，对吧？就像你期望这些东西从一个地方到另一个地方一样。是啊是啊，这是传统。它被视为一种经济。商品。但是，现在对经纪人审查过程和招聘过程进行了这种额外的审查，就像可能开始出现一种运营商阶层，他们获得了最好的评级，
 
-
 ## 市场分层与溢价服务
 
 **SECTION_NOTE**
@@ -350,7 +341,6 @@
 **[30:43 – 31:07]**
 **EN:** Like maybe you're waiting hours at a port to pick. Hard to find parking, hard to find parking. Clearly, it's there's a lot to say here. There's a lot to say here. And it's actually interesting because I did just, you know, a truck parked as we run a survey of all of our driver base, basically every week. And I happened a couple weeks ago to do a survey, basically just about like folks opinion, like drivers opinions on the state of the industry.
 **中文：** Like maybe you're waiting hours at a port to pick.停车位难找，停车位难找。显然，这里有很多话要说。这里有很多话要说。 And it's actually interesting because I did just, you know, a truck parked as we run a survey of all of our driver base, basically every week. And I happened a couple weeks ago to do a survey, basically just about like folks opinion, like drivers opinions on the state of the industry.
-
 
 ## 司机士气与行业观感
 
@@ -400,7 +390,6 @@
 **EN:** And we we do talk to these companies because, you know, one thing people ask is like, okay, like if all the trucks are autonomous, like, do they even need to park? Like, does your business still exist? And so we have a whole yeah, we we we one there's still trailers, trailers. They still have to park. Right. They must. Yeah. Or people forgot that there. Then people are suggesting that they'll just keep driving forever.
 **中文：** 我们确实与这些公司交谈，因为，你知道，人们问的一件事是，好吧，如果所有卡车都是自动驾驶的，比如，他们甚至需要停车吗？比如，你的生意还存在吗？所以我们有一个完整的，是的，我们我们一个还有预告片，预告片。他们还得停车。正确的。他们必须。是的。或者人们忘记了那里。然后人们建议他们永远继续开车。
 
-
 ## 自动驾驶卡车的担忧
 
 **SECTION_NOTE**
@@ -424,7 +413,6 @@
 **[36:27 – 36:46]**
 **EN:** Let me let me explain. Let me explain. So I hinted at yields. So electronic logging devices in 2017. It was either 2017 and 2018 I can't I can't remember now. But the government mandated every truck must have an electronic logging device. So drivers are allowed to be allowed to operate 14 hours a day, 11 of which they're allowed to drive.
 **中文：** 让我解释一下。让我解释一下。所以我暗示了收益率。 2017 年的电子记录设备。要么是 2017 年，要么是 2018 年，我不记得了，我现在不记得了。但政府规定每辆卡车都必须配备电子记录装置。因此，司机每天可以工作 14 个小时，其中 11 个小时可以开车。
-
 
 ## 卡车停车是关键基础设施
 
@@ -499,7 +487,6 @@
 **EN:** And that just means that just means his his life is easier. Right? It's less stressful. He's not driving into New York during the World Series every single day. And, and and that's just an anecdote from a driver. Right. So the key thing though, just to understand this is a big function of this is the fact that drivers get paid by the mile and not the hour.
 **中文：** 这仅仅意味着他的生活变得更加轻松。正确的？压力更小了。他不会在世界职业棒球大赛期间每天开车去纽约。而且，而且这只是一个司机的轶事。正确的。因此，关键的是，要了解这一点的一个重要功能是，司机按英里而不是按小时获得报酬。
 
-
 ## 需求侧：数据中心是热点
 
 **SECTION_NOTE**
@@ -559,7 +546,6 @@
 **[48:26 – 49:01]**
 **EN:** but then it's like, okay, you might have drivers and carriers that cannot it's capacity, right? Maybe it's even safe. Well trained. Very fluent in English capacity, but it might not have the scale to sort of plug in to whatever that sort of new network or ecosystem looks like in a world with fewer brokers. Is it really capacity then at that point? And then it also means that the freight brokerage game isn't always going to be a race to the bottom, which, you know, I'm sure there's going to be a broker firm out there who complains, but like the impression you get is a little bit like, you know, it also.
 **中文：** 但接下来就好像，好吧，你的司机和承运人可能无法满足其容量，对吗？也许它甚至是安全的。训练有素。英语能力非常流利，但在经纪人较少的世界中，它可能没有足够的规模来插入任何新的网络或生态系统。那时它真的有能力吗？这也意味着货运经纪游戏并不总是一场逐底竞争，你知道，我确信会有一家经纪公司抱怨，但你得到的印象也有点像，你知道，它也一样。
-
 
 ## 收尾：结构性多于周期性
 

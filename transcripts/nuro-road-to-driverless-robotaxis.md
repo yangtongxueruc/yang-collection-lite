@@ -1,4 +1,3 @@
-
 ## 开场：Dave Ferguson 登场
 
 **SECTION_NOTE**
@@ -26,7 +25,6 @@
 **EN:** Sometimes I just look at my notes. I'm not sure where these bios came from, who came up with them, and if it sounds good, I just roll with it. Sounds good. I just sound old, which which is fine. Which is fine. Well, uh, luckily for those watching on YouTube, you do look young for someone
 **中文：** 有时我只是看我的笔记。我不确定这些简介是从哪里来的，是谁提出的，如果听起来不错，我就用它。听起来不错。我只是听起来老了，这很好。这很好。嗯，呃，幸运的是，对于那些在 YouTube 上观看的人来说，你看起来确实很年轻
 
-
 ## 一、Nuro 的第一个十年
 
 **SECTION_NOTE**
@@ -53,7 +51,6 @@
 **[02:33 – 02:53]**
 **EN:** that's the case. We've had the the blessing of having an unbelievable team throughout every stage of the journey. Yeah. And that has made it uh it has made it both incredibly inspiring showing up to work every day and made us feel very blessed honestly to have so many amazing people give some or many
 **中文：** 就是这样。我们很幸运，在整个旅程的每个阶段都有一支令人难以置信的团队。是的。这使得每天上班都变得令人难以置信的鼓舞人心，也让我们感到非常幸运，有这么多了不起的人给予一些或很多
-
 
 ## 二、是什么让 AV 公司高管坚持了这么久
 
@@ -99,7 +96,6 @@
 **[05:01 – 05:16]**
 **EN:** reason why a lot of us that have been around for a while continue to to stick around while we're able. Yeah. No, that's cool because I think uh in general, you know, working at any company or any industry for that long is impressive and especially one that is this challenging but sounds like quite
 **中文：** 这就是为什么我们中的许多人已经存在了一段时间了，只要有能力，就会继续坚持下去。是的。不，这很酷，因为我认为，呃，总的来说，你知道，在任何公司或任何行业工作这么长时间都是令人印象深刻的，尤其是在一个如此具有挑战性但听起来相当不错的公司或行业。
-
 
 ## 三、双 CEO 架构：优势、风险与分工
 
@@ -178,7 +174,6 @@
 **EN:** finance, legal, regulatory, policy uh that rolls up uh through me. Now, we're both still very involved in almost every uh really substantial decision uh that needs to get made, which is great. Um but uh otherwise there there is that that technical breakdown across the orgs.
 **中文：** 金融、法律、监管、政策呃这些都通过我卷起来。现在，我们仍然积极参与几乎每一个需要做出的重大决定，这很棒。嗯，但是呃，否则整个组织都会出现技术故障。
 
-
 ## 四、经营一家 AV 公司：技术侧与商业侧谁更难
 
 **SECTION_NOTE**
@@ -218,7 +213,6 @@
 **[12:04 – 12:17]**
 **EN:** we're in it and and that's what we remain excited about 10 years later. Definitely. No, sounds like a lot of uh opportunity and challenges and I can see why you've been at the company for 10 years. If if I could hold down a real job, you're almost inspiring me to go look at Nuro's job board and see what
 **中文：** 我们参与其中，这也是我们 10 年后仍然感到兴奋的事情。确实。不，听起来机会和挑战很多，我明白你为什么在公司工作了 10 年。如果我能保住一份真正的工作，你几乎激励我去看看 Nuro 的招聘页面，看看有什么
-
 
 ## 五、Nuro 的独特路径与 Nuro–Lucid–Uber 合作
 
@@ -261,7 +255,6 @@
 **EN:** the depots, the charging, the maintenance, whatnot. Uber also handles the app and the the consumer side. So you or I can use our Uber app and get one of these vehicles. And as these vehicles drive and operate on the Uber network, Nuro is compensated through you, you can think of it as effectively
 **中文：** 仓库、充电、维护等等。 Uber 还负责应用程序和消费者方面。因此，您或我可以使用我们的 Uber 应用程序并获得其中一辆车辆。当这些车辆在 Uber 网络上行驶和运营时，Nuro 通过您获得补偿，您可以将其视为有效
 
-
 ## 六、这项合作最吸引人的地方
 
 **SECTION_NOTE**
@@ -281,7 +274,6 @@
 **[15:14 – 15:33]**
 **EN:** get there. But today Uber manages operations something that they are perhaps best in the world at doing. Lucid builds amazing vehicles and Nuro works on the autonomy side and so it feels like a really nice marriage of how the ecosystem can come together to build what we hope is going to be an
 **中文：** 到那里。但如今，Uber 管理的运营可能是世界上最擅长的。 Lucid 制造了令人惊叹的车辆，而 Nuro 则致力于自动驾驶方面，因此感觉这是一个非常好的结合，生态系统如何聚集在一起构建我们希望成为的
-
 
 ## 七、垂直整合，还是专业分工
 
@@ -326,7 +318,6 @@
 **[17:42 – 18:01]**
 **EN:** about how it's more fun to be uh a pirate ship than the Navy. Um, you know, the ability to focus and move quickly and and really be incredibly determined to get one thing really really right and make sure that that's the right thing. I think that has been a very key principle for us over time.
 **中文：** 关于成为一艘海盗船比成为海军更有趣。嗯，你知道，集中注意力、快速行动的能力，以及真正坚定地把一件事做对的能力，并确保那是正确的事情。我认为随着时间的推移，这对我们来说一直是一个非常关键的原则。
-
 
 ## 八、软件与硬件：一体两面
 
@@ -376,7 +367,6 @@
 **EN:** perspective you probably want to make sure that your hardware is future-proofed at the expense of being a little bit conservative because you you know the the cost of getting it wrong and and the hardware not um satisfying the requirements of of autonomy is pretty significant.
 **中文：** 从角度来看，您可能希望确保您的硬件能够面向未来，但代价是有点保守，因为您知道犯错的成本，并且硬件不能满足自动驾驶的要求是相当重要的。
 
-
 ## 九、Nuro–Lucid–Uber 机器人出租车的硬件栈
 
 **SECTION_NOTE**
@@ -415,7 +405,6 @@
 **EN:** and frankly that that to us is extremely exciting because that that is we believe very much the future of personal car ownership is that you and I and everyone else are going to have L4 capable vehicles that that can both transport us and our families around and run errands for us but could also then be used in um
 **中文：** 坦率地说，这对我们来说非常令人兴奋，因为我们非常相信个人汽车所有权的未来是你我和其他所有人都将拥有 L4 功能的车辆，这些车辆既可以运送我们和我们的家人并为我们跑腿，也可以用于嗯
 
-
 ## 十、硬件变便宜之后，如何做出差异化
 
 **SECTION_NOTE**
@@ -451,7 +440,6 @@
 **[24:23 – 24:42]**
 **EN:** side in particular is incredibly safe and gives us the opportunity to create superhuman performance in terms of safety and comfort. Uh but as long as it does then uh the entire industry benefiting from even more scale and dragging those prices down and making it even easier to get autonomy systems on
 **中文：** 特别是 side 非常安全，让我们有机会在安全性和舒适性方面创造超人的表现。呃，但只要它确实如此，整个行业就会受益于更大的规模，并拉低价格，并使自动驾驶系统更容易运行
-
 
 ## 十一、Nuro–Lucid–Uber 的最新里程碑
 
@@ -498,7 +486,6 @@
 **EN:** um, on the hardware side, let alone the software side, is really, really hard. And there are very, very few OEMs that have ever done this before. Uh, and so it's no joke. Uh, and you know, we we really appreciate the partnership we have with Lucid and Uber. All three of us are very very bought into getting
 **中文：** 嗯，在硬件方面，更不用说软件方面，真的非常非常困难。以前很少有 OEM 厂商做过这样的事情。呃，所以这不是玩笑。呃，你知道，我们非常感谢与 Lucid 和 Uber 的合作。我们三个人都非常热衷于获得
 
-
 ## 十二、拿掉安全员：无人驾驶测试的门槛与 Nuro 的历史部署
 
 **SECTION_NOTE**
@@ -543,7 +530,6 @@
 **[29:41 – 29:58]**
 **EN:** our safety case and that validation process is as important and as valuable as what we have done on autonomy. you know, it's that important to get it right. We have to earn the right to put our vehicles on public roads with our communities, with our kids, with other people's kids. Um, and so we take it
 **中文：** 我们的安全论证和验证过程与我们在自动驾驶方面所做的工作一样重要和有价值。你知道，把事情做好是非常重要的。我们必须赢得将我们的车辆与我们的社区、我们的孩子以及其他人的孩子一起放在公共道路上的权利。嗯，所以我们接受它
-
 
 ## 十三、Nuro Driver 如何跨车型、跨地域泛化
 
@@ -610,7 +596,6 @@
 **EN:** would have been even remotely possible. Um, but but now we have these foundation models that are just so powerful and they're they're picking up so much more than what what they used to pick up that we're able to get this level of of scalability that is really really impressive.
 **中文：** 甚至是有可能的。嗯，但是现在我们有了这些非常强大的基础模型，它们所获得的功能比以前要多得多，以至于我们能够获得这种级别的可扩展性，这真的非常令人印象深刻。
 
-
 ## 十四、与 Uber 的关系、合作的演进与 Nuro 的目标
 
 **SECTION_NOTE**
@@ -671,7 +656,6 @@
 **[37:12 – 37:29]**
 **EN:** was built on top of smartphone technology, you know, Uber couldn't have existed before that, I think we're going to see incredible new opportunities for industry in the future built on top of autonomy and that, you know, that's that's pretty exciting. Yeah, definitely. Well, I think uh I'll
 **中文：** 是建立在智能手机技术之上的，你知道，Uber 在此之前不可能存在，我认为我们将在未来看到建立在自动驾驶之上的令人难以置信的新行业机会，你知道，这非常令人兴奋。是的，绝对是。嗯，我想呃我会
-
 
 ## 十五、结语
 

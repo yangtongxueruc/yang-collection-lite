@@ -1,4 +1,3 @@
-
 ## 开场与 Junko Yoshida 介绍
 
 **SECTION_NOTE**
@@ -46,7 +45,6 @@
 **EN:** It's impressive. The thing that I think many of us journalists who've been covering autonomous vehicles or even ate us, right, over the years, I think it lasts a few years. We are just so enamored by the advancement of artificial intelligence. And we kind of think that AV is a solved problem. And I think what we are beginning to see in the last eight months, 10 months, 12 months
 **中文：** 令人印象深刻。我认为我们许多记者多年来一直在报道自动驾驶汽车，甚至吃掉我们，我认为这种情况会持续几年。我们对人工智能的进步非常着迷。我们认为 AV 的问题已经解决了。我认为我们在过去 8 个月、10 个月、12 个月中开始看到的情况
 
-
 ## 记者在 AV 报道中常犯的错
 
 **SECTION_NOTE**
@@ -65,7 +63,6 @@
 **[04:56 – 05:13]**
 **EN:** I don't think anybody is doing that very well at the moment. Well, I think we'll talk about what you do. But I think you're one of the folks doing a good job of that and kind of identifying these issues because you're right. I do focus on the business of right here. I think that might even be a tagline I mentioned in the past.
 **中文：** 我认为目前没有人在这方面做得很好。好吧，我想我们会谈谈你所做的事情。但我认为你是在这方面做得很好并且能够识别这些问题的人之一，因为你是对的。我确实专注于这里的业务。我认为这甚至可能是我过去提到过的口号。
-
 
 ## AV 格局现状与被忽视的因素
 
@@ -118,7 +115,6 @@
 **EN:** there are steps that we have to take to get there. And I don't think we know enough about what steps the industry has already taken. I don't think we have asked enough questions to get the right answers. So you mentioned AV as a or you don't feel that AV is a solved problem. I am pretty sure I'm guilty of taking the other side.
 **中文：** 为了实现这一目标，我们必须采取一些步骤。我认为我们对行业已经采取的措施了解不够。我认为我们提出的问题还不够多，无法得到正确的答案。所以你提到 AV 是一个问题，或者你不认为 AV 是一个已解决的问题。我很确定我站在了另一方的立场上而感到内疚。
 
-
 ## AV 是已解决的问题吗？边缘案例为何仍重要
 
 **SECTION_NOTE**
@@ -153,7 +149,6 @@
 **[10:22 – 10:40]**
 **EN:** Are we prepared for that? Yeah, no, I think that is a very fair question and kind of gets at the you know, these edge cases, like you've said, happen point one or point oh one or point oh one or point oh one percent. But when you're doing millions of rides, a one in a million, you know, you start doing millions of rides a day,
 **中文：** 我们为此做好准备了吗？是的，不，我认为这是一个非常公平的问题，你知道，这些边缘情况，就像你所说的，发生在百分之一或百分之一或百分之一或百分之一。但是当你进行数百万次骑行时，百万分之一，你知道，你开始每天进行数百万次骑行，
-
 
 ## Waymo 七月四日事件与本可做得更好的地方
 
@@ -250,7 +245,6 @@
 **EN:** And I mean, you can look at the videos. There's, you know, I counted, you know, dozens, if not more, you know, vehicles basically just stalled sitting there all in a line. And yeah, so I do think that's an area where, you know, more transparency would be good. Yeah, that's right.
 **中文：** 我的意思是，你可以看视频。你知道，我数了一下，你知道，有几十辆，甚至更多，你知道，车辆基本上就停在那里，排成一排。是的，所以我确实认为在这个领域，提高透明度会更好。是的，没错。
 
-
 ## 所有 AV 公司都该按 Waymo 的标准来评判吗？
 
 **SECTION_NOTE**
@@ -269,7 +263,6 @@
 **[17:35 – 17:51]**
 **EN:** For sure. For sure. Yeah. Yeah. And I mean, like I said, I do think a lot of other companies are watching their learning. And you also mentioned something around, which I think ties into this, this hybrid or full autonomy, maybe versus hybrid autonomy. And I do think you're right.
 **中文：** 一定。一定。是的。是的。我的意思是，就像我说的，我确实认为很多其他公司正在关注他们的学习。你还提到了一些周围的事情，我认为这与此有关，这种混合或完全自主，也许与混合自主相对。我确实认为你是对的。
-
 
 ## 混合自动驾驶作为扩容路径
 
@@ -294,7 +287,6 @@
 **EN:** when they're encountering these crazy situations and, you know, there's hundreds of cars and they have to call for help or assistance. There may not be enough operators, right, to guide them. Yeah. No, that's, you know, I think there are two things here, Harry. You know, I actually a little bit debated on this last time when we had the prep call that you mentioned that that, well,
 **中文：** 当他们遇到这些疯狂的情况时，你知道，有数百辆汽车，他们必须寻求帮助或援助。可能没有足够的操作员来指导他们，对吧。是的。不，那是，你知道，我认为这里有两件事，哈利。你知道，当我们上次召开准备电话会议时，我实际上对此进行了一些辩论，你提到了这一点，嗯，
 
-
 ## 去掉安全员是否等于自治成熟度
 
 **SECTION_NOTE**
@@ -309,7 +301,6 @@
 **[19:29 – 19:50]**
 **EN:** I mean, it's, you know, I think in your latest article, you mentioned something like Waymo is using 70 remote assistance. Is that what you wrote in your story? I think they mentioned that after the blackout, I want to say they shared their ratio of Waymo remote operators. I want to say 64 to one.
 **中文：** 我的意思是，你知道，我想在你最新的文章中，你提到了 Waymo 正在使用 70 个远程协助。你的故事里是这么写的吗？我想他们提到停电后，我想说他们分享了 Waymo 远程操作员的比例。我想说 64 比 1。
-
 
 ## 远程操作员在扩容与乘客信心中的作用
 
@@ -357,7 +348,6 @@
 **[22:31 – 22:51]**
 **EN:** or very strenuous situations and more of a tier two. Right. So I guess some transparency there into how they're the ratios that they might be running or what they're doing. Right. Yeah. And the other thing you mentioned was having a safety driver in the car is important. And I guess it made me think of companies like Zoox,
 **中文：** 或非常艰苦的情况以及更多的第二级。正确的。因此，我认为他们可能运行的比率或正在做什么的情况具有一定的透明度。正确的。是的。您提到的另一件事是车内配备一名安全驾驶员很重要。我想这让我想起了像 Zoox 这样的公司，
-
 
 ## AV 监管与如何确保最安全部署
 
@@ -414,7 +404,6 @@
 **EN:** It's the business model is to scale quickly. So I think that's an interesting thing to watch. Yeah. Yeah. Are there any other before we pivot to our exciting panel, which I think is going to touch on some of these themes at ATS in San Diego. Are there any other companies or, you know,
 **中文：** 它的商业模式是快速扩展。所以我认为这是一件值得关注的有趣的事情。是的。是的。在我们转向激动人心的小组讨论之前，还有其他的讨论吗？我认为该小组将在圣地亚哥的 ATS 会议上触及其中的一些主题。还有其他公司吗，或者，你知道，
 
-
 ## 伦敦 AV 格局与关键玩家
 
 **SECTION_NOTE**
@@ -429,7 +418,6 @@
 **[26:56 – 27:23]**
 **EN:** Wayve is doing and because Wayve at this point is not a, you know, L4, right? They're doing L4. And so the here's the thing, Harry. One of the things that I wanted to become an independent journalist was that, you know, if you cover technology companies, you're kind of beholden to, you know, writing down what this technology companies tells you because
 **中文：** Wayve 正在做，因为 Wayve 目前还不是 L4，对吗？他们正在做L4。事情就是这样，哈利。我想成为一名独立记者的一件事是，你知道，如果你报道科技公司，你会有点感激，你知道，写下这些科技公司告诉你的事情，因为
-
 
 ## 透明度与记者报道 AV 行业的困难
 
@@ -450,7 +438,6 @@
 **EN:** So I am familiar with that culture, but I think that culture has even more escalated these days that all bets off. If the company says this, people write, write it down. And, um, I, I would like to have the opportunity with the, you know, the things like, um, you know, people are talking about end-to-end machine learning systems.
 **中文：** 所以我很熟悉这种文化，但我认为这种文化现在已经更加升级，所有的赌注都被押注了。如果公司这么说，人们就会写下来。而且，嗯，我，我希望有机会，你知道，人们正在谈论端到端机器学习系统。
 
-
 ## 行业报道与学术研究的鸿沟
 
 **SECTION_NOTE**
@@ -465,7 +452,6 @@
 **[29:02 – 29:21]**
 **EN:** So everybody's taking company's word for it and everybody looks smart because you were just writing down what the company say that, well, this is what it is. E to E has solved the problem. And I don't think that's, that's, that's true. Well, I think you bring up a good point with end-to-end because it is very hard.
 **中文：** 所以每个人都相信公司的话，每个人看起来都很聪明，因为你只是写下了公司所说的，嗯，就是这样。 E到E已经解决了这个问题。我不认为那是真的。嗯，我认为你在端到端方面提出了一个很好的观点，因为它非常困难。
-
 
 ## 端到端 AI 及其潜在价值
 
@@ -494,7 +480,6 @@
 **EN:** Yeah, that's a very important if. I think we have to actually keep that always in mind. There's big ifs. Yeah. And London, I think I'm also excited about you mentioned Wayve. They've obviously raised billions of dollars and they're kind of the homegrown, you know, getting a lot of support from the local governments
 **中文：** 是的，这是一个非常重要的如果。我认为我们必须始终牢记这一点。有很大的如果。是的。伦敦，我想我也对你提到韦夫感到兴奋。他们显然已经筹集了数十亿美元，而且是本土企业，得到了地方政府的大力支持
 
-
 ## 伦敦令人兴奋的 AV 进展
 
 **SECTION_NOTE**
@@ -517,7 +502,6 @@
 **[31:36 – 31:45]**
 **EN:** because as I mentioned at the beginning, you and I are going to be speaking on a panel on July 30th in San Diego at ATS. My first question, do you know what ATS stands for?
 **中文：** 因为正如我在开头提到的，你和我将于 7 月 30 日在圣地亚哥 ATS 的一个小组上发表演讲。我的第一个问题，你知道ATS代表什么吗？
-
 
 ## ATS 2026 与「Journalist Panel」
 
@@ -581,7 +565,6 @@
 **[35:30 – 35:42]**
 **EN:** So I think a quick fun one to end, but I'm sure we'll have a good discussion there. All right. Good call. Thanks for inviting me, Eric. This was a lot of fun. Definitely. And I think what I'm going to do,
 **中文：** 所以我认为这是一个快速有趣的结束，但我相信我们会在那里进行良好的讨论。好的。打得好。谢谢你邀请我，埃里克。这很有趣。确实。我想我要做什么
-
 
 ## 结语与最终思考
 

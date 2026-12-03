@@ -1,4 +1,3 @@
-
 ## 冷开场：Token 消耗 86 倍增长的震撼
 
 **SECTION_NOTE**
@@ -14,7 +13,6 @@
 **[00:17 – 00:53]**
 **EN:** token consumption has gone up 86 times. Wow. So it's really, really quite incredible. We were not expecting usage to be the way that has been. And it's been across the board where it's not just being in the tech and tech adjacent departments. We have seen people in finance, people in operations, people in the people team using a agentic coding workflows. And as a technologist, that's just super exciting to give this new capability, to see this new power to people who haven't been able to use it before.
 **中文：** 代币消费量增长了 86 倍。哇。所以这真的非常非常令人难以置信。我们没想到用法会像现在这样。而且它是全面的，不仅仅是在技术和技术相邻部门。我们已经看到财务人员、运营人员、人员团队中的人员使用代理编码工作流程。作为一名技术专家，能够为以前无法​​使用它的人们提供这种新功能，看到这种新功能，真是太令人兴奋了。
-
 
 ## 开场：AI 投资应用的定位之问
 
@@ -60,7 +58,6 @@
 **EN:** Totally. Well, yeah. Especially when everyone is going to have access to like really, really intelligent models. Anyway, enough talk from us. I'm really excited we have the perfect guests to talk about this. Actually understanding the implementation of AI within the investment or asset management context, we are going to be speaking with Gary Gary Collier, Man Group CTO, as well as Tushar Fernando, the firm's head of data and AI. So like I said, really the perfect guests, Gary and Tushar, thank you both so much for coming on Odd Lots.
 **中文：** 完全。嗯，是的。尤其是当每个人都可以访问真正非常智能的模型时。无论如何，我们已经说得够多了。我真的很高兴我们有完美的嘉宾来谈论这个问题。为了真正了解人工智能在投资或资产管理领域的实施，我们将与英仕曼集团首席技术官加里·加里·科利尔 (Gary Gary Collier) 以及该公司数据和人工智能主管图沙尔·费尔南多 (Tushar Fernando) 进行交谈。就像我说的，加里和图沙尔真的是完美的客人，非常感谢你们来到 Odd Lot。
 
-
 ## 嘉宾介绍与 Man Group 全景
 
 **SECTION_NOTE**
@@ -85,7 +82,6 @@
 **EN:** And then from an AI perspective, it's about how do we give the great capabilities that we now have to our quants, to our researchers, and to our fundamental portfolio managers? Yeah. Tushar, I wanted to ask you about this because I think your title actually used to be head of Data and Machine Learning, and now it's head of data and AI. Like what exactly how do you think about the difference between those two terms, machine learning versus AI? That's a really good question.
 **中文：** 然后从人工智能的角度来看，我们如何为我们的量化分析师、我们的研究人员和我们的基础投资组合经理提供我们现在拥有的强大能力？是的。 Tushar，我想问你这个问题，因为我认为你的头衔实际上曾经是数据和机器学习主管，现在是数据和人工智能主管。您究竟如何看待机器学习与人工智能这两个术语之间的区别？这是一个非常好的问题。
 
-
 ## 从机器学习到生成式 AI 的演变
 
 **SECTION_NOTE**
@@ -105,7 +101,6 @@
 **[08:25 – 08:56]**
 **EN:** what they were doing on a screen, and let's say 2022 or something like that, what exactly has changed with the use of generative AI? What are you doing differently? I think if you were to walk across the floor, you would see the different, windows, different tools and use now, regardless of role, whether it be trading quant research or discretionary investing. And so chatting to a couple of discretionary analysts, last week and they were commenting to me
 **中文：** 他们在屏幕上做了什么，比如说 2022 年或类似的事情，生成式人工智能的使用到底改变了什么？你在做什么不同的事情？我认为，如果你走过地板，你会看到不同的窗口、不同的工具和使用，无论角色如何，无论是交易量化研究还是全权投资。上周与几位全权分析师聊天，他们向我发表了评论
-
 
 ## AI 落地：各角色屏幕上的变化
 
@@ -155,7 +150,6 @@
 **EN:** drive every step of a particular trade or project, you have a system that can, you know, do the research, it can generate ideas, it can test the hypotheses, and then it can even execute on them. Is that something that you're sort of working towards, or is it still too far away for you guys to to even be contemplating? No, no, that's not too far away at all. In fact, that's something we've been like working on for quite some time now.
 **中文：** 驱动特定交易或项目的每一步，你有一个系统可以，你知道，做研究，它可以产生想法，它可以测试假设，然后它甚至可以执行它们。这是你们正在努力实现的目标，还是距离你们还太遥远，甚至无法考虑？不不不，那根本就不远。事实上，我们已经为此努力了一段时间了。
 
-
 ## Agentic 工作流：系统化地构建系统化策略
 
 **SECTION_NOTE**
@@ -188,7 +182,6 @@
 **EN:** What would you like to have more of right now in order to improve your process? Is it compute? Is it data? If you could snap your fingers and have more of something, what would it be? Well, you can always use more compute and you can always use more, more data. But I think what the bigger problem is here, the the world of opportunity that's afforded by the AI capabilities that we're seeing and of course, being delivered all the time, the envelope is expanding like so, quickly.
 **中文：** 为了改进您的流程，您现在想要更多什么？是计算吗？是数据吗？如果你可以打响指并拥有更多东西，那会是什么？嗯，你总是可以使用更多的计算，你总是可以使用更多、更多的数据。但我认为更大的问题是，我们所看到的人工智能能力所提供的机遇世界，当然，一直在交付，范围正在如此迅速地扩大。
 
-
 ## 真正的瓶颈：不是算力不是数据，是组织变革
 
 **SECTION_NOTE**
@@ -216,7 +209,6 @@
 **[18:29 – 18:55]**
 **EN:** that you have to like this ingestion pipeline. Like what is it consist of? Yeah I can say that one. So I think the for for us it really depends on the type of data that is broadly three types of data that we look at. The first one is market data that's often very structured data. Things like order books we ingest every tick from most exchanges,
 **中文：** 你必须喜欢这个摄取管道。比如它是由什么组成的？是的，我可以这么说。因此，我认为对我们来说，这实际上取决于数据的类型，即我们所查看的大致三种类型的数据。第一个是市场数据，通常是非常结构化的数据。比如订单簿，我们从大多数交易所获取每笔报价，
-
 
 ## 数据架构：三层结构与语义层
 
@@ -258,7 +250,6 @@
 **[22:05 – 22:35]**
 **EN:** because that's really an important thing in idea generation that knows the AI field in one data set is linked to a data set to a field in another data set, it can quickly navigate between tickers and the sectors for macro insight. What do you think is most important? Having the latest frontier model or a beautiful set of structured, tagged and labeled data? Yeah, I'd say it depends on the task that you're trying to do.
 **中文：** 因为知道一个数据集中的 AI 字段与另一个数据集中的一个数据集相关联，这对于创意生成来说确实是一件重要的事情，因此它可以在股票代码和行业之间快速导航，以获取宏观洞察。你认为最重要的是什么？拥有最新的前沿模型或一组漂亮的结构化、标记和标签数据？是的，我想说这取决于你想要完成的任务。
-
 
 ## 模型选择策略：预算联邦化与教育，而非路由
 
@@ -309,7 +300,6 @@
 **EN:** control system, often the coding agent will send the command, it will process the entire result that comes back from that command as tokens. Instead, there's some really simple tools, some simple basic steps that you could use that instead of calling an LLN to do inference and tool calls, it can just intercept that tool call and do it outside of the agenda loop. If I was looking at a chart of your overall token consumption, what would I mean? I assume it's upward sloping. Despite some of these efficiency efforts, but like how steep is the slope at the moment?
 **中文：** 在控制系统中，编码代理通常会发送命令，它将处理从该命令返回的整个结果作为令牌。相反，有一些非常简单的工具，您可以使用一些简单的基本步骤，而不是调用 LLN 来进行推理和工具调用，它可以拦截该工具调用并在议程循环之外执行。如果我查看您的总体代币消费图表，我的意思是什么？我认为它是向上倾斜的。尽管做出了一些提高效率的努力，但目前的坡度有多陡？
 
-
 ## Token 消耗爆炸：86 倍的驱动因素
 
 **SECTION_NOTE**
@@ -347,7 +337,6 @@
 **EN:** If I'm a PM or, I don't know, a quant sitting in front of a risk management committee or a regulator, what does explainability actually look like, and how am I translating the model outputs into something that is understandable and also, I guess, defensible? Yeah, you're right, explainability is super important to us. And to be clear, the sort of business that we're, in is not the high frequency trading business
 **中文：** 如果我是一名产品经理，或者（我不知道）坐在风险管理委员会或监管机构面前的量化分析师，可解释性实际上是什么样的，以及我如何将模型输出转化为可以理解的东西，而且我想也是可以辩护的？是的，你是对的，可解释性对我们来说非常重要。需要明确的是，我们从事的业务不是高频交易业务
 
-
 ## 可解释性与风控：交易必须能讲清楚
 
 **SECTION_NOTE**
@@ -376,7 +365,6 @@
 **EN:** Opportunities off the board, because the potential profit isn't big enough to justify the spend to getting up to speed. This strikes me as something that I could potentially help with or solve for, of creating a new opportunity set by reducing some of the upfront human labor costs. Is that something that you think about or have seen specifically so far in terms of Man Group? I think it's likely happening incrementally at, margins. If we start to sum up, they all of the different, like micro augmentations that we see across the firm.
 **中文：** 董事会之外的机会，因为潜在利润不足以证明支出足以加快速度。在我看来，这是我可以帮助或解决的问题，通过减少一些前期人力成本来创造新的机会。这是您迄今为止在英仕曼集团中所想到或所看到的具体情况吗？我认为这可能会在边缘逐渐发生。如果我们开始总结，它们都是不同的，就像我们在整个公司看到的微增强一样。
 
-
 ## AI 打开新市场：边缘市场的机会集
 
 **SECTION_NOTE**
@@ -400,7 +388,6 @@
 **[36:01 – 36:30]**
 **EN:** Are you looking for more traditional investors who I guess have a stronger intuition about how these things might play out, or some sort of combination of characteristics? What do you look for now? I think very fair to say, and this is, something I've been making a strong case for that everyone we hire now into the firm should up the bar with respect to AI, regardless of the role that they're coming in today.
 **中文：** 您是否正在寻找更传统的投资者，我认为他们对这些事情可能如何发展有更强烈的直觉，或者某种特征的组合？你现在在寻找什么？我认为这很公平，我一直在强烈主张，我们现在雇用到公司的每个人都应该在人工智能方面提高标准，无论他们今天担任什么角色。
-
 
 ## 人才标准：全员 AI 门槛与『指挥家』型人才
 
@@ -430,7 +417,6 @@
 **EN:** Or you could have this sort of democratizing effect where maybe you're a junior employee with not as much experience, but now you can automate a bunch of tasks, you can learn from AI, you can use it for research and things like that. What are you seeing more of at the moment? Like the superstar dynamic or the democratization of skill sets throughout Man Group? I think we're seeing, both, genuinely, both. I think given the size of the firm, I would say more of the latter.
 **中文：** 或者你可以产生这种民主化效果，也许你是一名经验不足的初级员工，但现在你可以自动化一堆任务，你可以从人工智能中学习，你可以将它用于研究和类似的事情。您目前看到的更多内容是什么？就像整个曼氏集团的超级巨星动态或技能组合的民主化？我认为我们确实看到了两者。我认为考虑到公司的规模，我更倾向于后者。
 
-
 ## 民主化 vs 超级明星效应
 
 **SECTION_NOTE**
@@ -459,7 +445,6 @@
 **EN:** But like, are you think like is token spend part of your tech budget or is it like something that is truly a a true line item that's distinct, that's more on par with labor? And when you think about Man Group in 2027, 2028, did you talk about expected ratios of, salaries to token spend? No, we we genuinely haven't started having that conversation. Yeah. I mean, I would guess it at some points, it will, it will come and the companies set up in such a way
 **中文：** 但是，你是否认为代币支出是你的技术预算的一部分，或者它是否真的是一个真正的、独特的、与劳动力同等的项目？当您考虑 2027 年、2028 年英仕曼集团时，您是否谈到了薪资与代币支出的预期比率？不，我们真的还没有开始进行这样的对话。是的。我的意思是，我会猜测在某些时候，它会，它会来，公司会以这种方式建立
 
-
 ## Token 支出：技术预算还是劳动力替代
 
 **SECTION_NOTE**
@@ -479,7 +464,6 @@
 **[42:36 – 43:10]**
 **EN:** And it's sort of a race to the bottom where I can't even remember where we're at in terms of, like, micrometers. Yeah, in terms of second increments or time increments, but it's a sort of race to the bottom dynamic. Would you expect AI driven alpha to get sort of competed or arbitrage away relatively quickly, as everyone seems to be hopping on the same bandwagon? Or are there certain advantages? You know, we talked about data, for instance, scale perhaps that you would expect to stick around for some time.
 **中文：** 这有点像一场逐底竞争，我什至不记得我们现在处于什么位置，比如微米。是的，就秒增量或时间增量而言，但这是一种逐底竞争动态。你是否认为人工智能驱动的阿尔法会相对较快地获得竞争或套利，因为每个人似乎都在追随同一个潮流？或者说有一定的优势吗？你知道，我们讨论了数据，例如，你可能希望保留一段时间的规模。
-
 
 ## Alpha 护城河：是生态系统不是单点
 
@@ -513,7 +497,6 @@
 **EN:** Goldman Sachs to really like, leverage. I hate using that word because it's so cliche, but yes, leverage these tools. What specifically are you seeing happening on that front? Do you have third party companies who are coming to you and saying, like, look, we can work with you to find what is the org structure of the future for Man Group, such that it's getting the most out of these tools for a long time?
 **中文：** 高盛真的很喜欢杠杆。我讨厌使用这个词，因为它太陈词滥调了，但是，是的，利用这些工具。您认为这方面具体发生了什么？您是否有第三方公司来找您并说，我们可以与您合作，找出英仕曼集团未来的组织结构，以便在很长一段时间内充分利用这些工具？
 
-
 ## 组织架构：内部的前沿部署工程师
 
 **SECTION_NOTE**
@@ -538,7 +521,6 @@
 **EN:** You know, you hear this in all kinds of different firms where compensation is linked to someone's like deep expertise in some area. Do you think about alignment so that the firm, the franchise Man Group is actually capturing some of the expertise and data of the superstar? How do you get them to sort of, I guess, contribute as much information as possible to this thing that requires a lot of data and information. I think in some areas.
 **中文：** 你知道，你在各种不同的公司都会听到这种说法，这些公司的薪酬与某人在某些领域的深厚专业知识挂钩。您是否考虑进行调整，以便英仕曼集团的特许经营公司实际上能够获取超级巨星的一些专业知识和数据？我想，你如何让他们为这件需要大量数据和信息的事情贡献尽可能多的信息。我认为在某些领域。
 
-
 ## 知识对齐：超级明星的『10%』
 
 **SECTION_NOTE**
@@ -562,7 +544,6 @@
 **[49:48 – 50:13]**
 **EN:** Whereas some of the particulars around how the strategy works and the investment thesis, somewhat held back in certain cases. That makes sense. All right, Gary, Tushar thank you so much for coming on Odd Lots Really appreciate you're taking your time and talk about where you're at. Thank you. My pleasure. Thanks a lot. You know what I think was really interesting about that conversation? In part, I was like, there is so much to figure out still.
 **中文：** 然而，有关策略如何运作和投资论点的一些细节在某些情况下有所保留。这是有道理的。好吧，Gary，Tushar 非常感谢你们来到 Odd Lot 节目，非常感谢你们花时间谈论你们的处境。谢谢。我的荣幸。多谢。你知道我认为那次谈话真正有趣的地方是什么吗？在某种程度上，我想，还有很多事情需要弄清楚。
-
 
 ## 结尾：Tracy 与 Joe 的讨论
 

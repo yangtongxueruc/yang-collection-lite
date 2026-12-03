@@ -1,4 +1,3 @@
-
 ## 开场 · 嘉宾与研究方向
 
 **SECTION_NOTE**
@@ -22,7 +21,6 @@
 **[00:47 – 00:56]**
 **EN:** and then also try to understand their impacts on cities and the people that live in cities and urban environments. Great. Okay, you sound like you're the man for the job.
 **中文：** 然后还尝试了解它们对城市以及居住在城市和城市环境中的人们的影响。太好了。好吧，听起来你就是这份工作的最佳人选。
-
 
 ## 实验：禁止 robotaxi 在路缘「歇脚」
 
@@ -65,7 +63,6 @@
 **EN:** to park near their residential homes and work. So just to be clear, staging means resting at the curve between trips. That's correct, yes. Because I think people have always probably wondered this, like, where does an AV go after they've dropped a passenger off? Do they just sort of drive around in circles?
 **中文：** 将车停在住宅和工作地点附近。需要明确的是，分期意味着在行程之间的曲线上休息。这是正确的，是的。因为我认为人们可能一直想知道这个问题，比如，自动驾驶汽车在送乘客下车后会去哪里？他们只是在兜圈子吗？
 
-
 ## 研究的由来：Waymo 主动找上门
 
 **SECTION_NOTE**
@@ -94,7 +91,6 @@
 **[04:28 – 04:44]**
 **EN:** an off-street parking lot. And we kind of co-designed the experiments, Waymo and us. Well, they gave input. We made the final choices, of course. And that's kind of the backstory of how the study came to be. So is it entirely independent?
 **中文：** 一个街边停车场。 Waymo 和我们共同设计了这些实验。好吧，他们提供了意见。当然，我们做出了最终的选择。这就是这项研究的背景故事。那么它是完全独立的吗？
-
 
 ## 独立性之辩：数据全部是合成的
 
@@ -133,7 +129,6 @@
 **EN:** They were involved with, again, making sure we were choosing the right order of magnitude for our model inputs. But beyond that, there was not much feedback from them on those types of, they weren't questioning the outputs, we'll put it that way. So 60% increase in, to be clear, VMT is vehicle miles traveled, right?
 **中文：** 他们再次参与确保我们为模型输入选择正确的数量级。但除此之外，他们对这些类型没有太多反馈，他们没有质疑输出，我们会这样说。需要明确的是，VMT 是车辆行驶里程，增加了 60%，对吗？
 
-
 ## 多出来的里程从哪来
 
 **SECTION_NOTE**
@@ -162,7 +157,6 @@
 **[08:08 – 08:18]**
 **EN:** And by future, I mean near future in five, 10 minutes to make sure those vehicles are pretty close to where the new requests are going to arrive. And that's, as the results suggest,
 **中文：** 我所说的未来，是指不久的将来，在五到十分钟内确保这些车辆非常接近新请求将到达的地方。结果表明，
-
 
 ## 回库与地产：为什么不是答案
 
@@ -213,7 +207,6 @@
 **EN:** So I think acquiring land is expensive, so I presume they're trying to minimize the amount of land they need to acquire, and also they're going to be strategic about where they park and whether they're going to have to pay for that parking or not pay for that parking. Can you just give me your definition of deadheading?
 **中文：** 所以我认为收购土地是昂贵的，所以我认为他们正在努力最大限度地减少他们需要收购的土地数量，而且他们也会对停车地点以及是否需要支付停车费或不支付停车费采取战略性策略。你能告诉我你对无用的定义吗？
 
-
 ## deadheading（空驶）到底指什么
 
 **SECTION_NOTE**
@@ -237,7 +230,6 @@
 **[12:14 – 12:28]**
 **EN:** It's going back to the depot at night because it no longer needs to be in the fleet or it needs to be cleaned. So a lot of analyses will separate out these two types of deadheading. Great. Thank you. I think this is important because I hear that term flying around all over the place
 **中文：** 它会在晚上返回仓库，因为它不再需要在车队中或者需要清理。因此，很多分析都会将这两种类型的空头分开。太好了。谢谢。我认为这很重要，因为我听到这个词到处流传
-
 
 ## 方法论与数据源
 
@@ -292,7 +284,6 @@
 **[15:32 – 15:44]**
 **EN:** but as I said, we wanted to build in this buffer value to make sure there were enough vehicles in the network, but not too many. Great. Okay. So you said that one of your main findings was preventing robotaxis access
 **中文：** 但正如我所说，我们希望建立这个缓冲值，以确保网络中有足够的车辆，但又不能太多。太好了。好的。所以你说你的主要发现之一是阻止robotaxi访问
-
 
 ## 第二个发现：路缘生产率（curb productivity）
 
@@ -351,7 +342,6 @@
 **EN:** And there's some... Maybe on average, it's like 1.6 occupants. This is a number I'm making up, I'm guessing here, 1.6, 1.8 passengers per Waymo ride. And that's maybe slightly better, slightly worse than a personal vehicle, which also has a relatively low occupancy. And again, comparing to the bus, which can be much higher, of course.
 **中文：** 还有一些...也许平均有 1.6 名乘客。这是我编造的数字，我猜每次 Waymo 行程有 1.6、1.8 名乘客。这可能比私家车稍微好一点，也稍微差一点，因为私家车的乘坐率也相对较低。再说一次，与公共汽车相比，当然可以高得多。
 
-
 ## 质疑：robotaxi 真的更高效吗？
 
 **SECTION_NOTE**
@@ -400,7 +390,6 @@
 **[21:38 – 21:47]**
 **EN:** to why right now Waymo doesn't allow shared rides in their system. You can only book for maybe you and a friend or you and a family member to make a trip.
 **中文：** 为什么现在 Waymo 不允许在其系统中共享乘车。您只能为您和朋友或您和家人预订旅行。
-
 
 ## 城市该如何管路缘
 
@@ -451,7 +440,6 @@
 **EN:** Or ride hailing or taxi vehicles in general. But I think just allow these vehicles to use the curb for short-term parking in the same way that private vehicles can use the curb for short-term parking. Again, not related to our study, but
 **中文：** 或者乘坐一般的叫车或出租车。但我认为只是允许这些车辆使用路缘进行短期停车，就像私家车可以使用路缘进行短期停车一样。再说一遍，与我们的研究无关，但是
 
-
 ## 停车定价为何会失灵
 
 **SECTION_NOTE**
@@ -467,7 +455,6 @@
 **[24:34 – 24:51]**
 **EN:** so I don't think they're actually paying when they're sitting at the curb. As I understand it right now, Waymo is not paying when they're sitting at the curb and the vehicle's still on. So that's going to be a real challenge, I think, for cities going forward is how to manage vehicular demand when
 **中文：** 所以我认为他们坐在路缘时实际上并没有付钱。据我目前的了解，当他们坐在路缘且车辆仍在行驶时，Waymo 不会付款。因此，我认为，对于未来的城市来说，这将是一个真正的挑战，即在以下情况下如何管理车辆需求：
-
 
 ## 私人无人车会给 VMT 带来什么
 
@@ -505,7 +492,6 @@
 **[26:14 – 26:38]**
 **EN:** a household might actually be able to own fewer vehicles because these vehicles can travel empty and deadhead back to the household, but that's going to significantly increase VMT and congestion, unless of course there are some policies to Make it more expensive to drive and make it more expensive to congest the roadways. So I think that's a particularly important policy question for cities and states going forward.
 **中文：** 一个家庭实际上可以拥有更少的车辆，因为这些车辆可以空载无偿返回家庭，但这将显着增加VMT和拥堵，当然，除非有一些政策使驾驶成本更高，道路拥堵成本更高。所以我认为这对于城市和州的未来来说是一个特别重要的政策问题。
-
 
 ## 「无人出租车的 Airbnb 模式」可信吗
 
@@ -551,7 +537,6 @@
 **[28:53 – 29:03]**
 **EN:** Um, I've really, really enjoyed it. Is there anything else that you feel like we missed or you, you, you know, you've got got to get off your chest. Let's see here. Um,
 **中文：** 嗯，我真的非常喜欢它。还有什么是你觉得我们错过的吗？或者你，你，你知道，你必须吐露心声。让我们看看这里。嗯，
-
 
 ## 结语：拥堵定价，对所有车一视同仁
 

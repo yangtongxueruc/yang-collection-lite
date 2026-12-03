@@ -1,4 +1,3 @@
-
 ## 开场：AI 热潮与华尔街的招聘广告
 
 **SECTION_NOTE**
@@ -38,7 +37,6 @@
 **EN:** >> Yeah, I'm really happy to be here. I I I agree is the mystic the mystique factor is kind of overblown even if it's understandable why people embrace it sometimes. >> We're going to blow past the mystique. Let's start with some like really just like rudimentary questions. Just the first one is like Hudson River Trading as a company. >> Yeah. >> How does it make money? >> Yeah. So we are a sort of quantitative >> Yeah. >> automated proprietary trading firm which is a lot of words but I guess the way I see it is we are a service provider to markets.
 **中文：** >> 是的，我很高兴来到这里。我我同意神秘因素有点被夸大了，即使人们有时拥抱它是可以理解的。 >> 我们将揭开神秘面纱。让我们从一些基本问题开始。第一个就像哈德逊河贸易公司一样。 >> 是的。 >> 它是如何赚钱的？ >> 是的。所以我们是一种定量>>是的。 >> 自动自营交易公司，这是很多话，但我想我的看法是我们是市场的服务提供商。
 
-
 ## HRT 如何赚钱：做市商与『压路机前的硬币』
 
 **SECTION_NOTE**
@@ -54,7 +52,6 @@
 **[05:17 – 06:02]**
 **EN:** >> Yeah, it tells us when the steamroller is coming. And so I I think that's kind of the very very sophisticated sort of middleman in some sense in the same way that Amazon is. Amazon doesn't make stuff but is a very valuable profitable company. Provides a service people get value of. Same thing. We're moving stock spawns through time and space between different counterparties. And yeah, >> we will ask you about the steamroller in a few minutes. But before we do that, how does AI or the way you're using AI actually differ from the algorithmic or quant trading of old? Because I guess that one of the questions is is this, you know, a sort of evolutionary change, you know, maybe a marginal improvement on what already exists or is this something seismic and a step change the big shift in the way trading actually works.
 **中文：** >> 是的，它告诉我们压路机何时到来。所以我认为从某种意义上说，这是一种非常非常复杂的中间人，就像亚马逊一样。亚马逊不生产东西，但却是一家非常有价值的盈利公司。提供人们有价值的服务。同样的事情。我们正在不同交易对手之间的时间和空间上转移股票的产生。是的，>> 我们将在几分钟内向您询问有关压路机的信息。但在我们这样做之前，人工智能或你使用人工智能的方式实际上与旧的算法或量化交易有何不同？因为我想其中一个问题是，你知道，一种渐进式的变化，你知道，也许是对现有事物的微小改进，或者这是一种震撼性的、一步性的改变，是交易实际运作方式的重大转变。
-
 
 ## 『魔法机器』：AI 与传统量化交易的本质区别
 
@@ -96,7 +93,6 @@
 **EN:** >> Yes. >> And that people who talked about this they would come up with reasons oh the stock market it's not like chess or go and therefore you can't really do predictions the same way. But what you're saying is that with these models which are different than LLMs, there is some at least on a short time scale predictive capacity. >> Yes. I think I find this still to this day a little bit hard to believe. I think you get this kind of efficient market hypothesis stuff jumped into your head. It seems like someone's saying they can predict like the price of a stock in an hour. Your instinctual reaction is incredulously like just sounds like you're kind of bluffing or making it up and but no, these models can predict this. I think it's the way to kind of reconcile the like really man like kind of instinct is that the predictions are very bad in some sense.
 **中文：** >> 是的。 >> 谈论这个问题的人会提出理由，哦，股票市场不像国际象棋或围棋，因此你不能真正以同样的方式进行预测。但你所说的是，这些模型与法学硕士不同，至少在短时间内具有一定的预测能力。 >> 是的。我想直到今天我仍然觉得这有点难以置信。我认为这种有效市场假说的内容跳进了你的脑海。似乎有人说他们可以在一小时内预测股票价格。你的本能反应令人难以置信，听起来像是你在虚张声势或捏造事实，但事实并非如此，这些模型可以预测这一点。我认为这是一种调和人类本能的方法，即预测在某种意义上非常糟糕。
 
-
 ## 短期价格预测：50.1% 的『有偏硬币』
 
 **SECTION_NOTE**
@@ -128,7 +124,6 @@
 **[15:18 – 16:02]**
 **EN:** >> That rule of thumb is basically very useful. It is a and it extends all the way down to seconds. >> Yeah. And we see that empirically all the time. And so yeah, I guess all the things I'm saying do have this caveat that it does rely on being a certain level of signal to noise. I definitely cannot make reasonable claims about the price of things in like a month using the same kind of like AI hammer. I guess also to be specific, I'm talking a lot about using market data to make these predictions. And that's because on the sort of intraday time scale, that is the most important thing. It's all about flows and things back and forth. If you're thinking about things in a month's time scale, I think that's fundamentals. And can AI be used for that? I don't know to be honest. And it's definitely outside my wheelhouse.
 **中文：** >> 这个经验法则基本上非常有用。它是 a 并且一直延伸到秒。 >> 是的。我们一直凭经验看到这一点。所以，是的，我想我所说的所有事情都需要注意，它确实依赖于一定水平的信噪比。我绝对无法对使用类似人工智能锤子的同类产品在一个月内的价格做出合理的主张。我想具体来说，我谈论了很多关于使用市场数据来做出这些预测的内容。这是因为在盘中时间尺度上，这是最重要的事情。这都是关于流动和来回的事情。如果你考虑一个月的时间范围内的事情，我认为这是基本面。人工智能可以用来实现这一点吗？说实话我不知道。而且它绝对在我的驾驶室外。
-
 
 ## 数据：市场数据才是核心原料
 
@@ -165,7 +160,6 @@
 **[20:34 – 21:22]**
 **EN:** And so my my my best guess for like why it's hard is because they might be reasoning in some sense internally. And people use these words like reasoning. It kind of makes me wse. I've seen imagination and things used about neural networks. My god, I don't know. It's like kind of anthropomorphization of them is kind of dangerous because they are essentially processing things internally in this way that I think is inherently >> not like how we do and that is my best sort of guess. There are some interesting counter examples. One of my favorite sort of things in the past couple years was Golden Gate Claude which was anthropic made the model basically get very interested in the Golden Gate Bridge and every question they asked would come back to the Golden Gate Bridge. And so they're not completely impenetrable. >> Yeah. >> But it's clear that like it gets hard beyond a point to kind of map this back to how anyway like we think and it's it's very tempting to and exciting to
 **中文：** 所以我对为什么这很难的最好猜测是因为他们可能在某种意义上在内部进行推理。人们像推理一样使用这些词。这有点让我明白了。我见过有关神经网络的想象力和使用的东西。天哪，我不知道。这就像对它们进行拟人化有点危险，因为它们本质上是在内部以这种方式处理事物，我认为这本质上>>不像我们的做法，这是我最好的猜测。有一些有趣的反例。过去几年我最喜欢的事情之一是金门克劳德，它是人为的，使得模型基本上对金门大桥非常感兴趣，他们提出的每个问题都会回到金门大桥。所以它们并不是完全不可穿透的。 >> 是的。 >> 但很明显，很难将其映射回我们所想的那样，而且这是非常诱人和令人兴奋的
-
 
 ## 可解释性：神经网络是一大团数字
 
@@ -211,7 +205,6 @@
 **EN:** >> You could be a little worse. >> And then the second the second for sure. And so essentially for our training, we use the cloud. We have our own training data centers that we've built ourselves. That is basically the same although much much smaller scale. the scale of Googles and things. I don't know. It blows my mind for spending on on on stuff like this. We are I think big if you're not comparing us to Google or Meta, but not that's not like bajillions of dollars. So training is is kind of the same inference. You we need to put the devices close to the exchanges >> and we need to think very hard about the power usage and the latency, but we have hardware teams. We make our own FPGAAS.
 **中文：** >> 你可能会更糟一点。 >> 然后肯定是第二个第二个。因此，对于我们的培训来说，我们本质上使用的是云。我们拥有自己建造的训练数据中心。尽管规模小得多，但基本相同。谷歌和其他事物的规模。我不知道。花在这样的事情上让我很震惊。如果你不将我们与 Google 或 Meta 进行比较的话，我认为我们规模很大，但那并不像数百万美元那样。所以训练是同样的推论。我们需要将设备放在靠近交换机的地方>>并且我们需要认真考虑电力使用和延迟，但我们有硬件团队。我们制作自己的 FPGAAS。
 
-
 ## 硬件栈：云端训练 + 交易所旁的推理
 
 **SECTION_NOTE**
@@ -244,7 +237,6 @@
 **EN:** send an order and you may or may not be confirmed that they even received it and then you kind of have to refresh your like account balance page like 5 minutes later to see if there's money in it or not. And we kind of we'll take we'll deal with it as it is. But certainly we have a preference for kind of equalized access but sort of predictable outcomes. And I think that kind of leads to like people spending effort. I think it's not a necessarily a very great thing for society for people to be like stressing very hard about latency. >> Yeah. No, probably. I'm glad I'm glad that you report that we've uh moved on a little bit since then. Where are your constraints? You know, when you talk to LLM people, there's debates about right is it electricity? Is that the big constraint? Is it there just aren't enough GPUs? Is it talent? Is it whatever? when you think about where you are now versus the optimal version of where or is it I mean data is the other big one because there's all this concern
 **中文：** 发送订单，您可能会或可能不会确认他们是否收到了订单，然后您必须在 5 分钟后刷新您的帐户余额页面，看看里面是否有钱。我们会按原样处理它。但我们当然更喜欢某种平等的机会但某种可预测的结果。我认为这会导致类似的人付出努力。我认为，对于社会来说，人们如此强调延迟并不是一件好事。 >> 是的。不，可能是。我很高兴我很高兴你报告我们从那时起我们已经取得了一些进展。你的限制在哪里？你知道，当你与法学硕士的人交谈时，会有关于它是不是电的争论？这是一个很大的限制吗？是不是 GPU 不够？是天赋吗？是随便吗？当你考虑你现在所处的位置与最佳版本的位置或它是哪里时，我的意思是数据是另一个重要因素，因为存在所有这些担忧
 
-
 ## 三大约束：电力、GPU 与人才
 
 **SECTION_NOTE**
@@ -273,7 +265,6 @@
 **EN:** Wait, on this note, can you talk to us a little bit more about where competitive advantage actually comes from in this space? Because if the GPU crunch is somewhat solved and if latency isn't as big an issue as it used to be, where are people actually getting their edge from? >> Right. I mean, people talent was one of your other things as a constraint. Yeah, it is it is a very competitive people market. We're essentially asking for people to know a lot of things, be both good researchers and good engineers because I don't know in this AI era of a distinction is pretty blurry. It's not something you can just whiteboard and then the coding is a little bit afterwards. Any kind of research idea you have is intimately connected to how you implement it. So that's already like a tough ask. So people are constrained
 **中文：** 等等，关于这一点，您能和我们多谈谈这个领域的竞争优势实际上来自哪里吗？因为如果 GPU 的紧缺问题得到了一定程度的解决，并且延迟不再像以前那样是一个大问题，那么人们实际上从哪里获得优势呢？ >> 对。我的意思是，人才是你的其他限制因素之一。是的，这是一个竞争非常激烈的人才市场。我们本质上是要求人们了解很多事情，既成为优秀的研究人员，又成为优秀的工程师，因为我不知道在这个人工智能时代，两者之间的区别是相当模糊的。这不是你可以只在白板上写代码然后再进行编码的事情。你的任何研究想法都与你如何实施它密切相关。所以这已经是一个很难的要求了。所以人们受到限制
 
-
 ## 竞争壁垒：全栈优化而非单一模型
 
 **SECTION_NOTE**
@@ -293,7 +284,6 @@
 **[37:04 – 37:44]**
 **EN:** article in the FT like a little like a week or two ago about how firms like HRT are kind of extending themselves more into slower trading and there are firms that are kind of you know those slower firms are trying to kind of go faster and >> yeah I was just going to ask about just like on the prediction standpoint. Okay, maybe you could predict what's with some reasonable confidence what's going to happen in the next hour or sometimes if you're lucky maybe a day. Like maybe a month is just ridiculous. But do you in your work is that horizon has it broadened? >> It is. Yeah. I think one of the things for people who are aware of HRT even at all I think is still a perception. It's sort of a pre2020 perception of like we are purely high frequency trading firm.
 **中文：** 大约一两周前，英国《金融时报》上发表了一篇文章，内容是关于像 HRT 这样的公司如何将自己更多地扩展到较慢的交易中，有些公司你知道那些较慢的公司正试图走得更快，>> 是的，我只是想从预测的角度来问。好吧，也许你可以有一定的信心预测接下来一个小时会发生什么，或者如果你幸运的话有时可能有一天会发生什么。也许一个月是荒谬的。但你在工作中的视野是否开阔了呢？ >> 是的。是的。我认为对于那些了解激素替代疗法的人来说，其中一件事仍然是一种看法。这有点像 2020 年之前的感觉，就像我们是纯粹的高频交易公司一样。
-
 
 ## 向更慢频率延伸：从做市到吸收流动性
 
@@ -327,7 +317,6 @@
 **EN:** not like open source and they're much more into protecting their proprietary models or data or whatever. How does a company like HRT how do you actually balance that tension? >> Yeah, I mean this is also like a sort of really honest answer and that many years ago this was a relative comparative disadvantage for us for recruiting. Some we would often have conversations with maybe especially PhDs who are graduating and they would say like well I can go to Google and I can still publish my research and that kind of gives me optionality. People will know who I am. If I go into an HRT or HR like firm, I essentially go behind this veil and I never emerge and people just have to kind of take it on faith I did smart
 **中文：** 与开源不同，他们更注重保护其专有模型或数据或其他内容。像 HRT 这样的公司如何真正平衡这种紧张关系？ >> 是的，我的意思是，这也像是一种非常诚实的答案，很多年前，这对于我们招聘来说是一个相对的相对劣势。我们经常与一些人进行对话，尤其是即将毕业的博士，他们会说，我可以去谷歌，我仍然可以发表我的研究，这给了我选择权。人们会知道我是谁。如果我进入一家 HRT 或 HR 之类的公司，我基本上就隐藏在这面纱后面，我永远不会出现，人们只能相信我做得很聪明
 
-
 ## 开源 vs 保密：AI 实验室的转向
 
 **SECTION_NOTE**
@@ -352,7 +341,6 @@
 **EN:** AI in trading or I know people are very excited about agentbased AI nowadays. Part of me thinks back to one of the more amusing events in financial history, which is Joe, I'm sure you remember the time that one of KKnight Capitals ALOS went. >> Many people would not find that to be an amusing event at all. the worst nightmare possible by using from >> for them >> the peanut gallery. Yes. Right. Shod and Freud. So this Algo went rogue and bought like 7 billion to the whole company. >> Yeah. Exactly. >> What are the guardrails that you put in place to avoid the destiny of Knight Capital.
 **中文：** 交易中的人工智能或者我知道现在人们对基于代理的人工智能非常兴奋。我的一部分回想起金融史上最有趣的事件之一，那就是 Joe，我相信你还记得 KKKnight Capitals ALOS 之一的经历。 >> 许多人根本不会觉得这是一件有趣的事情。对于他们来说，使用>>花生画廊可能是最糟糕的噩梦。是的。正确的。肖德和弗洛伊德。于是这个 Algo 就变得流氓了，给整个公司买了大约 70 亿美元。 >> 是的。确切地。 >> 为了避免骑士之都的命运，你设置了哪些护栏？
 
-
 ## Knight Capital 的教训：防御分层与合规敬畏
 
 **SECTION_NOTE**
@@ -376,7 +364,6 @@
 **[46:53 – 47:40]**
 **EN:** And this the rules are sometimes very complex. And man, do we watch that stuff like a hawk because you don't want to be kicked out of a country >> for making an operational error. And this is a very low tolerance culture from regulators in terms of making mistakes. So we stress it a lot and I think we should because it's it's you know like the profit you make in 10 years by still being in the game versus move fast and break things. It's not move fast and break things, but you still want to move fast. >> I have like a million more questions. I ju but for the sake of time I'll just ask one more and I don't know even know whether it's something you're in position great position to answer about it's something I actually want to do an entire episode about at some point but as you would characterize it what happens in the second after a jobs report is released and the what I'm talking about specifically is numbers either flash on a screen or a piece of a
 **中文：** 而且这个规则有时非常复杂。伙计，我们是否像鹰一样观察这些东西，因为你不想因为犯了操作错误而被赶出一个国家>>。监管机构对于犯错的容忍度非常低。所以我们非常强调这一点，我认为我们应该这样做，因为这是你知道的，就像你在 10 年内通过仍然参与游戏而不是快速行动和打破常规所获得的利润一样。这不是快速行动并打破常规，但你仍然想快速行动。 >> 我还有大约一百万个问题。我想，但为了时间，我只想再问一个，我什至不知道这是否是你处于有利位置来回答的问题，这是我实际上想在某个时候做一整集的事情，但正如你所描述的那样，就业报告发布后的第二秒会发生什么，我具体谈论的是屏幕上闪烁的数字，或者是屏幕上闪烁的数字。
-
 
 ## 就业报告发布后的毫秒：低延迟新闻与『赛博格』交易员
 
@@ -421,7 +408,6 @@
 **[53:07 – 53:48]**
 **EN:** >> It's interesting that the GPU market is eased versus where it may have been a couple years ago. And it's interesting that even at a scale like a trading shop that electricity is proving to be a main constraint which does raise questions about are we just going to hit up against a wall given some of the AI plans that so many people are banking on for the chat bots. >> Yeah, I thought also I guess the cultural shift in some of the labs was really interesting. this idea that they've become more proprietary and perhaps more uh >> mysterious in some ways rather than the trading firms becoming more open. >> Yeah, lots of great conversation. Answer some questions. Plenty more plenty more to go.
 **中文：** >> 有趣的是，与几年前相比，GPU 市场有所放松。有趣的是，即使在像贸易商店这样的规模上，电力也被证明是一个主要限制因素，这确实引起了人们的疑问，考虑到许多人寄希望于聊天机器人的一些人工智能计划，我们是否会碰壁。 >> 是的，我也认为一些实验室的文化转变非常有趣。这种想法是，他们在某些方面变得更加专有，也许更加神秘，而不是贸易公司变得更加开放。 >> 是的，有很多精彩的谈话。回答一些问题。还有更多更多的事情要做。
-
 
 ## 收尾：主持人复盘
 

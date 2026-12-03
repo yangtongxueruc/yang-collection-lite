@@ -1,4 +1,3 @@
-
 ## 开场与演讲者背景
 
 **SECTION_NOTE**
@@ -86,7 +85,6 @@
 **捷克语：** nebo tušeli, že tady kolem nás je. Stejně jak jsem se teďka ptal, tak hromada jako eh jako dost lidí zvedlo eh ruku. A co je zajímavý, když se podíváme kolem sebe, taky jako mainstreamový publikace jako Forbes píšou o tom, že
 **中文：** 或者意识到它就在我们身边。就像我刚才问的，一大堆人举了手。有意思的是，看看周围，像《福布斯》这样的主流媒体也在写……
 
-
 ## 强化学习为何成为主流
 
 **SECTION_NOTE**
@@ -167,7 +165,6 @@
 **捷克语：** jako hodně exciting období díky tomu, že tam tyhlencty techniky začínají fungovat. Tak jo.
 **中文：** 一个非常令人兴奋的时期，因为那些技术开始起作用了。好的。
 
-
 ## 深度学习速成：一个大函数与梯度
 
 **SECTION_NOTE**
@@ -235,7 +232,6 @@
 **[10:51 – 11:06]**
 **捷克语：** dobře to predikuje eh ty výstupy, který bysme tak nějak doufali, že nám ta ta síť dá. Jo, super. No a reinforcement learning, tak má něco jako společnýho s čistě jako supervis nebo s supervis deep
 **中文：** ……深度学习，但同时又加入了新东西。它们的共同点是：我们依然生活在神经网络的世界里，它依然是一种调整网络权重、让网络做我们想要之事的技术。
-
 
 ## 强化学习是什么：智能体·环境·奖励·序列决策
 
@@ -389,7 +385,6 @@
 **[17:54 – 18:07]**
 **捷克语：** sekvenci akcí, jo? A zase nepůjdeme úplně super do hloubky těch algoritmů, ale myslím si, že si odnesete dostatečně dobrou intuici o tom, jak ty dnešní algoritmy fungujou.
 **中文：** 其他形式化可能更有趣，比如当智能体只能部分观测世界——显示器的一部分被挡住了，看不完全。还有些形式化取决于环境里是只有一个智能体（单人环境）还是有多个玩家。
-
 
 ## 数学形式化：MDP、回报、折扣因子 γ、策略与最优策略
 
@@ -548,7 +543,6 @@
 **[25:47 – 26:03]**
 **捷克语：** on a já třeba můžu silně doporučit e s Trakama na malj straně skvělej skvělej kurz na Renfeling, ale můj point eh je, že pokud máme jako dostatečně malej tenhlecten graf, abysme ho v podstatě celej prošli a dokázali jsme na něm
 **中文：** 在继续之前，有个有意思的问题：像我描述的那样，在象棋里，如果随机走子能赢的概率极小，我们就永远拿不到那个初始信号，也就无从 bootstrap、无从自我改进了。如果两条随机策略对弈时永远没人能赢，那信号就无从而来。
-
 
 ## 现实环境必须近似：神经网络遇上强化学习
 
@@ -761,7 +755,6 @@
 **[36:55 – 37:06]**
 **捷克语：** >> No prčí to v nějakým stavu, kde je složitý dát šakmat a ta hra bude jako v rámci nějaký koncovky, k bude málo ale žádnej sigá se tam nepos.
 **中文：** >> 嗯，会卡在某个很难将死对方的状态里，棋局会进入某种残局，棋子越来越少，但谁也将军将不死。
-
 
 ## 深度强化学习的方法论与 RL 的兴衰周期
 
@@ -1063,7 +1056,6 @@
 **捷克语：** korektivních příkladů, kde zase pro vás to teďka eh vám to možná nic neříká, ale potom třeba absolvujete straku straků na Falem Learning, tak najednou si na tydlety všechny výrazy vzpomenete a uvědomíte si, j, všechny tyhlety věci
 **中文：** ……对照性的例子，现在对你们来说可能什么也说明不了，但之后比如你们去上某门强化学习的课，突然就会想起所有这些词，并意识到：所有这些东西……
 
-
 ## 游戏史上的突破：Pong、AlphaGo、扑克与规模化
 
 **SECTION_NOTE**
@@ -1124,7 +1116,6 @@
 **[55:22 – 55:37]**
 **捷克语：** Ale potom přišlo období eh který nevypadalo úplně dobře [odkašlání] a důvod, proč jsem já tole období e nazval takhle, protože zjednoduše řečeno přišel hlad a cholera. A co se stalo, že
 **中文：** 但随后到来了一个看起来不太妙的时期[清嗓]——我之所以这么叫它，简单来说是因为"饥荒和瘟疫"降临了。而发生了什么呢……
-
 
 ## 瓶颈期：朴素规模化的极限（「饥饿与霍乱」）
 
@@ -1433,7 +1424,6 @@
 **捷克语：** můžete věřit nebo nemusíte.
 **中文：** ……选择相信，也可以不信。
 
-
 ## 从扑克到交易：市场即不完美信息博弈
 
 **SECTION_NOTE**
@@ -1517,7 +1507,6 @@
 **[74:48 – 75:02]**
 **捷克语：** tydlety moderní moderní e metody hold, protože jsou o tolik lepší než ty metody, co se používají teďka. A to se mi bude platit o Waren jako Buffetech. Jako dneska Waren Buffet [odkašlání] Warren Buffetové fungujou na trhu a
 **中文：** ……这些现代方法，因为它们比现在用的方法好太多了。这也适用于像巴菲特那样的人。就像今天巴菲特[清嗓]们（Warren Buffetts）在市场上运作，而……
-
 
 ## 问答与结语：自动化交易的未来、巴菲特式长期投资对比
 

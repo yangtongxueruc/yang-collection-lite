@@ -1,4 +1,3 @@
-
 ## 开场命题：不与 Uber 合作，它便重金投资你的对手
 
 **SECTION_NOTE**
@@ -30,7 +29,6 @@
 **EN:** reaches thousands of industry insiders every single week, including folks at companies like Waymo, Uber, Zoox, Lyft, DoorDash, and a whole bunch more. So if that sounds interesting, please shoot me an email at harryattherideshareguy.com and let's chat. All right, now on to the episode.
 **中文：** 每周都会接触到数千名业内人士，包括 Waymo、Uber、Zoox、Lyft、DoorDash 等公司的人员。因此，如果这听起来很有趣，请在 harryattherideshareguy.com 上给我发一封电子邮件，让我们聊聊。好了，现在进入正剧。
 
-
 ## 嘉宾背景：Uber 自动驾驶出行与配送团队的创始成员
 
 **SECTION_NOTE**
@@ -61,7 +59,6 @@
 **[02:49 – 03:01]**
 **EN:** and what'd you sort of actually spend most of your time on on the kind of the day to day? Sure, sure. So when I joined the autonomous mobility and delivery team, it was a very small team. I joined January of 2022
 **中文：** 你的大部分时间实际上都花在了哪些日常事务上？当然，当然。因此，当我加入自动驾驶和交付团队时，这是一个非常小的团队。我是2022年1月加入的
-
 
 ## 在 Uber 部署数千配送机器人：城市—商户—订单—车队的漏斗
 
@@ -142,7 +139,6 @@
 **EN:** of what is Uber's strategy overall, how does autonomy play into it? And then I can talk a little bit about where strategy and how has it evolved. So if you think about Uber, Uber business is a two-sided platform,
 **中文：** Uber 的总体战略是什么？自主性如何发挥作用？然后我可以谈谈战略的位置以及它是如何演变的。所以如果你想想优步，优步业务是一个双向平台，
 
-
 ## Uber 的双边平台本质，以及 AV 如何改变议价权
 
 **SECTION_NOTE**
@@ -213,7 +209,6 @@
 **[11:14 – 11:30]**
 **EN:** that was AV only. It was taking market share. I think more importantly than anything, if you start, I do this for fun, but I read through what investors are asking data on the investor calls.
 **中文：** 那只是 AV。它正在占领市场份额。我认为最重要的是，如果你开始的话，我这样做是为了好玩，但我会仔细阅读投资者在投资者电话会议上询问的数据。
-
 
 ## 2024 年的转折点：Waymo 上线，投资者 71% 的问题聚焦 AV
 
@@ -318,7 +313,6 @@
 **EN:** And then they're kind of increasingly seems like they want to help support the operations layer, like servicing, charging. They made a big investment recently, maintenance. Does that sound directionally right to you or am I missing anything?
 **中文：** 然后他们似乎越来越想帮助支持运营层，例如服务、充电。他们最近进行了一项大投资，即维护。这听起来对你来说是正确的还是我错过了什么？
 
-
 ## Uber 的 AV 战略：合作投资 + UAS 运营层锁定
 
 **SECTION_NOTE**
@@ -370,7 +364,6 @@
 **EN:** really grow and I want to see how the narrative changes. Because right now what investors have seen is only one company being successful at this. My suspicion is that some other ones are coming and that narrative might shift. Yeah, I mean, it does seem like investors
 **中文：** 真的成长了，我想看看叙述如何变化。因为目前投资者看到的只有一家公司在这方面取得了成功。我怀疑其他一些即将到来，并且这种叙述可能会发生变化。是的，我的意思是，看起来确实像投资者
 
-
 ## 股价与叙事：投资者为何不买账，以及竞争者格局
 
 **SECTION_NOTE**
@@ -405,7 +398,6 @@
 **[20:59 – 21:22]**
 **EN:** So I view it on the demand side. There's also this hybrid versus AV exclusive question. So in following a couple of my latest posts and Uber has very talked about this very broadly is the issue that Waymo has is that it has a fixed fleet. And demand is not fixed.
 **中文：** 所以我从需求方面来看。还有一个混合与 AV 专有的问题。因此，在我最新的几篇文章中，Uber 非常广泛地讨论了 Waymo 的问题是它拥有固定车队。而且需求不是固定的。
-
 
 ## 垂直整合 vs 聚合：Waymo 固定车队遇上波动需求
 
@@ -501,7 +493,6 @@
 **[26:45 – 27:00]**
 **EN:** and it says, way you want Uber right there, you're taking a Waymo through Uber, but you're taking a Waymo. And I think that is very powerful in this business. And I think that's what Uber is worried about. Yeah, I called this the Trojan horse strategy
 **中文：** 它说，你想要 Uber 就在那里，你通过 Uber 乘坐 Waymo，但你正在乘坐 Waymo。我认为这在这个行业中非常强大。我认为这就是 Uber 所担心的。是的，我称之为特洛伊木马策略
-
 
 ## 「特洛伊木马」策略：Uber 为何不敢做纯 AV 选项
 
@@ -601,7 +592,6 @@
 **[31:39 – 31:59]**
 **EN:** So where do you kind of envision this Waymo-Uber relationship going? I think you posted about this recently on LinkedIn too. Yes, so I think my view on Waymo is that they have a car problem. So my view, Waymo, is that they have a great technology,
 **中文：** 那么，您认为 Waymo 与 Uber 的关系将走向何方？我想您最近也在 LinkedIn 上发布了相关内容。是的，所以我认为我对 Waymo 的看法是他们有汽车问题。所以我的观点是，Waymo 他们拥有出色的技术，
-
 
 ## Waymo 的「车」问题：技术领先却错失三年窗口
 
@@ -714,7 +704,6 @@
 **EN:** I'll order the pizza dough from a place and then the cheese from other place and then the tomatoes from other place and then the wine from other place. And for one single dinner, I would order up to five different orders for just one meal.
 **中文：** 我会从一个地方订购披萨面团，然后从其他地方订购奶酪，然后从其他地方订购西红柿，然后从其他地方订购葡萄酒。对于一顿晚餐，我会为一顿饭点最多五个不同的订单。
 
-
 ## 自动驾驶配送的未来与创业机会
 
 **SECTION_NOTE**
@@ -781,7 +770,6 @@
 **[41:38 – 41:54]**
 **EN:** and then you need something to deliver those orders. Yeah, no, that's interesting. And I think I've heard your buddy Travis at Cloud Kitchens talk about getting that cost of delivery from the food and the delivery kind of down to below the cost of what it would be for yourself
 **中文：** 然后你需要一些东西来交付这些订单。是的，不，这很有趣。我想我听过你在 Cloud Kitchens 的朋友 Travis 谈论过如何将食物的配送成本和配送成本降低到低于你自己的成本
-
 
 ## 中国样本与厨房机器人：当点餐比做饭更便宜
 

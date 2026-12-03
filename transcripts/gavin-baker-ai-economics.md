@@ -10,7 +10,6 @@
 **EN:** favorite. I hope you enjoy this latest in a series of [music] discussions with Gavin Baker. I would love to talk about how you like in the nitty-gritty process new things that come out in this whole like AI world because it's happening so constantly. I'm extremely interested in it and I find it very hard to keep up and I you know I have a couple blogs that I go read and friends that I call but like maybe let's take Gemini 3 as like a recent example when that comes out. What like literally like take me into your office like what are you doing? How do you and your team process an update like that given how often these things are happening? >> I mean, I think the first thing is you have to use it yourself.
 **中文：** 最喜欢的。我希望您喜欢与 Gavin Baker 进行的一系列[音乐]讨论中的最新内容。我很想谈谈你如何喜欢在整个人工智能世界中出现的新事物的实质过程，因为它不断发生。我对它非常感兴趣，我发现很难跟上，我知道我有几个博客可以阅读，我也有给朋友打电话，但也许让我们以 Gemini 3 为例，当它发布时。就像字面上的意思，就像带我去你的办公室，就像你在做什么？考虑到这些事情发生的频率，您和您的团队如何处理此类更新？ >> 我的意思是，我认为首先你必须自己使用它。
 
-
 ## 开场与信息追踪方法
 
 **SECTION_NOTE**
@@ -44,7 +43,6 @@
 **EN:** >> So something like Gemini 3 comes out, you know, the public interpretation was, oh, this is interesting. It seems to say something about scaling laws and the pre-training stuff. What is your frame on like the state of prog general progress in frontier models in general? Like what are you watching most closely? >> Yeah. Well, I do think Gemini 3 was very important because it showed us that scaling laws for pre-training are intact. They, you know, stated that unequivocally and that's important because no one on planet Earth knows how or why scaling laws for pre-training work. It there it's actually not a law. It's an empirical observation and it's an empirical observation that we've measured extremely precisely and has held for a long time. But our understanding of scaling laws for
 **中文：** >> 所以像 Gemini 3 这样的东西出来了，你知道，公众的解释是，哦，这很有趣。它似乎说了一些关于缩放法则和预训练的内容。您对前沿模型的总体进展状况有何看法？比如你最密切关注的是什么？ >> 是的。嗯，我确实认为 Gemini 3 非常重要，因为它向我们展示了预训练的缩放法则是完整的。你知道，他们明确表示这一点很重要，因为地球上没有人知道预训练的缩放法则如何或为何起作用。它实际上不是法律。这是一个经验观察，我们已经非常精确地测量了这个经验观察，并且已经坚持了很长时间。但我们对缩放定律的理解
 
-
 ## 前沿模型进展与缩放定律
 
 **SECTION_NOTE**
@@ -65,7 +63,6 @@
 **[06:51 – 07:40]**
 **EN:** sharing memory. You know, they're connected. They scale up networks and scale out. and um and they have to be coherent um for during the pre-training process. And I think there's a lot of misunderstanding about Gemini 3 that I think is really important. So everything in AI has a struggle between Google and Nvidia and Google has a TPU and Nvidia has their GPUs and each of I mean Google only has a TPU and they use a bunch of other chips for networking. You know Nvidia has the full stack and Blackwell was delayed. Blackwell was Nvidia's next generation chip and the first iteration of that was the Blackwell 200. A lot of different SKs were cancelled and the reason for that is it was by far the most complex product transition we've ever gone through in technology. Going from Hopper to Blackwell, first you go from air cooled to liquid cooled. Um the rack
 **中文：** 共享内存。你知道，他们是有联系的。他们扩展网络并横向扩展。嗯，他们在预训练过程中必须保持一致。我认为关于 Gemini 3 存在很多误解，但我认为这非常重要。因此，人工智能领域的一切都在谷歌和英伟达之间展开斗争，谷歌有 TPU，英伟达有他们的 GPU，我的意思是谷歌只有一个 TPU，他们使用一堆其他芯片进行网络。你知道 Nvidia 拥有完整的堆栈，而 Blackwell 却被推迟了。 Blackwell 是 Nvidia 的下一代芯片，其第一代芯片是 Blackwell 200。许多不同的 SK 被取消，原因是这是迄今为止我们在技术方面经历过的最复杂的产品转型。从霍珀到布莱克韦尔，首先从风冷转向液冷。嗯，架子
-
 
 ## Hopper 到 Blackwell 的产品过渡
 
@@ -99,7 +96,6 @@
 **EN:** Okay. And this is really important because AI is the first time in my career as a tech investor that being the lowcost producer has ever mattered. Apple is not worth trillions because they're the lowcost producer of phones. Microsoft is not worth trillions because they're the low lowcost producer of software. Nvidia is not worth trillions cuz they're the lowcost producer of AI accelerators. It's never mattered. And this is really important because what Google has been doing has the lowcost producer is they have been I would say sucking the economic oxygen out of the AI ecosystem which is an extremely rational strategy for them and for anyone who's a lowcost producer you know let's just let's make life really hard
 **中文：** 好的。这非常重要，因为在我作为科技投资者的职业生涯中，人工智能是第一次让低成本生产变得如此重要。苹果公司的价值并不数万亿美元，因为他们是低成本的手机生产商。微软不值数万亿美元，因为他们是低成本的软件生产商。英伟达的价值不值数万亿美元，因为他们是人工智能加速器的低成本生产商。这从来都不重要。这非常重要，因为谷歌一直在做的事情是低成本生产商，我想说的是，他们从人工智能生态系统中汲取经济氧气，这对他们和任何低成本生产商来说是一个极其理性的策略，你知道，让我们让生活变得非常艰难
 
-
 ## Google 的 TPU 优势与「吸干经济氧气」
 
 **SECTION_NOTE**
@@ -119,7 +115,6 @@
 **[13:20 – 13:58]**
 **EN:** going to be amazing. Blackwell is um I mean it's not an F35 versus an F4 Phantom, but from my perspective it is a better chip, you know, maybe it's like an F-35 versus a Raphael. [laughter] And so now that we know pre-scaling holding, we know that these Blackwell models are going to be really good. >> And you know, kind of based on the raw specs, they should probably be better. >> Then something even more important happens. >> So the GB200 was really really it was really hard to get a coin. Um, the GB300 is a great chip. It is drop in compatible in every way with those GB200 racks. Now, you're not going to replace
 **中文：** 将会是惊人的。 Blackwell 是，嗯，我的意思是它不是 F35 与 F4 Phantom 的对比，但从我的角度来看，它是更好的芯片，你知道，也许就像 F-35 与 Raphael 的对比一样。 [笑声] 现在我们知道了预缩放保持，我们知道这些 Blackwell 模型将会非常好。 >> 你知道，基于原始规格，它们可能应该更好。 >> 然后更重要的事情发生了。 >> 所以GB200真的真的很难买到硬币。嗯，GB300 是一款很棒的芯片。它在各个方面都与 GB200 机架兼容。现在，你不会取代
-
 
 ## GB200 / GB300 与 token 成本领先者
 
@@ -160,7 +155,6 @@
 **[19:12 – 19:57]**
 **EN:** supply. You know, TPU is slowing down. I would say has kind of the GPUs are accelerating. This is the first, you know, the com the competitive response of Lisa and Jensen to everybody saying we're gonna have our own ASIC is, hey, we're just going to accelerate. We're going to do do a GPU every year and you cannot keep up with us. And then I think what everybody is learning is like, oh wow, that's so cool. You made your own accelerator has an ASIC. Wow, what's the nick going to be? What's the CPU going to be? You know, what's the scaleup switch going to be? What's the scaleup protocol? What's the scale out switch? what kind of optics are you going to use? What's the software that's going to make all this work together? And then it's like, oh [ __ ] I made this tiny
 **中文：** 供应。你知道，TPU 的速度正在放缓。我想说 GPU 正在加速。你知道，这是第一个，丽莎和詹森对每个人说我们将拥有自己的 ASIC 的竞争性反应是，嘿，我们只是要加速。我们每年都会推出 GPU，但你跟不上我们的步伐。然后我想每个人都在学习，哇哦，这太酷了。你自己制作的加速器有一个 ASIC。哇，昵称是什么？ CPU会是什么？你知道放大开关是什么吗？什么是放大协议？什么是横向扩展开关？您将使用哪种光学器件？什么软件可以让所有这些一起工作？然后就好像，哦 [ __ ] 我做了这个很小的
-
 
 ## GPU 加速 vs 自研 ASIC 军备竞赛
 
@@ -226,7 +220,6 @@
 **[28:35 – 29:17]**
 **EN:** tokens a second at a 115 IQ is good enough. I think that's >> a bare case >> other than just the scaling laws break, you know. But in terms of if we assume scaling laws continue and we now know they're going to continue for pre-training for at least one more generation and we're very early in the two new scaling laws you know for post- training mid-training RLVR whatever people want to call it and then test time computed inference we're so early in those and we're getting so much better at helping the models hold more and more context in the in their minds as they do you know this test time compute and that's really powerful because you know everybody's like well you know the how's the model going to know this? Well, eventually if you can
 **中文：** 智商 115 时每秒 1 枚令牌就足够了。我认为这是>>一个赤裸裸的案例>>除了违反比例定律之外，你知道。但是，如果我们假设缩放定律继续存在，并且我们现在知道它们将继续进行至少一代的预训练，并且我们在两个新的缩放定律中处于早期阶段，您知道用于训练后中期训练 RLVR，无论人们想如何称呼它，然后测试时间计算推理，我们在这些方面非常早，我们在帮助模型在他们的头脑中保留越来越多的背景方面做得更好，因为他们知道这个测试时间计算，这非常强大，因为您知道每个人都知道，你知道模型如何知道这一点吗？好吧，如果可以的话，最终
-
 
 ## AI 的投资回报率（ROI）
 
@@ -305,7 +298,6 @@
 **EN:** >> You know in in 2023 and 24 I was fond of quoting Eric Vishria and Eric Vishria's statement our friend um brilliant man and Eric would always say foundation models are the fastest appreciating assets in history. >> And I would say he was 90% right. I modified the statement. I said foundation models without unique data and internet scale distribution are the fastest appreciating assets in history. But reasoning fundamentally changed that in a really profound way. There was a loop, a flywheel to quote Jeff Bezos that it was at the heart of every great internet company and it was you made a good product, you got users, those users using the product generated data that
 **中文：** >> 你知道，在 2023 年和 24 年，我喜欢引用 Eric Vishria 和 Eric Vishria 的声明，我们的朋友，嗯，聪明人，Eric 总是说基础模型是历史上升值最快的资产。 >> 我想说他 90% 是对的。我修改了声明。我说没有独特数据和互联网规模分布的基础模型是历史上升值最快的资产。但推理从根本上以一种非常深刻的方式改变了这一点。引用杰夫·贝佐斯的话来说，有一个循环，一个飞轮，它是每个伟大互联网公司的核心，你创造了一个好的产品，你得到了用户，那些使用产品生成数据的用户
 
-
 ## 推理飞轮与四大实验室格局
 
 **SECTION_NOTE**
@@ -347,7 +339,6 @@
 **EN:** and then reasoning with this flywheel. This is beginning to create more separation. >> And what's even more important, every one of those labs, XAI, Gemini, OpenAI, and Anthropic, they have a more advanced checkpoint internally of the model. Checkpoint is just um you're kind of continuously working on these models and then you release kind of a checkpoint and then the reason these models get fast >> the one they're using internally is for >> better and they're using that model to train the next model >> and if you do not have >> that latest checkpoint it's >> you're behind >> you're it's getting really hard to catch
 **中文：** 然后用这个飞轮推理。这开始造成更多的分离。 >> 更重要的是，这些实验室，XAI、Gemini、OpenAI 和 Anthropic，他们在模型内部都有更先进的检查点。检查点只是嗯，你在这些模型上持续工作，然后你发布了一种检查点，然后这些模型变快的原因>>他们在内部使用的那个是为了>>更好，他们正在使用该模型来训练下一个模型>>如果你没有>>最新的检查点它>>你落后了>>你真的很难赶上
 
-
 ## 中国开源、华为昇腾与稀土
 
 **SECTION_NOTE**
@@ -388,7 +379,6 @@
 **[52:05 – 52:45]**
 **EN:** mind on things in the data center that aren't chips that we've talked about before as as one example. I think the most important thing that's going to happen in the world in this world in the next 3 to four years is data centers in space >> and this has really profound implications for everyone building a power plant or a data center on planet earth. Okay. And there is a giant gold rush into this. >> I haven't heard anything about this so please. >> Yeah. You know it's like everybody thinks like hey AI is risky you know uh but you know what I'm going to build a data center. I'm going to build a power plant that's going to do a data center. We will need that. But if you think about it from first principles, data centers should be in space. Okay.
 **中文：** 请注意数据中心中的事物，这些事物不是我们之前讨论过的芯片。我认为未来三到四年内世界上将发生的最重要的事情是太空中的数据中心>>这对于在地球上建造发电厂或数据中心的每个人都具有真正深远的影响。好的。一股巨大的淘金热涌入其中。 >> 我还没有听说过这件事，所以请。 >> 是的。你知道，就像每个人都认为嘿人工智能有风险，但你知道我将要建立一个数据中心。我要建造一座发电厂，用作数据中心。我们需要那个。但如果从第一原则考虑，数据中心应该位于太空中。好的。
-
 
 ## 太空数据中心
 
@@ -434,7 +424,6 @@
 **[58:10 – 58:53]**
 **EN:** record as saying they would consume 10x as much compute if you gave it to them in like a couple weeks. So so like there seems to still be a massive shortage of compute which is all the stuff we've talked about today. But there also just seems to be this like iron law of history that gluts follow shortages. What do you think about like that concept as it relates to this >> technology be a glut? >> Yeah. >> You know, and AI is fundamentally different than the software just in that every time you use AI takes compute in a way that traditional software just did not. I mean it is true like I think every one of these companies could consume 10x more compute. Like what would happen is just the $200 tier would get a lot better. the free tier would get like the $200 tier. Google has started to monetize AI mode with ads
 **中文：** 据记录称，如果您在几周内将计算量提供给他们，他们将消耗 10 倍的计算量。看来计算能力仍然严重短缺，这就是我们今天讨论的所有内容。但似乎也存在这样的历史铁律：供应过剩伴随着短缺。您如何看待这个概念，因为它与>>技术过剩有关？ >> 是的。 >> 你知道，人工智能与软件有根本的不同，只是每次使用人工智能时都会以传统软件所不具备的方式进行计算。我的意思是，这是真的，就像我认为这些公司中的每一家都可以消耗 10 倍以上的计算能力一样。就像会发生的事情一样，200 美元的级别会变得更好。免费套餐将类似于 200 美元套餐。谷歌已开始通过广告将人工智能模式货币化
-
 
 ## 短缺与过剩、台积电与电力约束
 
@@ -509,7 +498,6 @@
 **EN:** where the price would just go 10x things that are unimaginable >> relative to the last 25 years where like a giant DRAM cycle, a good DRM cycle is the price start stops going down. An epic cycle is maybe it goes up, you know, whatever it is 30 40 50%. But I mean, if it starts to go up by X's instead of percentages, that's a whole different game. By the way, we should talk about SAS. >> Yeah, let's talk about it. What do you think's going to happen? >> Application SAS companies are making the exact same mistake that brick-andmortar retailers did with e-commerce. >> So, brick and mortar retailers um you know, particularly after the um you know, the the telecom bubble crashed, you know, they looked at Amazon and they
 **中文：** 相对于过去 25 年，价格将上涨 10 倍，这是难以想象的 >> 过去 25 年，就像一个巨大的 DRAM 周期一样，一个好的 DRM 周期就是价格开始停止下降。一个史诗般的周期是它可能会上涨，你知道，无论它是 30 40 50%。但我的意思是，如果它开始上涨X而不是百分比，那就是一个完全不同的游戏。顺便说一下，我们应该谈谈SAS。 >> 是啊，我们来谈谈吧。你认为会发生什么？ >> 应用程序 SAS 公司正在犯与实体零售商在电子商务方面犯的完全相同的错误。 >> 所以，实体零售商，嗯，你知道，特别是在电信泡沫破灭之后，你知道，他们关注了亚马逊，他们
 
-
 ## SaaS 公司的「生死抉择」：接受低毛利率
 
 **SECTION_NOTE**
@@ -559,7 +547,6 @@
 **EN:** 99%. And there was kind of a bubble in, you know, more speculative stocks. Uh, you know, then we had the meme stocks, you know, GameStop. And now it feels like the rolling bubble is in nuclear and quantum. >> And these are, you know, fusion and SMR. Like it's it would be a, you know, it's it would be a transformative technology. It's amazing. But sadly from my perspective, none of the public ways you can invest in this are really good expressions of this theme are likely to succeed or have any real fundamental support. And same thing with quantum like we I've I've been looking at
 **中文：** 99%。你知道，更具投机性的股票存在某种泡沫。呃，你知道，然后我们有模因股票，你知道，GameStop。现在感觉就像滚动的泡沫是在核和量子中。 >> 你知道，这些就是核聚变和 SMR。就像这将是一项变革性技术。太棒了。但遗憾的是，从我的角度来看，任何可以对此主题进行投资的公开方式都无法真正很好地表达这一主题，都可能成功或获得任何真正的基本面支持。就像我们一直在研究的量子一样
 
-
 ## 泡沫：核能、量子
 
 **SECTION_NOTE**
@@ -587,7 +574,6 @@
 **[79:31 – 80:18]**
 **EN:** Speaking of speaking of uh young people, so my kids who are 12 and 10, but especially my son who's older is developing an interest in what I do, which I think is quite natural. And I'm going to try to start asking my friends who are the most passionate about entrepreneurship and investing why they are so passionate about it and what about it is so interesting and life-giving to them. How would you pitch what you've done, the career you built, the this part of the world to a young person that's interested in this? >> I do believe at some level kind of investing is the search for truth. And if you find truth first, and you're right about it being a truth, that's how you generate alpha. And it has to be a truth that other people don't have have not yet seen. You're searching for hidden truths. Earliest
 **中文：** 说到年轻人，我 12 岁和 10 岁的孩子，尤其是我年龄较大的儿子，对我所做的事情产生了兴趣，我认为这是很自然的。我将尝试开始询问那些对创业和投资最热衷的朋友，为什么他们如此热衷于创业和投资，以及创业和投资为何如此有趣且赋予他们生命。你会如何向对此感兴趣的年轻人推销你所做的事情、你建立的职业生涯以及世界的这一部分？ >> 我确实相信在某种程度上，投资就是对真理的探索。如果你首先找到真理，并且你认为它是真理，那么你就是这样产生阿尔法的。而且它必须是其他人尚未见过的事实。你正在寻找隐藏的真相。最早
-
 
 ## 结语：投资即追寻真相
 

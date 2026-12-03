@@ -1,4 +1,3 @@
-
 ## 开场 · 欧洲既不是「落后」，也不该「弃赛」
 
 **SECTION_NOTE**
@@ -31,7 +30,6 @@
 **[02:04 – 02:11]**
 **EN:** Lucas, welcome to Autonomy Insiders. I'm so happy to have you on the show today. — It's great to be here, Daniel.
 **中文：** Lukas，欢迎来到 Autonomy Insiders，非常高兴今天能请到你。—— 很高兴来到这里，Daniel。
-
 
 ## 一、为什么两派都错了：欧洲自己的路径
 
@@ -79,7 +77,6 @@
 **EN:** So what's really important to note is that the starting point that we have is so completely different that we can't compare. And I'm frankly hesitant and very reluctant to let somebody else from any other region in the world tell us in Europe what we should be doing with regards to automated mobility.
 **中文：** 所以真正要强调的是：我们的起点差异之大，根本没法直接比较。而坦率说，我很抗拒、也非常不愿意让世界上其他任何地区的人，来告诉欧洲在自动驾驶出行上应该做什么。
 
-
 ## 二、监管是先发优势，不是终点线
 
 **SECTION_NOTE**
@@ -122,7 +119,6 @@
 **EN:** Frankly speaking, in the US, what you have is extended and scaled pilots — because you can deploy in those defined areas, but you're regulated locally and you are self-certifying, self-regulating. And when something goes wrong, well, then it's on you. And self-regulation will only take you so far — just ask Boeing. The European case is: prove the safety case first, and pilots help with that. And then we can do large-scale rollouts. And frankly, those take money — and that takes us back to the unit economics argument.
 **中文：** 坦率地说，美国那边其实是「延长版、放大版的试点」—— 因为你可以在划定区域内运营，但受地方监管、靠自我认证、自我监管；出了事，那就是你自己的事。而**自我监管只能带你走这么远 —— 问问波音就知道了**。欧洲的做法是：先证明安全案例，试点就是为这个服务的；然后再做大规模铺开。而坦率说，大规模铺开是要花钱的 —— 这就把我们带回了单位经济的问题。
 
-
 ## 三、奥斯陆与公共交通的打法
 
 **SECTION_NOTE**
@@ -151,7 +147,6 @@
 **[14:19 – 14:45]**
 **EN:** So most people already have the public transport app — that's your access to mobility anyway. So if you're paying for public transport, if you're paying for bike sharing, scooter sharing via a public transport app — and SBB is quite similar in Switzerland — then it's just an extension of the full suite of options. And it also really shows what Europe can do when a public transport authority takes a lead.
 **中文：** 所以大多数人手机里已经有公交 App —— 那本来就是你接触出行的入口。如果你通过公交 App 支付公交、支付共享单车、支付共享滑板车 —— 瑞士的 SBB 也很类似 —— 那么自动驾驶车就只是整套选项的自然延伸。这也真正说明了：**当公交主管机关牵头时，欧洲能做到什么。**
-
 
 ## 四、钱到底留在哪里：编排、保险与「卖铲子」
 
@@ -194,7 +189,6 @@
 **[18:51 – 19:37]**
 **EN:** The second one, and it doesn't get mentioned enough, is insurance. Insurance is something that's terribly boring, yet not a single vehicle can move without it. And five, maybe 10% of the revenue is going to go to insurance. I can guarantee you that that's always going to be a profitable part of the business model. So there's a lot that goes on behind the scenes, and we really need to focus on the boring stuff, because the boring stuff is what's going to make the profit. You go back to the old gold-digger adage: it's not the people who find the gold, it's the people who sell the picks and the shovels. And it's very much the same thing here.
 **中文：** 第二个 —— 而且被提得远远不够 —— 是**保险**。保险极其无聊，但没有它，任何一辆车都动不了。而收入的 5%、也许 10% 会流向保险。我可以向你保证：这永远会是商业模式里盈利的那一块。所以幕后有太多事情在发生，我们真的必须关注这些无聊的东西 —— 因为**无聊的东西才是产生利润的东西**。回到那句淘金热的老话：赚钱的不是挖到金子的人，而是卖镐和铲子的人。这里完全是一回事。
-
 
 ## 五、垂直整合的神话，与 robotaxi 背后「隐形的人力」
 
@@ -243,7 +237,6 @@
 **EN:** We talked about the orchestration piece earlier: making sure the right vehicle is in the right place at the right time — again, what Odyssey does, and others also do — because you need the higher revenue per vehicle mile. Right now, we're not even close. If you take a look at the published numbers anyway, we're so far away from what you and I see on LinkedIn, people posting "hey, my robotaxi ride only cost me so much, very similar to what I pay in ride hailing — this is a great business model." Again, those are plain numbers right now, because the unit economics at the moment don't stack up at the level of scale that we have. And that's why, of course, scaling is important.
 **中文：** 我们前面谈到了编排：确保**正确的车在正确的时间出现在正确的地方** —— 这就是 Odyssey 在做、其他人也在做的事 —— 因为你需要更高的每车英里收入。而现在，我们离这个还差得远。就算看公开数字，我们也离 LinkedIn 上那种帖子差得很远 —— 人们发帖说「嘿，我坐 robotaxi 只花了这么点钱，跟网约车差不多，这是个很好的商业模式」。再说一遍，那些目前都还只是纸面数字，因为以我们现有的规模，单位经济根本算不过账。这也正是为什么**规模化如此重要**。
 
-
 ## 六、谁将拥有车队：银行、租赁公司与残值
 
 **SECTION_NOTE**
@@ -276,7 +269,6 @@
 **[27:51 – 28:33]**
 **EN:** I think this is also a huge part of why you now see companies like Uber, also Bolt, making this huge announcement with like 35,000 robotaxis on their balance sheet — just to get the ball rolling, to make the case, or to demonstrate that it works, and then the others can say it. Absolutely — kudos to our good friends at those companies to be thinking big, to really be positioning where the industry is going to be when the type approval comes, when we can get those vehicles on the streets — not in the thousands, but in the tens of thousands and in the six-figure level. Because that's what's going to bring everybody else into the mix.
 **中文：** 我认为这也是为什么你会看到 Uber、还有 Bolt 这样的公司做出那种大动作 —— 资产负债表上挂着大约 **3.5 万辆 robotaxi** —— 就是为了**先把球滚起来**，把逻辑立住，或者证明它可行，然后别人才好跟进。完全同意 —— 要为那些公司里的好朋友叫好：敢想大格局，真正在为「型式认证落地之后、车辆能上路之后」行业会处在什么位置做布局 —— 不是几千辆，而是数万辆、乃至**六位数**的量级。因为那才是把其他所有人都拉进这场局里的东西。
-
 
 ## 七、服务郊区：监管、拼车与「出行荒漠」
 
@@ -324,7 +316,6 @@
 **[33:26 – 34:13]**
 **EN:** It really depends on the commitment that the public transport operator has — and we mentioned Oslo earlier — to serving those mobility deserts, and frankly also the financing that they have to do so. If they do, and if they are firmly committed — perhaps even if their license requires it — they will provide those services. And they are actually helped: this is where it becomes a real benefit to take out the driver. Once the unit economics are more favorable, these services can operate without a driver and thereby, again, serve mobility deserts. I do think that the greatest use case in Europe will not be in the city centers, but will be on the outskirts and bringing people to the public transport network and the trunk lines.
 **中文：** 这真的取决于公交运营商服务这些出行荒漠的**承诺** —— 我们前面提到过奥斯陆 —— 以及坦率地说，取决于它们为此拥有的**资金**。如果它们愿意、并且坚定承诺 —— 也许甚至是因为牌照要求它们这么做 —— 它们就会提供这些服务。而且它们其实是被帮了一把：**这里正是「把司机拿掉」真正显出好处的地方。** 一旦单位经济变得更有利，这些服务就能在没有司机的情况下运行，从而再次服务出行荒漠。我确实认为，欧洲最大的用例**不在市中心，而在外围** —— 把人送到公共交通网络和主干线上。
-
 
 ## 八、2027 与 2030 的欧洲：比什么，以及在哪里能找到 Lukas
 

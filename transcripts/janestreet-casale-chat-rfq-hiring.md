@@ -56,7 +56,6 @@
 **EN:** that was getting thrown from a horse and so getting like breaking an arm or something. And then >> managed to break a leg in a >> I broke a leg didn't even get thrown. Yeah. [laughter] I have no cool story. And then I think the last way was people getting kicked on the ground. But yeah. It was it was yeah it was I mean I was very proud of finishing. But it was definitely one of those things that you only ever need to do once I think. >> That sounds great. Just just once. >> Just [laughter] just once. It was over. Never again.
 **中文：** 中暑了就没法骑马。然后就是被马摔下来，摔断胳膊之类的。＞＞还有人把腿摔断了。＞＞我断了腿，但甚至没被摔下来。［笑］我的故事一点都不酷。然后我记得最后一种是被马踢到。总之，［笑］我当然很自豪能完赛，但这绝对是那种一辈子只需要做一次的事。＞＞听起来很棒。就一次。＞＞就一次。［笑］结束了，再也不来了。
 
-
 ## 从汽修到计算机：20 美元赌注与 Palantir FDE
 
 **SECTION_NOTE**
@@ -121,7 +120,6 @@
 **EN:** that dev where it's like I just love talking to users. Like if someone I think there have been various times as both a forward deployed engineer at Palantir but also a software engineer at Jane Street where the easiest way to solve a problem was to send an email, and I'm more than happy to solve that problem that way. Like, I don't necessarily need to reach for coding every single time, and I think it just does, I don't know, match my personality and the things I enjoy doing. >> So how did you end up coming here from Palantir?
 **中文：** 我就可以反馈回去说，嘿，我觉得这个东西可以泛化，我觉得这比只是对这一个客户更有意思。很多产品路线图就是这么形成的。＞＞你觉得这种 forward deployed 的角色是不是特别契合你的兴趣和性格？我知道很多工程师会说，任何事都行，就是别干这个。我想做那种非常通用的、建立在系统和理论问题之上的东西，用户？别让我考虑用户。
 
-
 ## 加入 Jane Street：面试流程的信号
 
 **SECTION_NOTE**
@@ -165,7 +163,6 @@
 **[16:03 – 16:23]**
 **EN:** no, I'm going back to London. So I tried to find a job that would land me in London. >> Nice. Okay, let's talk a little bit about what you do here. So you work on the software to help sales traders. >> Yeah. >> At a very basic level let's start, what's a sales trader? >> So a sales trader is one of our traders. The >> way I think about it is they're one of our traders who's working with someone who they know who's taking the other side of the trade, maybe. So like
 **中文：** ＞＞是啊，你不用租公寓，全部家当一个行李箱。二十岁时这挺好玩的，我觉得现在不会那么喜欢了。＞＞对。＞＞我在 Palantir 轮岗时有一站是伦敦，我彻底爱上了那里，觉得那就是适合我的地方。我总说，我太软了，待不了纽约。纽约太忙了，人很多，能量很大，我很难出去看到树。＞＞我不理解不喜欢纽约的人。
-
 
 ## Sales trader 与双边交易：为什么不直接去交易所
 
@@ -230,7 +227,6 @@
 **[22:35 – 23:00]**
 **EN:** like oh yeah people are still sending me chat messages or sometimes even picking up the phone I was like whoa. But I think maybe the simplest version of why chat is uh you can imagine maybe the alternative is some sort of like electronic system where you can go in and type in maybe a request for quote is a good example an RFQ. So someone is requesting a quote maybe for you know buying a hundred apple or something. And so >> And when you say requesting a quote what does it mean to request a quote? Like that's kind of also jargon.
 **中文：** 比如在 ETF 上，ETF 是一个单一证券，代表一篮子标的资产的代理，而那些标的本身交易起来可能流动性强得多。但某个特定 ETF 没多少人来交易，所以报价不厚，很难把大单子出掉。＞＞但如果来找我们说，我有一笔很大的单要做，我们就能很好地根据成分股给 ETF 定价，然后在自己这一侧把风险平掉。
-
 
 ## 聊天里的 RFQ：解析、速度与胖手指
 
@@ -307,7 +303,6 @@
 **[31:19 – 31:44]**
 **EN:** >> Okay, so now we're in this new like large language model world. Like how does that change the parsing story? >> It's kind of open the doors being able to parse things that are maybe coming through in a less structured way. So it's like counterparties who are actually like typing things in by hand every single time and maybe are doing different formats. Maybe they have like very cons typos. You can imagine we can start handling those things. At the same time LLMs they're non-deterministic. I think that I get nervous about what things that they're
 **中文：** ＞＞我花很多时间弄清楚怎么帮助我们的交易员去思考他们的客户想要什么。他们有那种专业知识，他们频繁和客户对话，看着 flow 流过，对发生的事有自己的假设。所以当我思考客户这部分时，我想的是：我的 sales trader 想问什么问题，才能弄清楚如何支持他们的客户？然后建系统来促成这些问题和回答。
-
 
 ## LLM 落地：95% 正确率与 alert fatigue
 
@@ -397,7 +392,6 @@
 **EN:** >> Yes. >> So say a little bit more of like as an engineer at Jane Street, what are the options in front of you of how you might build a UI for a sales trader? >> Yeah, so I think that there's a couple of things. I think one way that you might build a UI for a sales trader is through our Do we call Bonsai a framework? >> [laughter] >> I guess. Yes, like a web framework. Whatever you call React. >> Yeah, so our internal version of React, I guess, which we call Bonsai. That
 **中文：** 比如给期权报价时，是用 delta 风险还是别种风险，这些都得想。所以我身边有个专家可以问，让我的工作轻松很多。＞＞太好了。显然 chat 解析很重要，但你也给人造工具，而给人造工具就涉及造用户界面。＞＞对。＞＞说说作为 Jane Street 的工程师，给 sales trader 做 UI 时你有哪些选择？＞＞有几种。
 
-
 ## UI 三条路：Bonsai、Webs 与 index.html
 
 **SECTION_NOTE**
@@ -470,7 +464,6 @@
 **EN:** point in which we would start moving over into a bonsai UI. >> So obviously AI is like inflecting all of the different choices here. >> Yeah. >> Right? And you know you can in fact you can use AI tools. We sort of mentioned it for the louder two option. But for option number one, you could also like have an AI write a Bonzai app for you and like the skills and tools around that are getting getting better all the time. How do you think about the kind of safety trade-offs of having especially less technical users who maybe don't understand the system that well and maybe aren't really coders at all use this stuff and and have LLMs generating things for them that they actually don't understand and that nobody understands and that no human has read. >> Yeah. [laughter] I think especially on the sales desk, I think that we've been thinking about a lot is how do we think about varying our scrutiny? And I think this has always been like a skill that we expect ups to
 **中文：** ＞＞对，然后推到交易台上所有人都能看到的地方，大家立刻就能开始用。＞＞我觉得我按这个顺序说这些，是因为这就是我想的「产品化」方向，＞＞或者说反方向。＞＞方向反了。对，大概是：交易员有个想法，很快 vibe 一个东西出来，看看到底是什么样。然后我们很快就能迭代——这东西有多大价值？交易台上有多少人在用？它需要产品化吗？
 
-
 ## Vibe coding 的安全边界与分级审查
 
 **SECTION_NOTE**
@@ -542,7 +535,6 @@
 **[56:38 – 57:28]**
 **EN:** >> You mentioned before that you're a desk dev, right? Uh and at Palantir, you were an FDE, a forward deployment deployed engineer. >> Yeah. >> Those sound kind of similar. Like desk dev is the term that we use for basically a team that is embedded with a trading team of one kind or another. >> Yeah. >> I'm curious like what you know, you've now seen similar ish shaped roles here and somewhere else and like like how do they differ? I feel like what you know, what is it what is it like in different places doing this kind of deeply embedded role? >> Yeah. I think the biggest difference between doing the FDE thing at Palantir and I think being a desk job here is like your incentives are just very aligned with your customers in a way. Um like here at Jane Street, my customers are the traders that it is that I work with. >> Mhm. >> The thing that they're trying to optimize for is, you know, Jane Street. And the thing that I'm trying to optimize for is Jane Street. And so
 **中文：** 我们在尝试构建一些能在未来一系列可能的模型能力范围内都成立的东西，因为未来很难押注。一两年或五年后，模型的能力可能差别很大。＞＞对，光看过去一年的进展就很疯狂。＞＞真的很奇怪。是的，我们的世界变化非常快。＞＞对。＞＞你前面提到你是 desk dev，对吧？
-
 
 ## Desk dev 与 FDE：激励对齐的力量
 
@@ -631,7 +623,6 @@
 **[66:19 – 66:44]**
 **EN:** >> and you liked a lot of what you saw of recruiting at Palantir and then you came here. Like what what has struck you now that like you are like pretty pretty heavily involved in London in the hiring process there and also like how that affects things globally. Like like what strikes you as like the good and the bad of Jane Street's approach to hiring? >> Jane Street hires very very differently than we hired at Palantir which I think like at first I found really surprising and I think that I was
 **中文：** Palantir 非常不同的一点是，他们真的为不同角色招不同的人。看起来他们会判断这个人适合做 FDE、那个人适合做核心工程师，然后把他们引向不同方向。而我们倾向于招我们认为能力强的通才，再看他们去哪儿。＞＞对，这是非常不同的用人思路。
-
 
 ## 招聘哲学：facet 深测 vs 通才 ensemble
 
@@ -805,7 +796,6 @@
 **EN:** >> a really long time. But you know, I've been here like 24 years. I feel like, you know, four years of an experiment doesn't seem so bad in that [laughter] timescale. I'm just very old. So like taking all that into account, like what do you think we're probably doing wrong? Like what are things where it's like, "Ah, here's like here's the thing we could be doing better. Like what are what are what do you think are like our most likely mistakes?" >> I think that when I very first started helping out with like more time spending in Jane Street hiring a couple years ago, I think my biggest thing was it felt like we were interviewing experienced hires very similar to the way that we were interviewing campus hires, so like interns and straight to full-time people. And I think that like kind of experienced hires they just look different. And I think that in terms of that conversation of like,
 **中文：** 在讨论怎么扩展我们能捕捉到的画像和人时，你得愿意更批判性地去问：到底是什么让一个人在 Jane Street 成功？＞＞嗯。＞＞所以我担心我们正在错过一些本可以在 Jane Street 成功的人，因为我们的流程没有很好地捕捉到某些不同形状的人可能是什么样、而他们仍然能在这里成功。
 
-
 ## 可能的错误：经验 hire、性能与前端的偏见
 
 **SECTION_NOTE**
@@ -865,7 +855,6 @@
 **[91:32 – 91:52]**
 **EN:** what would you do? >> If I had the keys to the kingdom and I could change our recruiting process however we wanted >> As opposed to the complicated process of consensus building that is actually there where no one has the keys to the kingdom or >> there are no keys. >> We talk about it a lot [laughter] and eventually come to conclusions, but no you have been given the keys. What do you do? >> If I was given the keys, I would give I would come up with some interview
 **中文：** ＞＞如果我有钥匙，我会设计出一些我认为真正能测出人们擅长什么的面试题。然后我会给每一个来现场的人——尤其是有经验的候选人——一场我预期他们会做得非常漂亮的面试。因为我想做的是，给每个人一个机会，在他们来 Jane Street 现场时，展示他们真正擅长的事。这会非常难做，我光说就觉得不好意思了。
-
 
 ## 如果给我钥匙：加一场让尖才发光的面试
 
