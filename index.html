@@ -217,6 +217,7 @@ function md(text){
       continue;
     }
     let buf=[];while(i<lines.length&&!/^(#|>|\s*[-*]\s+|\s*\d+\.\s+|!\[|```|\s*$)/.test(lines[i])){buf.push(lines[i]);i++;}
+    if(!buf.length){out.push("<p>"+inline(esc(lines[i]))+"</p>");i++;continue;}
     out.push("<p>"+inline(esc(buf.join("\n"))).replace(/\n/g,"<br>")+"</p>");
   }
   return out.join("");
