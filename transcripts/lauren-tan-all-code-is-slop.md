@@ -42,7 +42,7 @@
 - 原则：能用代码表达的约束就不要写成文字，可复现性更高、也更值得信任
 **END_SECTION_NOTE**
 
-![【1:59】Poteto 倒金字塔，标题是「怎样才能更信任我的 agent」：代码库与静态分析占据最宽、最便宜的两层，越往塔尖（人工评审）成本越高。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/1-inverted-pyramid.webp)
+![【2:07】Poteto 倒金字塔，标题是「怎样才能更信任我的 agent」：代码库与静态分析占据最宽、最便宜的两层，越往塔尖（人工评审）成本越高。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide07.webp)
 
 **[01:59 – 02:22]**
 **EN:** So this inverse pyramid is how I think about where to spend time on your agents environment. The first two layers are deterministic. So using your code itself. So things like good API design architecture refactoring or using lint rules, type systems, compilers or you know different kinds of testing. And you can use both
@@ -188,7 +188,7 @@
 **EN:** All right. Uh moving on. Verification is also a really big part of how we make our agents more autonomous and also increase our confidence and trust in their work. And our code review process has now really shrunk into looking at verification artifacts instead. So things like videos, screenshots, diagrams, formal verification.
 **中文：** 接着往下。验证也是让 agent 更自主、同时让我们更信任它们工作的重要一环。现在我们的代码评审，其实已经收缩成「看验证产物」——视频、截图、图、形式化验证结果。
 
-![【10:19】运行时验证 = 功能地图（有哪些功能 / 用户怎么到达 / 什么能证明它可用）+ 可复用的 CLI 驱动真实应用，让 agent 能自己检查自己的产出。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/2-feature-map.webp)
+![【10:36】运行时验证 = 功能地图（有哪些功能 / 用户怎么到达 / 什么能证明它可用）+ 可复用的 CLI 驱动真实应用，让 agent 能自己检查自己的产出。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide18.webp)
 
 **[09:58 – 10:17]**
 **EN:** Um, and the most basic example of this is runtime verification. Uh, which is just a fancy way of saying giving your agent a way to run the code for itself and use debugging tools that you know, human developers use as well, like the Chrome DevTools protocol. Um, in our runtime verification skills, we have
@@ -230,7 +230,7 @@
 **EN:** Okay. Okay, so zooming out, I saw this tweet from Cindy and six months ago she said that she was talking about not being able to trust her agents because of subtle bugs that were getting merged.
 **中文：** 好，往外拉一层。我看到 Cindy 的一条推文：六个月前她说，自己没法信任 agent，因为一些很隐蔽的 bug 被合进了主干。
 
-![【11:48】Cindy Sridharan（@copyconstruct）2026-11-05：每天 70% 的 token 花在验证补丁上，只有 20–30% 用于生成。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/3-token-split.webp)
+![【12:05】Cindy Sridharan（@copyconstruct）2026-11-05：每天 70% 的 token 花在验证补丁上，只有 20–30% 用于生成。](https://yangtongxueruc.github.io/yang-collection/ep/lauren-tan-all-code-is-slop/slides/slide21.webp)
 
 **[12:03 – 12:20]**
 **EN:** And really what was missing for her in being able to trust her agents was the verification process. And now 6 months later, she says that 70% of her daily tokens go into verification. And I'd say that that tracks with what I see as well, that most of my token usage goes to verification.
